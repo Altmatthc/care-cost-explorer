@@ -68,9 +68,19 @@ def load(p: Path, default):
 
 
 def harvest_running(state: str) -> bool:
-    """True if a build_data.py --region <state> process is alive, or its
-    prices log was written in the last 20 minutes (process scanning can
-    return nothing from a service/cron context, so the log is the backstop)."""
+    """True if a build_data.py --region <state> process is alive, or its prices
+    log is recent enough that a harvest is plausibly still going.
+
+    This gates `prices` (refusing a second concurrent harvest, which would
+    corrupt the shared status/shard files) and `finish`, so it must err on the
+    side of saying YES. Process scanning can return nothing from a
+    service/cron context, hence the log backstop — and that backstop was 20
+    minutes, which a workers=8 pass exceeds routinely while every host group
+    is still in discovery or WAF backoff. Matched to next_state's
+    HARVEST_QUIET_LIMIT: a false NO risks two harvests on one state, a false
+    YES only delays a stage by one tick.
+    """
+    QUIET_LIMIT = 3 * 3600
     lines = ""
     try:
         if platform.system() == "Windows":
@@ -90,7 +100,7 @@ def harvest_running(state: str) -> bool:
     if any("build_data.py" in ln and f"--region {state}" in ln for ln in lines.splitlines()):
         return True
     log = LOGS / f"{state}-prices.log"
-    return log.exists() and (time.time() - log.stat().st_mtime) < 1200
+    return log.exists() and (time.time() - log.stat().st_mtime) < QUIET_LIMIT
 
 
 def status_counts(state: str) -> tuple[int, Counter]:

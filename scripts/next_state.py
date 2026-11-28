@@ -48,6 +48,15 @@ MAX_FINISH_ATTEMPTS = 3
 # different domains, so per-host politeness is preserved by the grouping.
 HARVEST_WORKERS = 8
 
+# How long a harvest's log may go quiet before a tick may call it dead. Only
+# consulted when the rc file is absent AND no process matched, so it is a last
+# resort, not the primary signal. Generous on purpose: a high-concurrency pass
+# opens every host group at once and can emit nothing for 40+ minutes while
+# they all sit in discovery or WAF backoff, and a long per-host timeout chain
+# on a big system adds more. The cost of being too low is a `finish` launched
+# against a live harvest; the cost of being too high is one wasted tick.
+HARVEST_QUIET_LIMIT = 3 * 3600
+
 # Population order, minus already-published (ca, fl) and PR (skipped per user).
 DEFAULT_QUEUE = ["ny", "pa", "il", "oh", "ga", "nc", "mi", "nj", "va", "wa",
                  "az", "tn", "ma", "in", "mo", "md", "wi", "co", "mn", "sc",
@@ -106,21 +115,48 @@ def processes_matching(fragment: str) -> int:
 def stage_active(state: str, stage: str) -> bool:
     """Is a run_state.py <state> <stage> still running?
 
-    Belt and braces: a live process match wins; otherwise, for stages that
-    were launched through launch_detached, 'no rc file yet' means running;
-    and for a harvest launched any other way, a prices log written in the
-    last 20 minutes means running. Process scanning alone proved unreliable
-    from the cron environment (returned nothing while the harvest ran)."""
+    Belt and braces, in order of authority:
+      1. A live process match wins outright.
+      2. launch_detached writes an rc file when the stage EXITS, so
+         'launched, no rc file' means still running — for prices as well as
+         finish. This is the authoritative signal and must be checked before
+         any mtime heuristic.
+      3. Only if neither applies, fall back to log mtime.
+
+    Process scanning alone proved unreliable from the cron environment
+    (returned nothing while a harvest ran), which is why the fallbacks exist —
+    but a fallback must never OVERRIDE a positive signal. A harvest at
+    workers=8 can legitimately write nothing for 40+ minutes while every
+    concurrent host group is still in discovery/WAF backoff, and the old
+    20-minute log window declared it finished mid-run: a tick then launched
+    `finish` against a live harvest (TN, 2026-11-28 14:09 — stopped
+    harmlessly at the coherence guard, but the phase was corrupted).
+    """
     if processes_matching(f"run_state.py {state} {stage}"):
         return True
     rc = LOGS / f"{state}-{stage}.rc"
     log = LOGS / (f"{state}-prices.log" if stage == "prices" else f"{state}-finish.log")
-    launched = LOGS / (f"{state}-prices-driver.out" if stage == "prices" else f"{state}-finish-driver.out")
-    if launched.exists() and not rc.exists() and stage == "finish":
-        # finish is minutes, not hours; a missing rc file 30 min after launch is a crash
-        return (time.time() - launched.stat().st_mtime) < 1800
+    launched = LOGS / (f"{state}-prices-driver.out" if stage == "prices"
+                       else f"{state}-finish-driver.out")
+    if launched.exists() and not rc.exists():
+        if stage == "finish":
+            # finish is minutes, not hours; no rc 30 min after launch is a crash
+            return (time.time() - launched.stat().st_mtime) < 1800
+        # A harvest runs for HOURS. No rc file means it has not exited; only
+        # call it dead once the log has also gone quiet far longer than any
+        # plausible per-host timeout chain (HARVEST_QUIET_LIMIT), so a
+        # slow-starting high-concurrency pass is never mistaken for a
+        # finished one.
+        quiet = time.time() - (log.stat().st_mtime if log.exists()
+                               else launched.stat().st_mtime)
+        return quiet < HARVEST_QUIET_LIMIT
+    if rc.exists():
+        # The stage wrote its rc, so it EXITED. This is decisive: never let a
+        # recently-touched log resurrect a finished stage (that would pin the
+        # program in `harvest` forever and nothing would ever publish).
+        return False
     if stage == "prices" and log.exists():
-        return (time.time() - log.stat().st_mtime) < 1200
+        return (time.time() - log.stat().st_mtime) < HARVEST_QUIET_LIMIT
     return False
 
 
