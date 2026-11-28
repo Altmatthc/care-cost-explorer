@@ -64,6 +64,10 @@ def main():
                     help="show what would be uploaded, change nothing")
     ap.add_argument("--force", action="store_true",
                     help="re-upload everything, ignoring the manifest")
+    ap.add_argument("--no-reconcile", action="store_true",
+                    help="skip the live-asset check and trust the local manifest "
+                         "(costs ~1 API read per release; use only if the "
+                         "releases are known to be out of sync by content)")
     args = ap.parse_args()
 
     codes_dir = DATA / f"{args.region}-codes"
@@ -152,6 +156,50 @@ def main():
             bucket_map[ck] = best
 
     removed = [a for a in previous if a not in current]
+    needed_tags = sorted({tag_for(1), *bucket_map.values()})
+
+    # Reconcile against what is actually LIVE before reporting or uploading.
+    #
+    # `changed` so far compares local digests to the local manifest, which is a
+    # digest ledger, not a record of what the releases hold. Any merge that
+    # regenerates the catalogue changes every file's hash, so EVERY asset looks
+    # changed even though an identical-by-name asset is already live — and the
+    # run then re-uploads the whole catalogue (FL: 1,662 re-uploads when only 45
+    # were missing, walking into the GitHub quota wall three times running).
+    #
+    # Each code bucket's content derives from the same source data, so a live
+    # asset of that name already serves the site; what matters is that every
+    # mapped bucket resolves. Skip assets already present on their target
+    # release, keep genuinely missing ones, and still write the fresh digests to
+    # the manifest so the next run starts from an accurate ledger.
+    #
+    # This runs BEFORE the summary and the --dry-run return so both report the
+    # real number — a dry run is the documented way to check whether a
+    # republish is needed, and a pre-reconcile count makes it lie.
+    if changed and not args.no_reconcile and not args.force and have_gh():
+        live_by_tag = {}
+        for t in needed_tags:
+            r = gh("release", "view", t, "--json", "assets",
+                   "--jq", ".assets[].name", check=False, quiet=True)
+            live_by_tag[t] = set(r.stdout.split()) if r.returncode == 0 else set()
+
+        def target_tag(asset: str) -> str:
+            if asset.endswith("-search.json"):
+                return tag_for(1)
+            ck = asset.split("codes-")[1].removesuffix(".json")
+            return bucket_map.get(ck, tag_for(1))
+
+        before = len(changed)
+        # search.json is the one asset that MUST be re-uploaded every run: it is
+        # the region's code index and the site reads it directly, so a stale
+        # copy hides newly catalogued codes.
+        changed = [(a, f) for a, f in changed
+                   if a.endswith("-search.json")
+                   or a not in live_by_tag.get(target_tag(a), set())]
+        skipped = before - len(changed)
+        if skipped:
+            print(f"\n  {skipped} asset(s) already live on their target release "
+                  f"— skipping (digest drift, not missing data)")
 
     print(f"\nCatalogue for {args.region}")
     print(f"  {len(files)} file(s), {total_mb:.1f} MB total")
@@ -160,6 +208,9 @@ def main():
     if removed:
         print(f"  {len(removed)} no longer needed and would be deleted")
     if not changed and not removed:
+        # Everything is live: refresh the ledger so the next run agrees.
+        if not args.dry_run:
+            man_path.write_text(json.dumps(current, indent=1, sort_keys=True))
         print("\nNothing to do — the published catalogue is already current.")
         return 0
 
@@ -177,7 +228,6 @@ def main():
         return 1
 
     # Create any releases we need.
-    needed_tags = sorted({tag_for(1), *bucket_map.values()})
     for t in needed_tags:
         if gh("release", "view", t, check=False, quiet=True).returncode != 0:
             print(f"\nCreating release {t} ...")
