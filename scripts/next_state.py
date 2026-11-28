@@ -341,6 +341,37 @@ def tick(st: dict) -> list[str]:
                 out.append(f"{state.upper()}: {ids.count(',') + 1} hospitals never attempted "
                            f"— harvesting them before publish")
                 return out
+        if rc == 7:
+            # Quota wall, not a failure. The primary per-user GitHub limit
+            # resets hourly, so the publisher's minute-scale in-script retries
+            # cannot clear it. Retry on a later tick WITHOUT consuming a finish
+            # attempt — otherwise three throttled publishes mark a fully
+            # harvested, merged, validated and pushed region `failed` for a
+            # quota that clears on its own (FL, 1440/1662 assets uploaded).
+            # The manifest is left unwritten, so the re-run resumes.
+            waited = 0
+            since = st.get("quota_wall_since")
+            if since:
+                try:
+                    waited = (datetime.now() - datetime.fromisoformat(since)).total_seconds() / 60
+                except ValueError:
+                    waited = 0
+            else:
+                st["quota_wall_since"] = now()
+            st["finish_attempts"] = max(0, st.get("finish_attempts", 1) - 1)
+            if waited < 60:
+                out.append(f"{state.upper()}: publish hit the GitHub quota wall — "
+                           f"waiting for the hourly reset ({waited:.0f} min so far), "
+                           f"no attempt consumed")
+                return out
+            st.pop("quota_wall_since", None)
+            launch_detached([RUN_STATE, state, "finish"]
+                            + (["--ignore-coherence"] if st.get("reharvested") else []),
+                            LOGS / f"{state}-finish-driver.out", LOGS / f"{state}-finish.rc")
+            st["phase_since"] = now()
+            out.append(f"{state.upper()}: quota window reset — resuming publish "
+                       f"(resumes from manifest)")
+            return out
         if st.get("finish_attempts", 0) >= MAX_FINISH_ATTEMPTS:
             st["failed"][state] = f"finish rc={rc} after {MAX_FINISH_ATTEMPTS} attempts"
             out.append(f"{state.upper()}: finish FAILED (rc={rc}) {MAX_FINISH_ATTEMPTS}x — "

@@ -195,6 +195,9 @@ def main():
           f"{len(needed_tags)} release(s) to {slug} ...")
     ok = 0
     BATCH = 40
+    # Set when the stop was a GitHub quota wall rather than a real error, so
+    # the caller can wait for the reset instead of spending a retry budget.
+    rate_limited = False
     for i in range(0, len(changed), BATCH):
         batch = changed[i:i+BATCH]
         staged = DATA / ".release-staging"
@@ -229,12 +232,22 @@ def main():
                 if r.returncode != 0:
                     print(f"  still failing after retries; stopping so the manifest stays honest")
                     failed = True
+                    # A quota wall is not a real failure: the primary per-user
+                    # limit resets hourly, so in-script minute-scale retries
+                    # cannot clear it and the caller must wait, not give up.
+                    # Signal it distinctly so next_state can retry WITHOUT
+                    # consuming a finish attempt.
+                    if "rate limit" in msg.lower():
+                        rate_limited = True
                     break
         for p in paths:
             Path(p).unlink(missing_ok=True)
         shutil.rmtree(staged, ignore_errors=True)
         if failed:
-            return 1
+            # 7 = quota wall, resumable once the window resets; 1 = real error.
+            # The manifest is deliberately left unwritten either way, so a
+            # re-run resumes from whatever is actually live.
+            return 7 if rate_limited else 1
         ok += len(batch)
         print(f"  {ok}/{len(changed)}")
 

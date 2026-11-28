@@ -261,8 +261,14 @@ def do_finish(state: str, no_publish: bool, no_commit: bool,
     stage_log(state, "release: start (catalogue upload)")
     rc = run(["scripts/publish_release.py", "--region", state], LOGS / f"{state}-release.log")
     if rc:
-        stage_log(state, f"release: exit={rc} — re-run `run_state.py {state} finish` later; "
-                         f"it resumes from the manifest")
+        if rc == 7:
+            stage_log(state, f"release: QUOTA WALL (rc=7) — GitHub API limit hit mid-upload; "
+                             f"re-run `run_state.py {state} finish` after the window resets "
+                             f"(primary limit is hourly). Resumes from the manifest; "
+                             f"this is not a failure.")
+        else:
+            stage_log(state, f"release: exit={rc} — re-run `run_state.py {state} finish` later; "
+                             f"it resumes from the manifest")
         return rc
     # publish_release rewrote regions.json (+ maybe release-map); commit them.
     git("add", "data/regions.json", f"data/release-map-{state}.json")
