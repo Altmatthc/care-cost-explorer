@@ -170,7 +170,11 @@ def stage_tail(state: str, n: int = 3) -> str:
 
 
 # --------------------------------------------------------------------------
-REFRESH_DAYS = 45   # matches merge_shards RECONFIRM_DAYS so a refresh can write reconfirm rows
+REFRESH_DAYS = 90   # >= merge's RECONFIRM_DAYS (45), which is a floor on row
+                    # age, not an expiring window: an older row still qualifies
+                    # for a reconfirm. Sized to the realistic full-cycle time
+                    # across ~51 regions at one state per tick, so the stale
+                    # backlog stops growing faster than it is worked off.
 
 
 def refresh_due() -> list[tuple[str, str]]:
@@ -197,9 +201,37 @@ def start_next(st: dict, out: list[str]) -> None:
     st["finish_attempts"] = 0
     st["reharvested"] = False
     st["never_reharvested"] = False
-    # A published state whose data has aged past REFRESH_DAYS takes priority
-    # over the next first-pass state: trend history only grows on re-harvest,
-    # and the GitHub Actions schedule that was meant to do this never fires.
+    # Breadth-first by the user's standing choice: EVERY state gets first-pass
+    # coverage and goes live before any published region is re-harvested. A
+    # refresh costs about as much as a first pass (the 90d threshold is past
+    # build_data's 30d --max-age, so no hospital hits the skip branch; the
+    # saving is 304s avoiding download+parse, not round-trips), so letting one
+    # jump the queue directly delays a state that has no coverage at all.
+    # Refreshes therefore run only once the queue is drained.
+    if st["queue"]:
+        st["mode"] = "first"
+        state = st["queue"].pop(0)
+        st["current"] = state
+        out.append(f"{state.upper()}: registry + geocode")
+        r = subprocess.run([PY, RUN_STATE, state, "registry"], cwd=ROOT,
+                           capture_output=True, text=True)
+        if r.returncode != 0:
+            st["failed"][state] = f"registry rc={r.returncode}"
+            out.append(f"{state.upper()}: registry FAILED (rc={r.returncode}) — skipping")
+            out.append(stage_tail(state))
+            start_next(st, out)
+            return
+        out.append(stage_tail(state, 2))
+        launch_detached([RUN_STATE, state, "prices", "--workers", "4"],
+                        LOGS / f"{state}-prices-driver.out", LOGS / f"{state}-prices.rc")
+        st["phase"] = "harvest"
+        st["phase_since"] = now()
+        out.append(f"{state.upper()}: harvest launched (background)")
+        return
+
+    # Queue drained: maintenance phase. Trend history only grows on re-harvest
+    # (the GitHub Actions update-data schedule never fires), so this is the
+    # only refresh cadence.
     due = refresh_due()
     if due:
         state, upd = due[0]
@@ -212,29 +244,11 @@ def start_next(st: dict, out: list[str]) -> None:
         st["phase"] = "harvest"
         st["phase_since"] = now()
         return
+
     st["mode"] = "first"
-    if not st["queue"]:
-        st["current"] = None
-        st["phase"] = "complete"
-        out.append("program complete — queue empty (refresh cycle continues)")
-        return
-    state = st["queue"].pop(0)
-    st["current"] = state
-    out.append(f"{state.upper()}: registry + geocode")
-    r = subprocess.run([PY, RUN_STATE, state, "registry"], cwd=ROOT,
-                       capture_output=True, text=True)
-    if r.returncode != 0:
-        st["failed"][state] = f"registry rc={r.returncode}"
-        out.append(f"{state.upper()}: registry FAILED (rc={r.returncode}) — skipping")
-        out.append(stage_tail(state))
-        start_next(st, out)
-        return
-    out.append(stage_tail(state, 2))
-    launch_detached([RUN_STATE, state, "prices", "--workers", "4"],
-                    LOGS / f"{state}-prices-driver.out", LOGS / f"{state}-prices.rc")
-    st["phase"] = "harvest"
-    st["phase_since"] = now()
-    out.append(f"{state.upper()}: harvest launched (background)")
+    st["current"] = None
+    st["phase"] = "complete"
+    out.append("program complete — queue empty (refresh cycle continues)")
 
 
 def tick(st: dict) -> list[str]:
