@@ -39,6 +39,15 @@ STATE_PATH = LOGS / "state-program.json"
 RUN_STATE = str(ROOT / "scripts" / "run_state.py")
 MAX_FINISH_ATTEMPTS = 3
 
+# Harvest concurrency. The harvest parallelises across HOST GROUPS, not
+# hospitals, so useful workers are capped by the group count (TN 31, WA 30,
+# MA 26) — and ~35-48% of each state's hospitals land in the single sequential
+# `_none` group (no resolvable domain), which is the hard floor on wall time no
+# matter how many workers run. 8 roughly halves the queueing above that floor;
+# 12 adds ~10 points; past the group count it buys nothing. Workers take
+# different domains, so per-host politeness is preserved by the grouping.
+HARVEST_WORKERS = 8
+
 # Population order, minus already-published (ca, fl) and PR (skipped per user).
 DEFAULT_QUEUE = ["ny", "pa", "il", "oh", "ga", "nc", "mi", "nj", "va", "wa",
                  "az", "tn", "ma", "in", "mo", "md", "wi", "co", "mn", "sc",
@@ -222,7 +231,7 @@ def start_next(st: dict, out: list[str]) -> None:
             start_next(st, out)
             return
         out.append(stage_tail(state, 2))
-        launch_detached([RUN_STATE, state, "prices", "--workers", "4"],
+        launch_detached([RUN_STATE, state, "prices", "--workers", str(HARVEST_WORKERS)],
                         LOGS / f"{state}-prices-driver.out", LOGS / f"{state}-prices.rc")
         st["phase"] = "harvest"
         st["phase_since"] = now()
@@ -239,7 +248,7 @@ def start_next(st: dict, out: list[str]) -> None:
         st["mode"] = "refresh"
         out.append(f"{state.upper()}: refresh (last data {upd}) — registry + incremental harvest")
         subprocess.run([PY, RUN_STATE, state, "registry"], cwd=ROOT, capture_output=True, text=True)
-        launch_detached([RUN_STATE, state, "prices", "--workers", "4"],
+        launch_detached([RUN_STATE, state, "prices", "--workers", str(HARVEST_WORKERS)],
                         LOGS / f"{state}-prices-driver.out", LOGS / f"{state}-prices.rc")
         st["phase"] = "harvest"
         st["phase_since"] = now()
