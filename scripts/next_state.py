@@ -210,6 +210,8 @@ def start_next(st: dict, out: list[str]) -> None:
     st["finish_attempts"] = 0
     st["reharvested"] = False
     st["never_reharvested"] = False
+    st.pop("never_ids_regen", None)
+    st.pop("quota_wall_since", None)
     # Breadth-first by the user's standing choice: EVERY state gets first-pass
     # coverage and goes live before any published region is re-harvested. A
     # refresh costs about as much as a first pass (the 90d threshold is past
@@ -340,6 +342,23 @@ def tick(st: dict) -> list[str]:
                 st["phase_since"] = now()
                 out.append(f"{state.upper()}: {ids.count(',') + 1} hospitals never attempted "
                            f"— harvesting them before publish")
+                return out
+            # No ids file (gitignored scratch gets pruned, so an rc=5 from an
+            # earlier session loses it). The guard regenerates it on the next
+            # finish, so give that ONE tick without spending an attempt —
+            # otherwise the generic retry re-runs an identical command against
+            # a deterministic guard and dead-ends a recoverable state.
+            # Bounded by a one-shot flag: if the file is still missing after
+            # that, something else is wrong and the normal attempt budget
+            # applies rather than looping forever.
+            if not st.get("never_ids_regen"):
+                st["never_ids_regen"] = True
+                st["finish_attempts"] = max(0, st.get("finish_attempts", 1) - 1)
+                launch_detached([RUN_STATE, state, "finish"],
+                                LOGS / f"{state}-finish-driver.out", LOGS / f"{state}-finish.rc")
+                st["phase_since"] = now()
+                out.append(f"{state.upper()}: rc=5 with no ids file — re-running finish "
+                           f"to regenerate it (no attempt consumed)")
                 return out
         if rc == 7:
             # Quota wall, not a failure. The primary per-user GitHub limit
