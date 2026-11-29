@@ -643,5 +643,26 @@
    "385"
   ],
   "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-tn"
+ },
+ "wa": {
+  "file": "wa.json",
+  "updated": "2026-11-29",
+  "hospitals": 38,
+  "procedures": 58,
+  "states": [
+   "WA"
+  ],
+  "zip3": [
+   "980",
+   "981",
+   "982",
+   "983",
+   "985",
+   "986",
+   "988",
+   "991",
+   "992",
+   "993"
+  ]
  }
 }

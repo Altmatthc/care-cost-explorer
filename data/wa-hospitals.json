@@ -18,10 +18,7 @@
   "verified_source": true,
   "lat": 46.0614,
   "lng": -118.3315,
-  "mrf_url": "https://pricetransparency.providence.org/socal/live/421672806_providence-little-co-of-mary-med-center-san-pedro_standardcharges.json",
-  "geo_approx": true,
-  "price_page": "https://www.providence.org/billing-support/pricing-transparency",
-  "source_url": "https://pricetransparency.providence.org/socal/live/421672806_providence-little-co-of-mary-med-center-san-pedro_standardcharges.json"
+  "mrf_url": "https://pricetransparency.providence.org/socal/live/421672806_providence-little-co-of-mary-med-center-san-pedro_standardcharges.json"
  },
  {
   "id": "ccn-500003",
@@ -42,8 +39,7 @@
   "verified_source": false,
   "lat": 48.41751,
   "lng": -122.32393,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-500005",
@@ -64,10 +60,7 @@
   "verified_source": true,
   "lat": 47.60991,
   "lng": -122.32831,
-  "mrf_url": "https://www.vmfh.org/content/dam/vmfhorg/documents/price-transparency/910565539-1801851258_virginia-mason-medical-center_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://www.vmfh.org/billing-insurance/price-transparency",
-  "source_url": "https://www.vmfh.org/content/dam/vmfhorg/documents/price-transparency/910565539-1801851258_virginia-mason-medical-center_standardcharges.csv"
+  "mrf_url": "https://www.vmfh.org/content/dam/vmfhorg/documents/price-transparency/910565539-1801851258_virginia-mason-medical-center_standardcharges.csv"
  },
  {
   "id": "ccn-500007",
@@ -84,13 +77,11 @@
   "type": "Acute Care Hospitals",
   "stars": 4,
   "hasER": true,
-  "domain": "islandhospital.org",
+  "domain": null,
   "verified_source": true,
   "lat": 48.50285,
   "lng": -122.61574,
   "mrf_url": "https://mrfs.hyvehealthcare.com/IslandHealthSystem/910729255_island-health_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://islandhealth.org/pricing/",
   "source_url": "https://mrfs.hyvehealthcare.com/IslandHealthSystem/910729255_island-health_standardcharges.csv"
  },
  {
@@ -112,8 +103,7 @@
   "verified_source": false,
   "lat": 47.65067,
   "lng": -122.30802,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-500011",
@@ -134,8 +124,7 @@
   "verified_source": false,
   "lat": 47.45684,
   "lng": -122.34145,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-500014",
@@ -156,10 +145,7 @@
   "verified_source": true,
   "lat": 48.00006,
   "lng": -122.20801,
-  "mrf_url": "https://pricetransparency.providence.org/wamt/live/352346161_providence-regional-medical-center-everett_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.providence.org/billing-support/pricing-transparency",
-  "source_url": "https://pricetransparency.providence.org/wamt/live/352346161_providence-regional-medical-center-everett_standardcharges.json"
+  "mrf_url": "https://pricetransparency.providence.org/wamt/live/352346161_providence-regional-medical-center-everett_standardcharges.json"
  },
  {
   "id": "ccn-500015",
@@ -180,8 +166,7 @@
   "verified_source": false,
   "lat": 47.30861,
   "lng": -122.22974,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-500016",
@@ -202,8 +187,7 @@
   "verified_source": false,
   "lat": 47.9058,
   "lng": -120.5202,
-  "mrf_url": null,
-  "geo_approx": true,
+  "mrf_url": "",
   "price_page": "https://www.confluencehealth.org/patient-visitors/cost-estimator/"
  },
  {
@@ -225,10 +209,7 @@
   "verified_source": true,
   "lat": 46.71271,
   "lng": -122.9869,
-  "mrf_url": "https://pricetransparency.providence.org/wamt/live/910573108_providence-centralia-hospital_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.providence.org/billing-support/pricing-transparency",
-  "source_url": "https://pricetransparency.providence.org/wamt/live/910573108_providence-centralia-hospital_standardcharges.json"
+  "mrf_url": "https://pricetransparency.providence.org/wamt/live/910573108_providence-centralia-hospital_standardcharges.json"
  },
  {
   "id": "ccn-500021",
@@ -249,8 +230,7 @@
   "verified_source": false,
   "lat": 47.15498,
   "lng": -122.50438,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-500024",
@@ -271,10 +251,7 @@
   "verified_source": true,
   "lat": 47.05271,
   "lng": -122.84451,
-  "mrf_url": "https://pricetransparency.providence.org/wamt/live/910567732_providence-st-peter-hospital_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.providence.org/billing-support/pricing-transparency",
-  "source_url": "https://pricetransparency.providence.org/wamt/live/910567732_providence-st-peter-hospital_standardcharges.json"
+  "mrf_url": "https://pricetransparency.providence.org/wamt/live/910567732_providence-st-peter-hospital_standardcharges.json"
  },
  {
   "id": "ccn-500025",
@@ -295,10 +272,7 @@
   "verified_source": true,
   "lat": 47.60623,
   "lng": -122.31016,
-  "mrf_url": "https://pricetransparency.providence.org/swedish/live/910433740_swedish-medical-center_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.providence.org/billing-support/pricing-transparency",
-  "source_url": "https://pricetransparency.providence.org/swedish/live/910433740_swedish-medical-center_standardcharges.json"
+  "mrf_url": "https://pricetransparency.providence.org/swedish/live/910433740_swedish-medical-center_standardcharges.json"
  },
  {
   "id": "ccn-500026",
@@ -319,10 +293,7 @@
   "verified_source": true,
   "lat": 47.80323,
   "lng": -122.33562,
-  "mrf_url": "https://pricetransparency.providence.org/swedish/live/910433740_swedish-medical-center_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.providence.org/billing-support/pricing-transparency",
-  "source_url": "https://pricetransparency.providence.org/swedish/live/910433740_swedish-medical-center_standardcharges.json"
+  "mrf_url": "https://pricetransparency.providence.org/swedish/live/910433740_swedish-medical-center_standardcharges.json"
  },
  {
   "id": "ccn-500027",
@@ -343,10 +314,7 @@
   "verified_source": true,
   "lat": 47.60864,
   "lng": -122.32084,
-  "mrf_url": "https://pricetransparency.providence.org/swedish/live/910433740_swedish-medical-center_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.providence.org/billing-support/pricing-transparency",
-  "source_url": "https://pricetransparency.providence.org/swedish/live/910433740_swedish-medical-center_standardcharges.json"
+  "mrf_url": "https://pricetransparency.providence.org/swedish/live/910433740_swedish-medical-center_standardcharges.json"
  },
  {
   "id": "ccn-500030",
@@ -367,8 +335,7 @@
   "verified_source": false,
   "lat": 48.77232,
   "lng": -122.47474,
-  "mrf_url": null,
-  "geo_approx": false,
+  "mrf_url": "",
   "price_page": "https://www.peacehealth.org/patient-financial-services/hospital-pricing"
  },
  {
@@ -390,8 +357,7 @@
   "verified_source": false,
   "lat": 46.9843,
   "lng": -123.7963,
-  "mrf_url": null,
-  "geo_approx": true
+  "mrf_url": null
  },
  {
   "id": "ccn-500033",
@@ -412,10 +378,7 @@
   "verified_source": true,
   "lat": 47.13103,
   "lng": -119.26543,
-  "mrf_url": "https://wearesamaritan.org/wp-content/uploads/2026/06/916001698_grant-county-public-hospital-district-1-dba-samaritan_standardcharges.zip",
-  "geo_approx": false,
-  "price_page": "https://wearesamaritan.org/billing-insurance/price-transparency/",
-  "source_url": "https://wearesamaritan.org/wp-content/uploads/2026/06/916001698_grant-county-public-hospital-district-1-dba-samaritan_standardcharges.zip"
+  "mrf_url": "https://wearesamaritan.org/wp-content/uploads/2026/06/916001698_grant-county-public-hospital-district-1-dba-samaritan_standardcharges.zip"
  },
  {
   "id": "ccn-500036",
@@ -436,8 +399,7 @@
   "verified_source": false,
   "lat": 46.59276,
   "lng": -120.54627,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-500037",
@@ -458,8 +420,7 @@
   "verified_source": false,
   "lat": 46.3713,
   "lng": -120.31738,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-500039",
@@ -480,8 +441,7 @@
   "verified_source": false,
   "lat": 47.6563,
   "lng": -122.67686,
-  "mrf_url": null,
-  "geo_approx": false,
+  "mrf_url": "",
   "price_page": "https://harrisonmemhosp.com/patients-visitors/price-transparency/"
  },
  {
@@ -503,8 +463,7 @@
   "verified_source": false,
   "lat": 46.13096,
   "lng": -122.94134,
-  "mrf_url": null,
-  "geo_approx": false,
+  "mrf_url": "",
   "price_page": "https://www.peacehealth.org/patient-financial-services/hospital-pricing"
  },
  {
@@ -522,14 +481,11 @@
   "type": "Acute Care Hospitals",
   "stars": 3,
   "hasER": true,
-  "domain": "deaconess.com",
+  "domain": null,
   "verified_source": true,
   "lat": 47.65171,
   "lng": -117.39918,
-  "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8109/610461753_deaconess-health-system-henderson-hospital_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://search.hospitalpriceindex.com/hpi2/machineReadable/DeaconessHendersonHospital/8109",
-  "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8109/610461753_deaconess-health-system-henderson-hospital_standardcharges.csv"
+  "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8109/610461753_deaconess-health-system-henderson-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-500050",
@@ -550,8 +506,7 @@
   "verified_source": false,
   "lat": 45.62538,
   "lng": -122.58115,
-  "mrf_url": null,
-  "geo_approx": false,
+  "mrf_url": "",
   "price_page": "https://www.peacehealth.org/patient-financial-services/hospital-pricing"
  },
  {
@@ -573,9 +528,7 @@
   "verified_source": false,
   "lat": 47.62028,
   "lng": -122.18572,
-  "mrf_url": "https://cleverleypteusstatic.blob.core.windows.net/readable/1861432726_overlake-medical-center-&-clinics_standardcharges.json",
-  "geo_approx": false,
-  "source_url": "https://cleverleypteusstatic.blob.core.windows.net/readable/1861432726_overlake-medical-center-&-clinics_standardcharges.json"
+  "mrf_url": "https://cleverleypteusstatic.blob.core.windows.net/readable/1861432726_overlake-medical-center-&-clinics_standardcharges.json"
  },
  {
   "id": "ccn-500052",
@@ -596,10 +549,7 @@
   "verified_source": true,
   "lat": 47.6191,
   "lng": -122.31151,
-  "mrf_url": "https://healthy.kaiserpermanente.org/content/dam/kporg/final/documents/health-plan-documents/coverage-information/machine-readable/910511770-central-hospital-standard-charges-wa-en.csv",
-  "geo_approx": false,
-  "price_page": "https://healthy.kaiserpermanente.org/northern-california/doctors-locations/price-transparency",
-  "source_url": "https://healthy.kaiserpermanente.org/content/dam/kporg/final/documents/health-plan-documents/coverage-information/machine-readable/910511770-central-hospital-standard-charges-wa-en.csv"
+  "mrf_url": "https://healthy.kaiserpermanente.org/content/dam/kporg/final/documents/health-plan-documents/coverage-information/machine-readable/910511770-central-hospital-standard-charges-wa-en.csv"
  },
  {
   "id": "ccn-500053",
@@ -620,10 +570,7 @@
   "verified_source": true,
   "lat": 46.17706,
   "lng": -119.19046,
-  "mrf_url": "https://www.trioshealth.org/docs/ahtrioshealthlibraries/hcl/mrf3q262/82-3962056_trios-health_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://www.trioshealth.org/hospital-charges-listing",
-  "source_url": "https://www.trioshealth.org/docs/ahtrioshealthlibraries/hcl/mrf3q262/82-3962056_trios-health_standardcharges.csv"
+  "mrf_url": "https://www.trioshealth.org/docs/ahtrioshealthlibraries/hcl/mrf3q262/82-3962056_trios-health_standardcharges.csv"
  },
  {
   "id": "ccn-500054",
@@ -644,8 +591,7 @@
   "verified_source": false,
   "lat": 47.6536,
   "lng": -117.4317,
-  "mrf_url": null,
-  "geo_approx": true
+  "mrf_url": null
  },
  {
   "id": "ccn-500058",
@@ -666,10 +612,7 @@
   "verified_source": true,
   "lat": 46.28049,
   "lng": -119.28277,
-  "mrf_url": "https://pricetransparency.providence.org/wamt/live/910655392_kadlec-regional-medical-center_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.providence.org/billing-support/pricing-transparency",
-  "source_url": "https://pricetransparency.providence.org/wamt/live/910655392_kadlec-regional-medical-center_standardcharges.json"
+  "mrf_url": "https://pricetransparency.providence.org/wamt/live/910655392_kadlec-regional-medical-center_standardcharges.json"
  },
  {
   "id": "ccn-50005F",
@@ -690,8 +633,7 @@
   "verified_source": false,
   "lat": 47.10066,
   "lng": -122.55907,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-500060",
@@ -712,8 +654,7 @@
   "verified_source": false,
   "lat": 48.19116,
   "lng": -122.11763,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-500064",
@@ -734,8 +675,7 @@
   "verified_source": false,
   "lat": 47.60415,
   "lng": -122.32357,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-500072",
@@ -756,10 +696,7 @@
   "verified_source": true,
   "lat": 48.11537,
   "lng": -123.41577,
-  "mrf_url": "https://mrfs.hyvehealthcare.com/ClallamCounty/916001709_clallam-county-public-hospital-district-2-dba-olympic-medical-center_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://mrfs.hyvehealthcare.com/ClallamCounty/",
-  "source_url": "https://mrfs.hyvehealthcare.com/ClallamCounty/916001709_clallam-county-public-hospital-district-2-dba-olympic-medical-center_standardcharges.json"
+  "mrf_url": "https://mrfs.hyvehealthcare.com/ClallamCounty/916001709_clallam-county-public-hospital-district-2-dba-olympic-medical-center_standardcharges.json"
  },
  {
   "id": "ccn-500077",
@@ -780,10 +717,7 @@
   "verified_source": true,
   "lat": 47.70899,
   "lng": -117.40596,
-  "mrf_url": "https://pricetransparency.providence.org/wamt/live/352345508_providence-holy-family-hospital_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.providence.org/billing-support/pricing-transparency",
-  "source_url": "https://pricetransparency.providence.org/wamt/live/352345508_providence-holy-family-hospital_standardcharges.json"
+  "mrf_url": "https://pricetransparency.providence.org/wamt/live/352345508_providence-holy-family-hospital_standardcharges.json"
  },
  {
   "id": "ccn-500079",
@@ -804,8 +738,7 @@
   "verified_source": false,
   "lat": 47.17747,
   "lng": -122.29026,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-500084",
@@ -826,8 +759,7 @@
   "verified_source": false,
   "lat": 47.86453,
   "lng": -121.99061,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-500088",
@@ -848,10 +780,7 @@
   "verified_source": true,
   "lat": 47.4412,
   "lng": -122.21541,
-  "mrf_url": "https://www.valleymed.org/916000986-1649209230_PUBLIC-HOSPITAL-DISTRICT-NO-1-OF-KING-COUNTY-WASHINGTON-dba-VALLEY-MEDICAL-CENTER_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://www.valleymed.org/patients--visitors/billing-and-insurance/price-transparency",
-  "source_url": "https://www.valleymed.org/916000986-1649209230_PUBLIC-HOSPITAL-DISTRICT-NO-1-OF-KING-COUNTY-WASHINGTON-dba-VALLEY-MEDICAL-CENTER_standardcharges.csv"
+  "mrf_url": "https://www.valleymed.org/916000986-1649209230_PUBLIC-HOSPITAL-DISTRICT-NO-1-OF-KING-COUNTY-WASHINGTON-dba-VALLEY-MEDICAL-CENTER_standardcharges.csv"
  },
  {
   "id": "ccn-500108",
@@ -872,8 +801,7 @@
   "verified_source": false,
   "lat": 47.24578,
   "lng": -122.44875,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-500119",
@@ -894,8 +822,7 @@
   "verified_source": false,
   "lat": 47.67157,
   "lng": -117.23521,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-50011F",
@@ -916,8 +843,7 @@
   "verified_source": false,
   "lat": 47.70145,
   "lng": -117.47564,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-500124",
@@ -938,8 +864,7 @@
   "verified_source": false,
   "lat": 47.71494,
   "lng": -122.18055,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-500129",
@@ -960,8 +885,7 @@
   "verified_source": false,
   "lat": 47.26005,
   "lng": -122.45346,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-500139",
@@ -982,8 +906,7 @@
   "verified_source": false,
   "lat": 47.04168,
   "lng": -122.95113,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-500141",
@@ -1004,8 +927,7 @@
   "verified_source": false,
   "lat": 47.29299,
   "lng": -122.32291,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-500150",
@@ -1026,10 +948,7 @@
   "verified_source": true,
   "lat": 45.72181,
   "lng": -122.64792,
-  "mrf_url": "https://www.legacyhealth.org/-/media/Files/JSON/331065485_legacy-salmon-creek-medical-center_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.legacyhealth.org/Patients-and-Visitors/paying-for-your-care/estimate-hospital-costs",
-  "source_url": "https://www.legacyhealth.org/-/media/Files/JSON/331065485_legacy-salmon-creek-medical-center_standardcharges.json"
+  "mrf_url": "https://www.legacyhealth.org/-/media/Files/JSON/331065485_legacy-salmon-creek-medical-center_standardcharges.json"
  },
  {
   "id": "ccn-500151",
@@ -1046,14 +965,11 @@
   "type": "Acute Care Hospitals",
   "stars": 5,
   "hasER": true,
-  "domain": "stanthonyhospital.org",
+  "domain": null,
   "verified_source": true,
   "lat": 47.36453,
   "lng": -122.6148,
-  "mrf_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx?dbName=dbSARHCARROLLIA&type=CDMWithoutLabel&fileType=CSV",
-  "geo_approx": false,
-  "price_page": "https://apps.para-hcfs.com/PTT/FinalLinks/St_Anthony_V3.aspx",
-  "source_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx"
+  "mrf_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx"
  },
  {
   "id": "ccn-500152",
@@ -1074,10 +990,7 @@
   "verified_source": true,
   "lat": 47.53648,
   "lng": -122.02215,
-  "mrf_url": "https://pricetransparency.providence.org/swedish/live/910433740_swedish-medical-center_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.providence.org/billing-support/pricing-transparency",
-  "source_url": "https://pricetransparency.providence.org/swedish/live/910433740_swedish-medical-center_standardcharges.json"
+  "mrf_url": "https://pricetransparency.providence.org/swedish/live/910433740_swedish-medical-center_standardcharges.json"
  },
  {
   "id": "ccn-500154",
@@ -1098,8 +1011,7 @@
   "verified_source": false,
   "lat": 47.35812,
   "lng": -122.10493,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-50030F",
@@ -1120,8 +1032,7 @@
   "verified_source": false,
   "lat": 47.56215,
   "lng": -122.31116,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501301",
@@ -1142,10 +1053,7 @@
   "verified_source": true,
   "lat": 46.47484,
   "lng": -117.60275,
-  "mrf_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx?dbName=dbGCMHPOMEROYWA&type=CDMWithoutLabel&fileType=CSV",
-  "geo_approx": false,
-  "price_page": "https://apps.para-hcfs.com/PTT/FinalLinks/Garfield_V2.aspx",
-  "source_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx"
+  "mrf_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx"
  },
  {
   "id": "ccn-501302",
@@ -1166,10 +1074,7 @@
   "verified_source": true,
   "lat": 46.31272,
   "lng": -117.96912,
-  "mrf_url": "https://cchd.goredde.com/Estimator/Files/91-0741968_Columbia_County_Health_System_Standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://cchd.goredde.com/Estimator/",
-  "source_url": "https://cchd.goredde.com/Estimator/Files/91-0741968_Columbia_County_Health_System_Standardcharges.csv"
+  "mrf_url": "https://cchd.goredde.com/Estimator/Files/91-0741968_Columbia_County_Health_System_Standardcharges.csv"
  },
  {
   "id": "ccn-501303",
@@ -1186,14 +1091,11 @@
   "type": "Critical Access Hospitals",
   "stars": null,
   "hasER": true,
-  "domain": "willapaharborhospital.com",
+  "domain": null,
   "verified_source": true,
   "lat": 46.66223,
   "lng": -123.81156,
-  "mrf_url": "https://apim.services.craneware.com/api-pricing-transparency/api/public/34ac41c1e7d6ab1cdbf6e81b5b7c3142/charges/mrf",
-  "geo_approx": false,
-  "price_page": "https://willapaharborhospital.com/price-transparency/",
-  "source_url": "https://apim.services.craneware.com/api-pricing-transparency/api/public/34ac41c1e7d6ab1cdbf6e81b5b7c3142/charges/mrf"
+  "mrf_url": "https://apim.services.craneware.com/api-pricing-transparency/api/public/34ac41c1e7d6ab1cdbf6e81b5b7c3142/charges/mrf"
  },
  {
   "id": "ccn-501304",
@@ -1210,14 +1112,11 @@
   "type": "Critical Access Hospitals",
   "stars": 2,
   "hasER": true,
-  "domain": "summitpacificmedicalcenter.org",
+  "domain": null,
   "verified_source": true,
   "lat": 47.0064,
   "lng": -123.39137,
-  "mrf_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx?dbName=dbSPMCELMAWA&type=CDMWithoutLabel&fileType=CSV",
-  "geo_approx": false,
-  "price_page": "https://summitpacificmedicalcenter.org/patient-price-information-list/",
-  "source_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx"
+  "mrf_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx"
  },
  {
   "id": "ccn-501305",
@@ -1238,10 +1137,7 @@
   "verified_source": true,
   "lat": 47.65794,
   "lng": -118.14646,
-  "mrf_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx?dbName=dbLincolnHospitalWA&type=CDMWithoutLabel&fileType=CSV",
-  "geo_approx": false,
-  "price_page": "https://apps.para-hcfs.com/PTT/FinalLinks/Lincoln_V2.aspx",
-  "source_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx"
+  "mrf_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx"
  },
  {
   "id": "ccn-501307",
@@ -1262,8 +1158,7 @@
   "verified_source": false,
   "lat": 47.33152,
   "lng": -118.68152,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501308",
@@ -1280,14 +1175,11 @@
   "type": "Critical Access Hospitals",
   "stars": null,
   "hasER": true,
-  "domain": "couleemedicalcenter.com",
+  "domain": "couleemedical.goredde.com",
   "verified_source": true,
   "lat": 47.94232,
   "lng": -119.00565,
-  "mrf_url": "https://couleemedical.goredde.com/Estimator/Files/91-1557904_Coulee_Medical_Center_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://couleemedical.goredde.com/Estimator/",
-  "source_url": "https://couleemedical.goredde.com/Estimator/Files/91-1557904_Coulee_Medical_Center_standardcharges.csv"
+  "mrf_url": "https://couleemedical.goredde.com/Estimator/Files/91-1557904_Coulee_Medical_Center_standardcharges.csv"
  },
  {
   "id": "ccn-501309",
@@ -1308,10 +1200,7 @@
   "verified_source": true,
   "lat": 48.27815,
   "lng": -117.71148,
-  "mrf_url": "https://pricetransparency.providence.org/norcal/live/814791043_providence-st-joseph-hospital-eureka_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.providence.org/billing-support/pricing-transparency",
-  "source_url": "https://pricetransparency.providence.org/norcal/live/814791043_providence-st-joseph-hospital-eureka_standardcharges.json"
+  "mrf_url": "https://pricetransparency.providence.org/norcal/live/814791043_providence-st-joseph-hospital-eureka_standardcharges.json"
  },
  {
   "id": "ccn-501310",
@@ -1332,31 +1221,7 @@
   "verified_source": false,
   "lat": 48.18213,
   "lng": -117.04854,
-  "mrf_url": null,
-  "geo_approx": false
- },
- {
-  "id": "ccn-501311",
-  "ccn": "501311",
-  "name": "East Adams Rural Hospital",
-  "system": "Government - Hospital District Or Authority",
-  "ownership": "Government - Hospital District or Authority",
-  "city": "Ritzville",
-  "state": "WA",
-  "county": "Adams",
-  "address": "903 South Adams",
-  "zip": "99169",
-  "phone": "(509) 659-1200",
-  "type": "Critical Access Hospitals",
-  "stars": null,
-  "hasER": true,
-  "domain": "arh.org",
-  "verified_source": false,
-  "lat": 47.12098,
-  "lng": -118.37216,
-  "mrf_url": null,
-  "geo_approx": false,
-  "price_page": "https://www.arh.org/price-transparency"
+  "mrf_url": null
  },
  {
   "id": "ccn-501312",
@@ -1377,8 +1242,7 @@
   "verified_source": false,
   "lat": 46.20897,
   "lng": -119.76365,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501313",
@@ -1399,8 +1263,7 @@
   "verified_source": false,
   "lat": 47.59663,
   "lng": -120.65626,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501314",
@@ -1421,8 +1284,7 @@
   "verified_source": false,
   "lat": 46.31165,
   "lng": -124.04328,
-  "mrf_url": null,
-  "geo_approx": false,
+  "mrf_url": "",
   "price_page": "https://www.oceanbeachhealth.com/patient-information/"
  },
  {
@@ -1444,8 +1306,7 @@
   "verified_source": false,
   "lat": 45.72308,
   "lng": -121.47047,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501316",
@@ -1466,8 +1327,7 @@
   "verified_source": false,
   "lat": 45.82057,
   "lng": -120.81219,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501317",
@@ -1484,14 +1344,11 @@
   "type": "Critical Access Hospitals",
   "stars": null,
   "hasER": true,
-  "domain": "columbiabasinhospital.org",
+  "domain": null,
   "verified_source": true,
   "lat": 47.31536,
   "lng": -119.54725,
-  "mrf_url": "https://cbh.goredde.com/Estimator/Files/91-6001946_Columbia_Basin_Hospital_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://cbh.goredde.com/Estimator/",
-  "source_url": "https://cbh.goredde.com/Estimator/Files/91-6001946_Columbia_Basin_Hospital_standardcharges.csv"
+  "mrf_url": "https://cbh.goredde.com/Estimator/Files/91-6001946_Columbia_Basin_Hospital_standardcharges.csv"
  },
  {
   "id": "ccn-501318",
@@ -1508,14 +1365,11 @@
   "type": "Critical Access Hospitals",
   "stars": null,
   "hasER": true,
-  "domain": "othellocommunityhospital.org",
+  "domain": null,
   "verified_source": true,
   "lat": 46.82951,
   "lng": -119.15443,
-  "mrf_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx?dbName=dbOthelloCommunity&type=CDMWithoutLabel&fileType=CSV",
-  "geo_approx": false,
-  "price_page": "https://apps.para-hcfs.com/PTT/FinalLinks/Othello_V2.aspx",
-  "source_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx"
+  "mrf_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx"
  },
  {
   "id": "ccn-501319",
@@ -1536,8 +1390,7 @@
   "verified_source": false,
   "lat": 46.55588,
   "lng": -122.27985,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501320",
@@ -1558,8 +1411,7 @@
   "verified_source": false,
   "lat": 47.23111,
   "lng": -119.8691,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501321",
@@ -1580,8 +1432,7 @@
   "verified_source": false,
   "lat": 48.70754,
   "lng": -119.43882,
-  "mrf_url": null,
-  "geo_approx": false,
+  "mrf_url": "",
   "price_page": "https://apps.para-hcfs.com/PTT/FinalLinks/North_Valley_V2.aspx"
  },
  {
@@ -1603,8 +1454,7 @@
   "verified_source": false,
   "lat": 48.65435,
   "lng": -118.72128,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501323",
@@ -1621,14 +1471,11 @@
   "type": "Critical Access Hospitals",
   "stars": 3,
   "hasER": true,
-  "domain": "jeffersonhealthcare.org",
+  "domain": "hcahealthcare.com",
   "verified_source": true,
   "lat": 48.1063,
   "lng": -122.79024,
-  "mrf_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx?dbName=dbJGHPORTTOWNSENDWA&type=CDMWithoutLabel&fileType=CSV",
-  "geo_approx": false,
-  "price_page": "https://apps.para-hcfs.com/PTT/FinalLinks/Jefferson_V2.aspx",
-  "source_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx"
+  "mrf_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx"
  },
  {
   "id": "ccn-501324",
@@ -1649,8 +1496,7 @@
   "verified_source": false,
   "lat": 48.10679,
   "lng": -119.78264,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501325",
@@ -1671,8 +1517,7 @@
   "verified_source": false,
   "lat": 47.94666,
   "lng": -124.3923,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501326",
@@ -1693,10 +1538,7 @@
   "verified_source": true,
   "lat": 48.5412,
   "lng": -117.89295,
-  "mrf_url": "https://pricetransparency.providence.org/wamt/live/320260353_providence-mount-carmel-hospital_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.providence.org/billing-support/pricing-transparency",
-  "source_url": "https://pricetransparency.providence.org/wamt/live/320260353_providence-mount-carmel-hospital_standardcharges.json"
+  "mrf_url": "https://pricetransparency.providence.org/wamt/live/320260353_providence-mount-carmel-hospital_standardcharges.json"
  },
  {
   "id": "ccn-501327",
@@ -1717,8 +1559,7 @@
   "verified_source": false,
   "lat": 46.86964,
   "lng": -117.37436,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501328",
@@ -1739,8 +1580,7 @@
   "verified_source": false,
   "lat": 48.39704,
   "lng": -119.54509,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501329",
@@ -1761,10 +1601,7 @@
   "verified_source": true,
   "lat": 48.4955,
   "lng": -122.27601,
-  "mrf_url": "https://apim.services.craneware.com/api-pricing-transparency/api/public/51492878d96ce15d3ad32eec16ccc830/charges/mrf",
-  "geo_approx": false,
-  "price_page": "https://www.peacehealth.org/patient-financial-services/hospital-pricing",
-  "source_url": "https://apim.services.craneware.com/api-pricing-transparency/api/public/51492878d96ce15d3ad32eec16ccc830/charges/mrf"
+  "mrf_url": "https://apim.services.craneware.com/api-pricing-transparency/api/public/51492878d96ce15d3ad32eec16ccc830/charges/mrf"
  },
  {
   "id": "ccn-501330",
@@ -1785,8 +1622,7 @@
   "verified_source": false,
   "lat": 46.32234,
   "lng": -120.00699,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501331",
@@ -1807,8 +1643,7 @@
   "verified_source": false,
   "lat": 46.71529,
   "lng": -117.18115,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501332",
@@ -1829,8 +1664,7 @@
   "verified_source": false,
   "lat": 46.40357,
   "lng": -117.05444,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501333",
@@ -1851,8 +1685,7 @@
   "verified_source": false,
   "lat": 46.98745,
   "lng": -120.53682,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501334",
@@ -1873,10 +1706,7 @@
   "verified_source": false,
   "lat": 47.8361,
   "lng": -119.99311,
-  "mrf_url": "https://lakechelanhealth.org/wp-content/uploads/2021/01/91-0881595_LakeChelanCommunityHospital_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://apps.para-hcfs.com/PTT/FinalLinks/LakeChelanComm.aspx",
-  "source_url": "https://lakechelanhealth.org/wp-content/uploads/2021/01/91-0881595_LakeChelanCommunityHospital_standardcharges.csv"
+  "mrf_url": "https://lakechelanhealth.org/wp-content/uploads/2021/01/91-0881595_LakeChelanCommunityHospital_standardcharges.csv"
  },
  {
   "id": "ccn-501335",
@@ -1897,8 +1727,7 @@
   "verified_source": false,
   "lat": 47.20838,
   "lng": -121.98815,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501336",
@@ -1919,8 +1748,7 @@
   "verified_source": false,
   "lat": 47.2264,
   "lng": -123.11602,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-501337",
@@ -1941,10 +1769,7 @@
   "verified_source": true,
   "lat": 46.23464,
   "lng": -119.09438,
-  "mrf_url": "https://www.yourlourdes.com/docs/ahlourdeshealthlibraries/hcl/mrf3q263/364850536_lourdes-health_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://www.yourlourdes.com/hospital-charges-listing",
-  "source_url": "https://www.yourlourdes.com/docs/ahlourdeshealthlibraries/hcl/mrf3q263/364850536_lourdes-health_standardcharges.csv"
+  "mrf_url": "https://www.yourlourdes.com/docs/ahlourdeshealthlibraries/hcl/mrf3q263/364850536_lourdes-health_standardcharges.csv"
  },
  {
   "id": "ccn-501338",
@@ -1965,10 +1790,7 @@
   "verified_source": true,
   "lat": 47.51226,
   "lng": -121.88473,
-  "mrf_url": "https://snoqualmievalleyhealth.org/wp-content/uploads/2026/04/910908129_PublicHospitalDistrictNo4KingCountyWA_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://snoqualmiehospital.org/",
-  "source_url": "https://snoqualmievalleyhealth.org/wp-content/uploads/2026/04/910908129_PublicHospitalDistrictNo4KingCountyWA_standardcharges.csv"
+  "mrf_url": "https://snoqualmievalleyhealth.org/wp-content/uploads/2026/04/910908129_PublicHospitalDistrictNo4KingCountyWA_standardcharges.csv"
  },
  {
   "id": "ccn-501339",
@@ -1985,12 +1807,13 @@
   "type": "Critical Access Hospitals",
   "stars": 2,
   "hasER": true,
-  "domain": null,
-  "verified_source": false,
+  "domain": "whidbeyhealth.org",
+  "verified_source": true,
   "lat": 48.21418,
   "lng": -122.68603,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://whidbeyhealth.org/wp-content/uploads/CMS/910843135_whidbeyhealth-medical-center_standardcharges.csv",
+  "price_page": "https://whidbeyhealth.org/patients-visitors/financial-services/price-transparency/",
+  "source_url": "https://whidbeyhealth.org/wp-content/uploads/CMS/910843135_whidbeyhealth-medical-center_standardcharges.csv"
  },
  {
   "id": "ccn-501340",
@@ -2011,10 +1834,7 @@
   "verified_source": true,
   "lat": 48.5454,
   "lng": -123.0947,
-  "mrf_url": "https://apim.services.craneware.com/api-pricing-transparency/api/public/17195844a80108c8ef58c2ef7b741afc/charges/mrf",
-  "geo_approx": true,
-  "price_page": "https://www.peacehealth.org/patient-financial-services/hospital-pricing",
-  "source_url": "https://apim.services.craneware.com/api-pricing-transparency/api/public/17195844a80108c8ef58c2ef7b741afc/charges/mrf"
+  "mrf_url": "https://apim.services.craneware.com/api-pricing-transparency/api/public/17195844a80108c8ef58c2ef7b741afc/charges/mrf"
  },
  {
   "id": "ccn-503300",
@@ -2035,10 +1855,7 @@
   "verified_source": true,
   "lat": 47.66445,
   "lng": -122.2831,
-  "mrf_url": "https://www.seattlechildrens.org/globalassets/documents/for-patients-and-families/910564748_seattle-childrens-hospital_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://www.seattlechildrens.org/clinics/paying-for-care/price-transparency/",
-  "source_url": "https://www.seattlechildrens.org/globalassets/documents/for-patients-and-families/910564748_seattle-childrens-hospital_standardcharges.csv"
+  "mrf_url": "https://www.seattlechildrens.org/globalassets/documents/for-patients-and-families/910564748_seattle-childrens-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-503301",
@@ -2059,8 +1876,7 @@
   "verified_source": false,
   "lat": 47.26003,
   "lng": -122.45346,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-503302",
@@ -2081,7 +1897,6 @@
   "verified_source": false,
   "lat": 47.65134,
   "lng": -117.42516,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  }
 ]
