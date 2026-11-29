@@ -7654,5 +7654,41 @@
   "last_modified": "Thu, 30 Apr 2026 18:38:57 GMT",
   "length": "1506596",
   "seen": null
+ },
+ "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/620475842_saint-thomas-rutherford-hospital_standardcharges.csv": {
+  "etag": "87f01616f03545588ee6888d53556e35:dtagent10349261020121938WcpZ",
+  "last_modified": "Thu, 02 Apr 2026 16:19:47 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/620347580-1629025648_saint-thomas-west-hospital_standardcharges.csv": {
+  "etag": "9307a89c0c214d25988df7c8ca1f769b:dtagent10349261020121938WcpZ",
+  "last_modified": "Mon, 30 Mar 2026 22:13:51 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-1113737_TRISTAR-CENTENNIAL-MEDICAL-CENTER_standardcharges.json": {
+  "etag": "\"0x8DF2FC1EC9BE8FC\"",
+  "last_modified": "Wed, 21 Oct 2026 22:23:25 GMT",
+  "length": "593281105",
+  "seen": null
+ },
+ "https://www.mauryregional.com/clientfiles/getfile/626002623_maury-regional-medical-center_standardcharges.csv": {
+  "etag": null,
+  "last_modified": null,
+  "length": null,
+  "seen": null
+ },
+ "https://www.regionalonehealth.org/wp-content/uploads/2026/03/621113169_shelby-county-health-care_standardcharges.csv": {
+  "etag": "",
+  "last_modified": "Thu, 26 Mar 2026 13:14:34 GMT",
+  "length": "118878011",
+  "seen": null
+ },
+ "https://www.deltaspecialtyhospital.com/wp-content/uploads/pricing/2026/188/62-1650705_DMC-Memphis_LLC_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Thu, 01 Jan 2026 10:45:37 GMT",
+  "length": null,
+  "seen": null
  }
 }

@@ -18,10 +18,7 @@
   "verified_source": true,
   "lat": 35.6395,
   "lng": -88.83289,
-  "mrf_url": "https://www.wth.org/wp-content/uploads/standard-charges/62-6010402_JH_standard_Charges.csv",
-  "geo_approx": false,
-  "price_page": "https://www.wth.org/financial-assistance-billing/hospital-charges/",
-  "source_url": "https://www.wth.org/wp-content/uploads/standard-charges/62-6010402_JH_standard_Charges.csv"
+  "mrf_url": "https://www.wth.org/wp-content/uploads/standard-charges/62-6010402_JH_standard_Charges.csv"
  },
  {
   "id": "ccn-440003",
@@ -42,8 +39,7 @@
   "verified_source": false,
   "lat": 36.3912,
   "lng": -86.43531,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440006",
@@ -64,10 +60,7 @@
   "verified_source": true,
   "lat": 36.2445,
   "lng": -86.75643,
-  "mrf_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-1560757_TRISTAR-SKYLINE-MEDICAL-CENTER_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.tristarhealth.com/patient-resources/patient-financial-resources/pricing-transparency-cms-required-file-of-standard-charges",
-  "source_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-1560757_TRISTAR-SKYLINE-MEDICAL-CENTER_standardcharges.json"
+  "mrf_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-1560757_TRISTAR-SKYLINE-MEDICAL-CENTER_standardcharges.json"
  },
  {
   "id": "ccn-440007",
@@ -88,8 +81,7 @@
   "verified_source": false,
   "lat": 35.4978,
   "lng": -86.07795,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440008",
@@ -110,8 +102,7 @@
   "verified_source": false,
   "lat": 35.65414,
   "lng": -88.39841,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440009",
@@ -132,8 +123,7 @@
   "verified_source": false,
   "lat": 35.94257,
   "lng": -85.0228,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440011",
@@ -154,8 +144,7 @@
   "verified_source": false,
   "lat": 35.75503,
   "lng": -83.95923,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440012",
@@ -176,8 +165,7 @@
   "verified_source": false,
   "lat": 36.5686,
   "lng": -82.1819,
-  "mrf_url": null,
-  "geo_approx": true
+  "mrf_url": null
  },
  {
   "id": "ccn-440015",
@@ -198,8 +186,7 @@
   "verified_source": false,
   "lat": 35.93982,
   "lng": -83.94884,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440016",
@@ -220,10 +207,7 @@
   "verified_source": true,
   "lat": 36.02352,
   "lng": -88.41341,
-  "mrf_url": "https://sites.bmhcc.org/-/media/Pricing-Documents/TN/621166050_baptist-memorial-hospitalcarroll-county_standardcharges.zip",
-  "geo_approx": false,
-  "price_page": "https://www.baptistonline.org/estimate-my-costs",
-  "source_url": "https://sites.bmhcc.org/-/media/Pricing-Documents/TN/621166050_baptist-memorial-hospitalcarroll-county_standardcharges.zip"
+  "mrf_url": "https://sites.bmhcc.org/-/media/Pricing-Documents/TN/621166050_baptist-memorial-hospitalcarroll-county_standardcharges.zip"
  },
  {
   "id": "ccn-440017",
@@ -244,8 +228,7 @@
   "verified_source": false,
   "lat": 36.55229,
   "lng": -82.55333,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440018",
@@ -266,8 +249,7 @@
   "verified_source": false,
   "lat": 36.34443,
   "lng": -82.24892,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440020",
@@ -288,8 +270,7 @@
   "verified_source": false,
   "lat": 35.19121,
   "lng": -87.00432,
-  "mrf_url": null,
-  "geo_approx": false,
+  "mrf_url": "",
   "price_page": "https://www.southerntnpulaski.com/hospital-charges-listing"
  },
  {
@@ -311,8 +292,7 @@
   "verified_source": false,
   "lat": 35.91767,
   "lng": -86.817,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440030",
@@ -329,14 +309,11 @@
   "type": "Acute Care Hospitals",
   "stars": 2,
   "hasER": true,
-  "domain": "morristownhamblen.com",
+  "domain": null,
   "verified_source": true,
   "lat": 36.21198,
   "lng": -83.30442,
-  "mrf_url": "https://mrfs.hyvehealthcare.com/CovenantHealth/620545814_morristown-hamblen-hospital-association_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.covenanthealth.com/patients-visitors/price-estimation/",
-  "source_url": "https://mrfs.hyvehealthcare.com/CovenantHealth/620545814_morristown-hamblen-hospital-association_standardcharges.json"
+  "mrf_url": "https://mrfs.hyvehealthcare.com/CovenantHealth/620545814_morristown-hamblen-hospital-association_standardcharges.json"
  },
  {
   "id": "ccn-440031",
@@ -357,8 +334,7 @@
   "verified_source": false,
   "lat": 35.88944,
   "lng": -84.5558,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440032",
@@ -379,8 +355,7 @@
   "verified_source": false,
   "lat": 36.39917,
   "lng": -83.01406,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440033",
@@ -401,10 +376,7 @@
   "verified_source": true,
   "lat": 36.38802,
   "lng": -84.11268,
-  "mrf_url": "https://www.tennovalafollette.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/452528273_tennova-lafollette-medical-center_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://www.tennovalafollette.com/pricing-information",
-  "source_url": "https://www.tennovalafollette.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/452528273_tennova-lafollette-medical-center_standardcharges.csv"
+  "mrf_url": "https://www.tennovalafollette.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/452528273_tennova-lafollette-medical-center_standardcharges.csv"
  },
  {
   "id": "ccn-440034",
@@ -425,8 +397,7 @@
   "verified_source": false,
   "lat": 36.02409,
   "lng": -84.24318,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440035",
@@ -447,8 +418,7 @@
   "verified_source": false,
   "lat": 36.5801,
   "lng": -87.27059,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440039",
@@ -469,8 +439,7 @@
   "verified_source": false,
   "lat": 36.14265,
   "lng": -86.80133,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440046",
@@ -491,10 +460,7 @@
   "verified_source": true,
   "lat": 36.07205,
   "lng": -87.37517,
-  "mrf_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-1620866_TRISTAR-HORIZON-MEDICAL-CENTER_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.tristarhealth.com/patient-resources/patient-financial-resources/pricing-transparency-cms-required-file-of-standard-charges",
-  "source_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-1620866_TRISTAR-HORIZON-MEDICAL-CENTER_standardcharges.json"
+  "mrf_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-1620866_TRISTAR-HORIZON-MEDICAL-CENTER_standardcharges.json"
  },
  {
   "id": "ccn-440048",
@@ -515,10 +481,7 @@
   "verified_source": true,
   "lat": 35.13068,
   "lng": -89.86044,
-  "mrf_url": "https://sites.bmhcc.org/-/media/Pricing-Documents/TN/620123940_baptist-memorial-hospital_standardcharges.zip",
-  "geo_approx": false,
-  "price_page": "https://www.baptistonline.org/estimate-my-costs",
-  "source_url": "https://sites.bmhcc.org/-/media/Pricing-Documents/TN/620123940_baptist-memorial-hospital_standardcharges.zip"
+  "mrf_url": "https://sites.bmhcc.org/-/media/Pricing-Documents/TN/620123940_baptist-memorial-hospital_standardcharges.zip"
  },
  {
   "id": "ccn-440049",
@@ -539,8 +502,7 @@
   "verified_source": false,
   "lat": 35.13708,
   "lng": -90.01966,
-  "mrf_url": null,
-  "geo_approx": false,
+  "mrf_url": "",
   "price_page": "https://www.methodisthealth.org/financial-assistance/price-transparency"
  },
  {
@@ -562,8 +524,7 @@
   "verified_source": false,
   "lat": 36.17357,
   "lng": -82.79316,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440053",
@@ -585,8 +546,6 @@
   "lat": 35.86039,
   "lng": -86.42085,
   "mrf_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/620475842_saint-thomas-rutherford-hospital_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://healthcare.ascension.org/price-transparency",
   "source_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/620475842_saint-thomas-rutherford-hospital_standardcharges.csv"
  },
  {
@@ -604,14 +563,11 @@
   "type": "Acute Care Hospitals",
   "stars": 2,
   "hasER": true,
-  "domain": "tennovajefferson.com",
+  "domain": "hcahealthcare.com",
   "verified_source": true,
   "lat": 36.10763,
   "lng": -83.51898,
-  "mrf_url": "https://www.tennovajefferson.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/452528414_tennova-jefferson-memorial-hospital_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://www.tennovajefferson.com/pricing-information",
-  "source_url": "https://www.tennovajefferson.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/452528414_tennova-jefferson-memorial-hospital_standardcharges.csv"
+  "mrf_url": "https://www.tennovajefferson.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/452528414_tennova-jefferson-memorial-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-440057",
@@ -628,14 +584,11 @@
   "type": "Acute Care Hospitals",
   "stars": null,
   "hasER": true,
-  "domain": "claibornemedicalcenter.com",
+  "domain": null,
   "verified_source": true,
   "lat": 36.471,
   "lng": -83.5552,
-  "mrf_url": "https://mrfs.hyvehealthcare.com/CovenantHealth/464420358_claiborne-medical-center_standardcharges.json",
-  "geo_approx": true,
-  "price_page": "https://www.covenanthealth.com/patients-visitors/price-estimation/",
-  "source_url": "https://mrfs.hyvehealthcare.com/CovenantHealth/464420358_claiborne-medical-center_standardcharges.json"
+  "mrf_url": "https://mrfs.hyvehealthcare.com/CovenantHealth/464420358_claiborne-medical-center_standardcharges.json"
  },
  {
   "id": "ccn-440058",
@@ -656,8 +609,7 @@
   "verified_source": false,
   "lat": 35.17598,
   "lng": -86.09102,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440059",
@@ -678,8 +630,7 @@
   "verified_source": false,
   "lat": 36.17011,
   "lng": -85.50946,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440060",
@@ -700,8 +651,7 @@
   "verified_source": false,
   "lat": 35.91344,
   "lng": -88.75369,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440061",
@@ -722,10 +672,7 @@
   "verified_source": false,
   "lat": 36.33426,
   "lng": -88.86687,
-  "mrf_url": "https://www.wth.org/wp-content/uploads/2022/11/82-5187448_Volunteer_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://www.wth.org/financial-assistance-billing/hospital-charges/",
-  "source_url": "https://www.wth.org/wp-content/uploads/2022/11/82-5187448_Volunteer_standardcharges.csv"
+  "mrf_url": "https://www.wth.org/wp-content/uploads/2022/11/82-5187448_Volunteer_standardcharges.csv"
  },
  {
   "id": "ccn-440063",
@@ -746,8 +693,7 @@
   "verified_source": false,
   "lat": 36.3086,
   "lng": -82.38646,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440065",
@@ -768,10 +714,7 @@
   "verified_source": true,
   "lat": 36.5018,
   "lng": -86.8769,
-  "mrf_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/85-4366763_TRISTAR-NORTHCREST-MEDICAL-CENTER_standardcharges.json",
-  "geo_approx": true,
-  "price_page": "https://www.tristarhealth.com/patient-resources/patient-financial-resources/pricing-transparency-cms-required-file-of-standard-charges",
-  "source_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/85-4366763_TRISTAR-NORTHCREST-MEDICAL-CENTER_standardcharges.json"
+  "mrf_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/85-4366763_TRISTAR-NORTHCREST-MEDICAL-CENTER_standardcharges.json"
  },
  {
   "id": "ccn-440068",
@@ -792,10 +735,7 @@
   "verified_source": true,
   "lat": 35.4406,
   "lng": -84.60825,
-  "mrf_url": "https://www.starrregional.com/docs/ahstarrregionalmedicalcenterlibraries/hcl/mrf3q26/621866028_athens-etowah-starr-regional_standardcharges.csv.zip",
-  "geo_approx": false,
-  "price_page": "https://www.starrregional.com/hospital-charges-listing",
-  "source_url": "https://www.starrregional.com/docs/ahstarrregionalmedicalcenterlibraries/hcl/mrf3q26/621866028_athens-etowah-starr-regional_standardcharges.csv.zip"
+  "mrf_url": "https://www.starrregional.com/docs/ahstarrregionalmedicalcenterlibraries/hcl/mrf3q26/621866028_athens-etowah-starr-regional_standardcharges.csv.zip"
  },
  {
   "id": "ccn-440072",
@@ -816,10 +756,7 @@
   "verified_source": false,
   "lat": 36.04737,
   "lng": -89.38091,
-  "mrf_url": "https://www.wth.org/wp-content/uploads/2022/11/82-5179383_Dyersburg_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://www.wth.org/financial-assistance-billing/hospital-charges/",
-  "source_url": "https://www.wth.org/wp-content/uploads/2022/11/82-5179383_Dyersburg_standardcharges.csv"
+  "mrf_url": "https://www.wth.org/wp-content/uploads/2022/11/82-5179383_Dyersburg_standardcharges.csv"
  },
  {
   "id": "ccn-440073",
@@ -837,11 +774,12 @@
   "stars": 3,
   "hasER": true,
   "domain": "mauryregional.com",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 35.6073,
   "lng": -87.06426,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://www.mauryregional.com/clientfiles/getfile/626002623_maury-regional-medical-center_standardcharges.csv",
+  "price_page": "https://mauryregional.com/billing-and-insurance/understanding-charges/price-transparency/",
+  "source_url": "https://www.mauryregional.com/clientfiles/getfile/626002623_maury-regional-medical-center_standardcharges.csv"
  },
  {
   "id": "ccn-440081",
@@ -858,14 +796,11 @@
   "type": "Acute Care Hospitals",
   "stars": 5,
   "hasER": true,
-  "domain": "lecontemedicalcenter.com",
+  "domain": null,
   "verified_source": true,
   "lat": 35.85509,
   "lng": -83.53838,
-  "mrf_url": "https://mrfs.hyvehealthcare.com/CovenantHealth/621114867_leconte-medical-center_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.covenanthealth.com/patients-visitors/price-estimation/",
-  "source_url": "https://mrfs.hyvehealthcare.com/CovenantHealth/621114867_leconte-medical-center_standardcharges.json"
+  "mrf_url": "https://mrfs.hyvehealthcare.com/CovenantHealth/621114867_leconte-medical-center_standardcharges.json"
  },
  {
   "id": "ccn-440082",
@@ -887,8 +822,6 @@
   "lat": 36.12765,
   "lng": -86.84386,
   "mrf_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/620347580-1629025648_saint-thomas-west-hospital_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://healthcare.ascension.org/price-transparency",
   "source_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/620347580-1629025648_saint-thomas-west-hospital_standardcharges.csv"
  },
  {
@@ -910,8 +843,7 @@
   "verified_source": false,
   "lat": 35.60031,
   "lng": -84.46423,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440091",
@@ -928,14 +860,11 @@
   "type": "Acute Care Hospitals",
   "stars": 5,
   "hasER": false,
-  "domain": "memorialhealthcare.org",
+  "domain": "memorialhcs.org",
   "verified_source": true,
   "lat": 35.03987,
   "lng": -85.26035,
-  "mrf_url": "https://memorialhealthcare.org/wp-content/uploads/2026/03/381358208_memorial-healthcare_standardcharges-1.json",
-  "geo_approx": false,
-  "price_page": "https://memorialhealthcare.org/patient-information/price-transparency/",
-  "source_url": "https://memorialhealthcare.org/wp-content/uploads/2026/03/381358208_memorial-healthcare_standardcharges-1.json"
+  "mrf_url": "https://memorialhealthcare.org/wp-content/uploads/2026/03/381358208_memorial-healthcare_standardcharges-1.json"
  },
  {
   "id": "ccn-440102",
@@ -957,8 +886,6 @@
   "lat": 35.14801,
   "lng": -86.5549,
   "mrf_url": "https://hhlincolnhealth.org/wp-content/uploads/882472117_hh-health-system-lincoln-inc_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://hhlincolnhealth.org/patients-visitors/price-transparency/",
   "source_url": "https://hhlincolnhealth.org/wp-content/uploads/882472117_hh-health-system-lincoln-inc_standardcharges.csv"
  },
  {
@@ -980,10 +907,7 @@
   "verified_source": true,
   "lat": 35.04783,
   "lng": -85.29055,
-  "mrf_url": "https://erlanger.pt.panaceainc.com/MRFDownload/erlanger/baroness",
-  "geo_approx": false,
-  "price_page": "https://www.erlanger.org/patient-and-family-resources/billing-and-insurance/price-transparency",
-  "source_url": "https://erlanger.pt.panaceainc.com/MRFDownload/erlanger/baroness"
+  "mrf_url": "https://erlanger.pt.panaceainc.com/MRFDownload/erlanger/baroness"
  },
  {
   "id": "ccn-440109",
@@ -1000,19 +924,16 @@
   "type": "Acute Care Hospitals",
   "stars": 2,
   "hasER": true,
-  "domain": "hardinmedicalcenter.org",
+  "domain": null,
   "verified_source": true,
   "lat": 35.2272,
   "lng": -88.23048,
-  "mrf_url": "https://mrfs.hyvehealthcare.com/HardinCountyGeneralHospital/626002428_hardin-medical-center_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://www.hardinmedicalcenter.org/pricing-transparency",
-  "source_url": "https://mrfs.hyvehealthcare.com/HardinCountyGeneralHospital/626002428_hardin-medical-center_standardcharges.csv"
+  "mrf_url": "https://mrfs.hyvehealthcare.com/HardinCountyGeneralHospital/626002428_hardin-medical-center_standardcharges.csv"
  },
  {
   "id": "ccn-440110",
   "ccn": "440110",
-  "name": "Fort Loudoun Medical Center",
+  "name": "Fort Loudon Medical Center",
   "system": "Voluntary Non-Profit - Other",
   "ownership": "Voluntary non-profit - Other",
   "city": "Lenoir City",
@@ -1023,13 +944,12 @@
   "phone": "(865) 271-6000",
   "type": "Acute Care Hospitals",
   "stars": 4,
-  "hasER": true,
+  "hasER": false,
   "domain": null,
   "verified_source": false,
   "lat": 35.82538,
   "lng": -84.2711,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440111",
@@ -1050,10 +970,7 @@
   "verified_source": true,
   "lat": 36.16631,
   "lng": -86.8056,
-  "mrf_url": "https://hospitalpricedisclosure.com/download.aspx?pi=9g8QBtWNOUgTiaQxrsd8yQ*-*",
-  "geo_approx": false,
-  "price_page": "https://nashvillegeneral.org/patient-visitor-info/patient-price-information-list",
-  "source_url": "https://hospitalpricedisclosure.com/download.aspx"
+  "mrf_url": "https://hospitalpricedisclosure.com/download.aspx"
  },
  {
   "id": "ccn-440120",
@@ -1074,8 +991,7 @@
   "verified_source": false,
   "lat": 36.05619,
   "lng": -83.99825,
-  "mrf_url": null,
-  "geo_approx": false,
+  "mrf_url": "",
   "price_page": "https://www.tennovanorthknoxville.com/pricing-information"
  },
  {
@@ -1097,10 +1013,7 @@
   "verified_source": true,
   "lat": 35.9572,
   "lng": -83.9363,
-  "mrf_url": "https://mrfs.hyvehealthcare.com/CovenantHealth/620528340_fort-sanders-regional-medical-center_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.covenanthealth.com/patients-visitors/price-estimation/",
-  "source_url": "https://mrfs.hyvehealthcare.com/CovenantHealth/620528340_fort-sanders-regional-medical-center_standardcharges.json"
+  "mrf_url": "https://mrfs.hyvehealthcare.com/CovenantHealth/620528340_fort-sanders-regional-medical-center_standardcharges.json"
  },
  {
   "id": "ccn-440130",
@@ -1121,10 +1034,7 @@
   "verified_source": true,
   "lat": 36.41479,
   "lng": -89.04476,
-  "mrf_url": "https://sites.bmhcc.org/-/media/Pricing-Documents/TN/621138045_baptist-memorial-hospitalunion-city_standardcharges.zip",
-  "geo_approx": false,
-  "price_page": "https://www.baptistonline.org/estimate-my-costs",
-  "source_url": "https://sites.bmhcc.org/-/media/Pricing-Documents/TN/621138045_baptist-memorial-hospitalunion-city_standardcharges.zip"
+  "mrf_url": "https://sites.bmhcc.org/-/media/Pricing-Documents/TN/621138045_baptist-memorial-hospitalunion-city_standardcharges.zip"
  },
  {
   "id": "ccn-440131",
@@ -1145,10 +1055,7 @@
   "verified_source": true,
   "lat": 35.53458,
   "lng": -89.67721,
-  "mrf_url": "https://sites.bmhcc.org/-/media/Pricing-Documents/TN/621113167_baptist-memorial-hospitaltipton_standardcharges.zip",
-  "geo_approx": false,
-  "price_page": "https://www.baptistonline.org/estimate-my-costs",
-  "source_url": "https://sites.bmhcc.org/-/media/Pricing-Documents/TN/621113167_baptist-memorial-hospitaltipton_standardcharges.zip"
+  "mrf_url": "https://sites.bmhcc.org/-/media/Pricing-Documents/TN/621113167_baptist-memorial-hospitaltipton_standardcharges.zip"
  },
  {
   "id": "ccn-440132",
@@ -1169,8 +1076,7 @@
   "verified_source": false,
   "lat": 36.26734,
   "lng": -88.42695,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440137",
@@ -1191,8 +1097,7 @@
   "verified_source": false,
   "lat": 35.5607,
   "lng": -86.44702,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-44013F",
@@ -1213,8 +1118,7 @@
   "verified_source": false,
   "lat": 35.14527,
   "lng": -90.02822,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440144",
@@ -1235,8 +1139,7 @@
   "verified_source": false,
   "lat": 35.3835,
   "lng": -86.23116,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440148",
@@ -1257,8 +1160,7 @@
   "verified_source": false,
   "lat": 35.95941,
   "lng": -85.82946,
-  "mrf_url": null,
-  "geo_approx": false,
+  "mrf_url": "",
   "price_page": "https://healthcare.ascension.org/price-transparency"
  },
  {
@@ -1280,10 +1182,7 @@
   "verified_source": true,
   "lat": 36.1755,
   "lng": -86.60746,
-  "mrf_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-1113737_TRISTAR-SUMMIT-MEDICAL-CENTER_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.tristarhealth.com/patient-resources/patient-financial-resources/pricing-transparency-cms-required-file-of-standard-charges",
-  "source_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-1113737_TRISTAR-SUMMIT-MEDICAL-CENTER_standardcharges.json"
+  "mrf_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-1113737_TRISTAR-SUMMIT-MEDICAL-CENTER_standardcharges.json"
  },
  {
   "id": "ccn-440151",
@@ -1304,10 +1203,7 @@
   "verified_source": true,
   "lat": 35.69902,
   "lng": -85.74195,
-  "mrf_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/474063149_saint-thomas-river-park-hospital-llc_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://healthcare.ascension.org/price-transparency",
-  "source_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/474063149_saint-thomas-river-park-hospital-llc_standardcharges.csv"
+  "mrf_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/474063149_saint-thomas-river-park-hospital-llc_standardcharges.csv"
  },
  {
   "id": "ccn-440152",
@@ -1324,12 +1220,13 @@
   "type": "Acute Care Hospitals",
   "stars": 1,
   "hasER": true,
-  "domain": null,
-  "verified_source": false,
+  "domain": "regionalonehealth.org",
+  "verified_source": true,
   "lat": 35.14257,
   "lng": -90.03145,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://www.regionalonehealth.org/wp-content/uploads/2026/03/621113169_shelby-county-health-care_standardcharges.csv",
+  "price_page": "https://www.regionalonehealth.org/estimated-charges-for-services/",
+  "source_url": "https://www.regionalonehealth.org/wp-content/uploads/2026/03/621113169_shelby-county-health-care_standardcharges.csv"
  },
  {
   "id": "ccn-440153",
@@ -1346,14 +1243,11 @@
   "type": "Acute Care Hospitals",
   "stars": 4,
   "hasER": true,
-  "domain": "tennovanewport.com",
+  "domain": "hcahealthcare.com",
   "verified_source": true,
   "lat": 35.96501,
   "lng": -83.18165,
-  "mrf_url": "https://www.tennovanewport.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/452528314_tennova-newport-medical-center_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://www.tennovanewport.com/pricing-information",
-  "source_url": "https://www.tennovanewport.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/452528314_tennova-newport-medical-center_standardcharges.csv"
+  "mrf_url": "https://www.tennovanewport.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/452528314_tennova-newport-medical-center_standardcharges.csv"
  },
  {
   "id": "ccn-440156",
@@ -1374,10 +1268,7 @@
   "verified_source": true,
   "lat": 35.03381,
   "lng": -85.26887,
-  "mrf_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-0840204_PARKRIDGE-EAST-HOSPITAL_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://parkridgehealth.com/about/legal/pricing-transparency-cms-required-file-of-standard-charges.dot",
-  "source_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-0840204_PARKRIDGE-EAST-HOSPITAL_standardcharges.json"
+  "mrf_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-0840204_PARKRIDGE-EAST-HOSPITAL_standardcharges.json"
  },
  {
   "id": "ccn-440159",
@@ -1394,12 +1285,13 @@
   "type": "Acute Care Hospitals",
   "stars": null,
   "hasER": true,
-  "domain": null,
-  "verified_source": false,
+  "domain": "deltaspecialtyhospital.com",
+  "verified_source": true,
   "lat": 35.06789,
   "lng": -89.93214,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://www.deltaspecialtyhospital.com/wp-content/uploads/pricing/2026/188/62-1650705_DMC-Memphis_LLC_standardcharges.csv",
+  "price_page": "https://www.deltaspecialtyhospital.com/admissions/insurance-payment/price-transparency/",
+  "source_url": "https://www.deltaspecialtyhospital.com/wp-content/uploads/pricing/2026/188/62-1650705_DMC-Memphis_LLC_standardcharges.csv"
  },
  {
   "id": "ccn-440161",
@@ -1421,8 +1313,6 @@
   "lat": 36.15293,
   "lng": -86.8077,
   "mrf_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-1113737_TRISTAR-CENTENNIAL-MEDICAL-CENTER_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.tristarhealth.com/patient-resources/patient-financial-resources/pricing-transparency-cms-required-file-of-standard-charges",
   "source_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-1113737_TRISTAR-CENTENNIAL-MEDICAL-CENTER_standardcharges.json"
  },
  {
@@ -1444,8 +1334,7 @@
   "verified_source": false,
   "lat": 36.2717,
   "lng": -82.5012,
-  "mrf_url": null,
-  "geo_approx": true
+  "mrf_url": null
  },
  {
   "id": "ccn-440173",
@@ -1466,8 +1355,7 @@
   "verified_source": false,
   "lat": 35.9331,
   "lng": -84.0761,
-  "mrf_url": null,
-  "geo_approx": true
+  "mrf_url": null
  },
  {
   "id": "ccn-440175",
@@ -1488,8 +1376,7 @@
   "verified_source": false,
   "lat": 35.26009,
   "lng": -87.32443,
-  "mrf_url": null,
-  "geo_approx": false,
+  "mrf_url": "",
   "price_page": "https://www.southerntnlawrenceburg.com/hospital-charges-listing"
  },
  {
@@ -1511,8 +1398,7 @@
   "verified_source": false,
   "lat": 36.55101,
   "lng": -82.51789,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-44017F",
@@ -1533,8 +1419,7 @@
   "verified_source": false,
   "lat": 35.871,
   "lng": -86.4181,
-  "mrf_url": null,
-  "geo_approx": true
+  "mrf_url": null
  },
  {
   "id": "ccn-440183",
@@ -1555,8 +1440,7 @@
   "verified_source": false,
   "lat": 35.09985,
   "lng": -89.86425,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440184",
@@ -1577,8 +1461,7 @@
   "verified_source": false,
   "lat": 36.33991,
   "lng": -82.40385,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440185",
@@ -1599,8 +1482,7 @@
   "verified_source": false,
   "lat": 35.17609,
   "lng": -84.86898,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440187",
@@ -1621,10 +1503,7 @@
   "verified_source": true,
   "lat": 36.38446,
   "lng": -85.32794,
-  "mrf_url": "https://hospitalpricedisclosure.com/Download.aspx?pi=H9YBLIdJLmIpMHghfMTl5w*-*",
-  "geo_approx": false,
-  "price_page": "https://hospitalpricedisclosure.com/Default.aspx?pi=H9YBLIdJLmIpMHghfMTl5w*-*",
-  "source_url": "https://hospitalpricedisclosure.com/Download.aspx"
+  "mrf_url": "https://hospitalpricedisclosure.com/Download.aspx"
  },
  {
   "id": "ccn-44018F",
@@ -1645,8 +1524,7 @@
   "verified_source": false,
   "lat": 36.14235,
   "lng": -86.80474,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440192",
@@ -1668,8 +1546,6 @@
   "lat": 35.94815,
   "lng": -85.47714,
   "mrf_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/474063406_saint-thomas-highlands-hospital-llc-_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://healthcare.ascension.org/price-transparency",
   "source_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/474063406_saint-thomas-highlands-hospital-llc-_standardcharges.csv"
  },
  {
@@ -1691,8 +1567,7 @@
   "verified_source": false,
   "lat": 36.21921,
   "lng": -86.32826,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440194",
@@ -1713,8 +1588,7 @@
   "verified_source": false,
   "lat": 36.3235,
   "lng": -86.62068,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440197",
@@ -1735,10 +1609,7 @@
   "verified_source": true,
   "lat": 36.07849,
   "lng": -86.72212,
-  "mrf_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-1113737_TRISTAR-SOUTHERN-HILLS-MEDICAL-CENTER_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.tristarhealth.com/patient-resources/patient-financial-resources/pricing-transparency-cms-required-file-of-standard-charges",
-  "source_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-1113737_TRISTAR-SOUTHERN-HILLS-MEDICAL-CENTER_standardcharges.json"
+  "mrf_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-1113737_TRISTAR-SOUTHERN-HILLS-MEDICAL-CENTER_standardcharges.json"
  },
  {
   "id": "ccn-440200",
@@ -1759,10 +1630,7 @@
   "verified_source": true,
   "lat": 35.83245,
   "lng": -86.07294,
-  "mrf_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/474063232_saint-thomas-stones-river-hospital-llc_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://healthcare.ascension.org/price-transparency",
-  "source_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/474063232_saint-thomas-stones-river-hospital-llc_standardcharges.csv"
+  "mrf_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/474063232_saint-thomas-stones-river-hospital-llc_standardcharges.csv"
  },
  {
   "id": "ccn-440218",
@@ -1783,10 +1651,7 @@
   "verified_source": true,
   "lat": 36.15578,
   "lng": -86.80375,
-  "mrf_url": "https://mrfs.hyvehealthcare.com/USPI/621772195_baptist-womens-health-center-llc_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "http://www.sthspecialtysurgery.com/hospital-pricing-information",
-  "source_url": "https://mrfs.hyvehealthcare.com/USPI/621772195_baptist-womens-health-center-llc_standardcharges.json"
+  "mrf_url": "https://mrfs.hyvehealthcare.com/USPI/621772195_baptist-womens-health-center-llc_standardcharges.json"
  },
  {
   "id": "ccn-440227",
@@ -1807,10 +1672,7 @@
   "verified_source": true,
   "lat": 35.97247,
   "lng": -86.56399,
-  "mrf_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-1113737_TRISTAR-STONECREST-MEDICAL-CENTER_standardcharges.json",
-  "geo_approx": false,
-  "price_page": "https://www.tristarhealth.com/patient-resources/patient-financial-resources/pricing-transparency-cms-required-file-of-standard-charges",
-  "source_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-1113737_TRISTAR-STONECREST-MEDICAL-CENTER_standardcharges.json"
+  "mrf_url": "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/62-1113737_TRISTAR-STONECREST-MEDICAL-CENTER_standardcharges.json"
  },
  {
   "id": "ccn-440228",
@@ -1831,8 +1693,7 @@
   "verified_source": false,
   "lat": 35.20681,
   "lng": -89.80228,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-440231",
@@ -1854,8 +1715,6 @@
   "lat": 35.87696,
   "lng": -86.42435,
   "mrf_url": "https://www.trustpointhospital.com/wp-content/uploads/pricing/2026/397/20-5850135_Trustpoint-Hospital-LLC_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://www.trustpointhospital.com/admissions/insurance-payment/price-transparency/",
   "source_url": "https://www.trustpointhospital.com/wp-content/uploads/pricing/2026/397/20-5850135_Trustpoint-Hospital-LLC_standardcharges.csv"
  },
  {
@@ -1877,8 +1736,7 @@
   "verified_source": false,
   "lat": 35.60979,
   "lng": -89.24197,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-441300",
@@ -1899,10 +1757,7 @@
   "verified_source": true,
   "lat": 35.78135,
   "lng": -87.46168,
-  "mrf_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/581737573_saint-thomas-hickman-hospital_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://healthcare.ascension.org/price-transparency",
-  "source_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/581737573_saint-thomas-hickman-hospital_standardcharges.csv"
+  "mrf_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/581737573_saint-thomas-hickman-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-441301",
@@ -1923,8 +1778,7 @@
   "verified_source": false,
   "lat": 36.38782,
   "lng": -86.16777,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-441303",
@@ -1945,10 +1799,7 @@
   "verified_source": true,
   "lat": 36.0997,
   "lng": -87.7991,
-  "mrf_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tx-csv/741109643-1356446686_ascension-seton_standardcharges.csv",
-  "geo_approx": true,
-  "price_page": "https://healthcare.ascension.org/price-transparency",
-  "source_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tx-csv/741109643-1356446686_ascension-seton_standardcharges.csv"
+  "mrf_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tx-csv/741109643-1356446686_ascension-seton_standardcharges.csv"
  },
  {
   "id": "ccn-441304",
@@ -1969,8 +1820,7 @@
   "verified_source": false,
   "lat": 36.45031,
   "lng": -81.79802,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-441305",
@@ -1991,10 +1841,7 @@
   "verified_source": true,
   "lat": 36.51969,
   "lng": -86.02545,
-  "mrf_url": "https://maconcommunityhospital.com/wp-content/uploads/2026/03/620988604_macon-community-hospital_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://maconcommunityhospital.com/for-patients/hospital-pricing/",
-  "source_url": "https://maconcommunityhospital.com/wp-content/uploads/2026/03/620988604_macon-community-hospital_standardcharges.csv"
+  "mrf_url": "https://maconcommunityhospital.com/wp-content/uploads/2026/03/620988604_macon-community-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-441306",
@@ -2015,10 +1862,7 @@
   "verified_source": true,
   "lat": 35.62169,
   "lng": -85.18927,
-  "mrf_url": "https://erlanger.pt.panaceainc.com/MRFDownload/erlanger/bledsoe",
-  "geo_approx": false,
-  "price_page": "https://www.erlanger.org/patient-and-family-resources/billing-and-insurance/price-transparency",
-  "source_url": "https://erlanger.pt.panaceainc.com/MRFDownload/erlanger/bledsoe"
+  "mrf_url": "https://erlanger.pt.panaceainc.com/MRFDownload/erlanger/bledsoe"
  },
  {
   "id": "ccn-441307",
@@ -2039,8 +1883,7 @@
   "verified_source": false,
   "lat": 36.26331,
   "lng": -85.94951,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-441309",
@@ -2061,10 +1904,7 @@
   "verified_source": true,
   "lat": 35.46446,
   "lng": -86.7866,
-  "mrf_url": "https://www.marshallmedical.org/documents/standard_charges/941450151_marshall-medical-center_standardcharges.csv",
-  "geo_approx": false,
-  "price_page": "https://www.marshallmedical.org/patients-visitors/patient-information/insurance-billing-information/",
-  "source_url": "https://www.marshallmedical.org/documents/standard_charges/941450151_marshall-medical-center_standardcharges.csv"
+  "mrf_url": "https://www.marshallmedical.org/documents/standard_charges/941450151_marshall-medical-center_standardcharges.csv"
  },
  {
   "id": "ccn-441310",
@@ -2085,8 +1925,7 @@
   "verified_source": false,
   "lat": 35.52978,
   "lng": -84.98299,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-441313",
@@ -2107,8 +1946,7 @@
   "verified_source": false,
   "lat": 36.53213,
   "lng": -83.21483,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-441314",
@@ -2129,10 +1967,7 @@
   "verified_source": true,
   "lat": 35.72175,
   "lng": -89.56607,
-  "mrf_url": "https://www.lauderdalehospital.org/docs/LCH_FINAL_MRF_2026.csv",
-  "geo_approx": false,
-  "price_page": "https://www.lauderdalehospital.org/getpage.php?name=Chargemaster&sub=Patients%20%26%20Visitors",
-  "source_url": "https://www.lauderdalehospital.org/docs/LCH_FINAL_MRF_2026.csv"
+  "mrf_url": "https://www.lauderdalehospital.org/docs/LCH_FINAL_MRF_2026.csv"
  },
  {
   "id": "ccn-441316",
@@ -2153,8 +1988,7 @@
   "verified_source": false,
   "lat": 36.05564,
   "lng": -88.10837,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-441320",
@@ -2175,8 +2009,7 @@
   "verified_source": false,
   "lat": 35.26784,
   "lng": -89.00051,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-441322",
@@ -2197,8 +2030,7 @@
   "verified_source": false,
   "lat": 36.31947,
   "lng": -87.69092,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-441323",
@@ -2219,8 +2051,7 @@
   "verified_source": false,
   "lat": 36.50376,
   "lng": -84.51545,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-443302",
@@ -2241,8 +2072,7 @@
   "verified_source": false,
   "lat": 35.14877,
   "lng": -90.04317,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-443303",
@@ -2263,7 +2093,6 @@
   "verified_source": false,
   "lat": 35.9565,
   "lng": -83.93778,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  }
 ]
