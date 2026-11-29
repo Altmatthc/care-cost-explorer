@@ -641,6 +641,7 @@
    "383",
    "384",
    "385"
-  ]
+  ],
+  "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-tn"
  }
 }
