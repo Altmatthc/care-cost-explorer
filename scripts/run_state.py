@@ -80,7 +80,7 @@ def harvest_running(state: str) -> bool:
     HARVEST_QUIET_LIMIT: a false NO risks two harvests on one state, a false
     YES only delays a stage by one tick.
     """
-    QUIET_LIMIT = 3 * 3600
+    QUIET_LIMIT = 90 * 60
     lines = ""
     try:
         if platform.system() == "Windows":
@@ -100,6 +100,13 @@ def harvest_running(state: str) -> bool:
     if any("build_data.py" in ln and f"--region {state}" in ln for ln in lines.splitlines()):
         return True
     log = LOGS / f"{state}-prices.log"
+    status = DATA / f"{state}-status.json"
+    # Status file, not the log: build_data checkpoints status after every
+    # hospital, while stdout stays buffered for hours (WA ran healthily 5.7h
+    # with zero log writes). Keep the log as a secondary signal so a harvest
+    # that has not reached its first checkpoint still reads as running.
+    if status.exists() and (time.time() - status.stat().st_mtime) < QUIET_LIMIT:
+        return True
     return log.exists() and (time.time() - log.stat().st_mtime) < QUIET_LIMIT
 
 

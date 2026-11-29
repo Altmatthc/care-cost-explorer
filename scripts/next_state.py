@@ -48,14 +48,15 @@ MAX_FINISH_ATTEMPTS = 3
 # different domains, so per-host politeness is preserved by the grouping.
 HARVEST_WORKERS = 8
 
-# How long a harvest's log may go quiet before a tick may call it dead. Only
-# consulted when the rc file is absent AND no process matched, so it is a last
-# resort, not the primary signal. Generous on purpose: a high-concurrency pass
-# opens every host group at once and can emit nothing for 40+ minutes while
-# they all sit in discovery or WAF backoff, and a long per-host timeout chain
-# on a big system adds more. The cost of being too low is a `finish` launched
-# against a live harvest; the cost of being too high is one wasted tick.
-HARVEST_QUIET_LIMIT = 3 * 3600
+# A harvest is judged dead only when its STATUS FILE stops advancing. The log
+# is useless for this (buffered output: WA ran healthily for 5.7h without a
+# single log write), but build_data checkpoints <state>-status.json after every
+# hospital, so its mtime is real progress. Only consulted when the rc file is
+# absent AND no process matched, i.e. a kill that skipped the rc write.
+# Generous because one leadless hospital can burn a long discovery+timeout
+# chain before the next checkpoint: a false "dead" runs `finish` against a live
+# harvest, a false "alive" costs one wasted tick.
+STATUS_STALL_LIMIT = 90 * 60
 
 # Population order, minus already-published (ca, fl) and PR (skipped per user).
 DEFAULT_QUEUE = ["ny", "pa", "il", "oh", "ga", "nc", "mi", "nj", "va", "wa",
@@ -142,21 +143,43 @@ def stage_active(state: str, stage: str) -> bool:
         if stage == "finish":
             # finish is minutes, not hours; no rc 30 min after launch is a crash
             return (time.time() - launched.stat().st_mtime) < 1800
-        # A harvest runs for HOURS. No rc file means it has not exited; only
-        # call it dead once the log has also gone quiet far longer than any
-        # plausible per-host timeout chain (HARVEST_QUIET_LIMIT), so a
-        # slow-starting high-concurrency pass is never mistaken for a
-        # finished one.
-        quiet = time.time() - (log.stat().st_mtime if log.exists()
-                               else launched.stat().st_mtime)
-        return quiet < HARVEST_QUIET_LIMIT
+        # A harvest was launched through launch_detached, which ALWAYS writes
+        # the rc file when the stage exits (the --_wrap child does it after
+        # subprocess.call returns). So "launched, no rc" is complete and
+        # reliable on its own: the harvest has not exited. Do NOT second-guess
+        # it with a log-mtime window.
+        #
+        # Two real misfires came from doing exactly that: output is buffered,
+        # so a harvest can log nothing for HOURS while its status/shard files
+        # advance normally (WA: silent 5.7h while healthy, TN: 42 min at
+        # start-up). Each time a tick declared the live harvest finished and
+        # ran `finish` against it. The coherence guard happened to stop both
+        # before any merge, which was luck, not design. Widening the window
+        # only moves the threshold; the window itself was the bug.
+        #
+        # The one failure mode left is a harvest KILLED before its rc is
+        # written (force-kill, reboot, OOM), which would otherwise pin the
+        # program in `harvest` forever. Guard that with the status file, not
+        # the log: build_data checkpoints <state>-status.json after EVERY
+        # hospital, so its mtime tracks real progress even while stdout sits
+        # in a buffer. A status file untouched for STATUS_STALL_LIMIT with no
+        # rc and no visible process means the harvest died.
+        status = DATA / f"{state}-status.json"
+        if status.exists():
+            return (time.time() - status.stat().st_mtime) < STATUS_STALL_LIMIT
+        # No status file yet: judge by launch age (registry/discovery can run
+        # a while before the first checkpoint).
+        return (time.time() - launched.stat().st_mtime) < STATUS_STALL_LIMIT
     if rc.exists():
         # The stage wrote its rc, so it EXITED. This is decisive: never let a
         # recently-touched log resurrect a finished stage (that would pin the
         # program in `harvest` forever and nothing would ever publish).
         return False
-    if stage == "prices" and log.exists():
-        return (time.time() - log.stat().st_mtime) < HARVEST_QUIET_LIMIT
+    if stage == "prices" and (DATA / f"{state}-status.json").exists():
+        # Harvest not launched via launch_detached (hand-run), so there is no
+        # rc file to key off. Use the status file's mtime for the same reason
+        # as above — never the log.
+        return (time.time() - (DATA / f"{state}-status.json").stat().st_mtime) < STATUS_STALL_LIMIT
     return False
 
 
