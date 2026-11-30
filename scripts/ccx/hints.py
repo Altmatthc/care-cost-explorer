@@ -20,6 +20,78 @@ from __future__ import annotations
 # Add entries here as you expand to new regions.
 # ---------------------------------------------------------------------------
 DOMAIN_HINTS = [
+    # --- Pre-emptive multi-state block (verified 2026-11-30) -------------
+    # Built BEFORE these states harvest, which is the point: ~39% of every
+    # state's hospitals (1,148 across 22 regions, 90% of all no_file) have no
+    # domain lead at all, and each costs ~11 min of speculative name-guessing
+    # to conclude nothing is published. One parent domain unlocks a whole
+    # system because cms-hpt.txt names every facility with its file URL.
+    #
+    # Every entry below was ownership-verified against the MANIFEST BODY, not
+    # just an HTTP 200 (logs/ownership-verify.py): the manifest's location-name
+    # lines were matched against the CMS registry names. A 200 is not proof in
+    # either direction - small sites serve their homepage for any path, and
+    # corporate domains can return 200 with an empty body.
+    #
+    # NOTE: these systems are absent from data/mrf-seeds.csv entirely, which is
+    # exactly WHY their hospitals were guess-only. Deriving hints from the seed
+    # table is circular and yields nothing - the keys below came from reading
+    # the hospital names and probing the brand domain directly.
+
+    # Minnesota: 125 hospitals, only 61 had a lead; first pass got 52 ok.
+    # Essentia is the big one - 15 manifest locations, 12 MN registry
+    # hospitals matched, 11 of which came back no_file with NO domain.
+    ("essentia",               "essentiahealth.org"),
+    # Allina sub-brands carry the token; Abbott Northwestern does not.
+    ("allina",                 "allinahealth.org"),
+    ("abbott northwestern",    "allinahealth.org"),
+    # Manifest lists it as "Douglas County Hospital, dba Alomere Health".
+    ("alomere",                "alomerehealth.com"),
+    ("centracare",             "centracare.com"),   # ambiguous: 403/WAF, 9 hospitals
+    # "avera" must NOT be a bare key: it is a substring of "Cape CanAVERAl
+    # Hospital" (FL), which is currently ok and would be re-pointed at a
+    # South Dakota system. Scope to the real MN facility names -- and note
+    # Avera Marshall is deliberately ABSENT: it already resolves via the
+    # existing "marshall" -> marshallmedical.org key and is ok, so adding an
+    # "avera marshall" key would steal a working hospital for a 403 domain.
+    ("avera granite falls",    "avera.org"),        # ambiguous: 403/WAF
+    ("avera tyler",            "avera.org"),        # ambiguous: 403/WAF
+
+    # Colorado: 88 hospitals, only 36 had a lead; first pass got 22 ok.
+    # 57 leadless hospitals cluster into ~5 systems.
+    ("uchealth",               "uchealth.org"),
+    # UCHealth sub-brands with no "uchealth" token in the CMS name.
+    ("poudre valley",          "uchealth.org"),
+    ("medical center of the rockies", "uchealth.org"),
+    ("longs peak",             "uchealth.org"),
+    # Centura rebranded into CommonSpirit, so BOTH domains serve a manifest
+    # naming these hospitals. centura.org wins: its 20 locations are the
+    # Colorado ones, while commonspirit.org's 72 are mostly Arizona/national.
+    # The sub-brands carry no "centura" token at all, hence separate keys --
+    # but they MUST be scoped to the full Colorado facility name. A bare
+    # "st anthony" key wrongly claimed St Anthonys Memorial (IL), St Anthony
+    # Community (NY) and St Anthony Hospital (WA), pointing three other
+    # states at a Colorado manifest that will never list them (the audit
+    # caught this; same class as the shands-jacksonville failure).
+    ("centura",                "centura.org"),
+    ("centura health-st anthony",      "centura.org"),
+    ("st anthony north",       "centura.org"),
+    ("st anthony summit",      "centura.org"),
+    ("penrose",                "centura.org"),
+    ("st mary-corwin",         "centura.org"),
+    ("st thomas more",         "centura.org"),
+    ("orthocolorado",          "centura.org"),
+    ("denver health",          "denverhealth.org"),
+    ("boulder community",      "bch.org"),
+    # NOTE: AdventHealth needs no entry here - ("adventhealth",
+    # "adventhealth.com") already exists in the Florida block below and
+    # resolves CO's 5 AdventHealth hospitals (plus GA/IL/NC/TX) for free.
+    # Its manifest 403s to urllib but was confirmed live during the FL work.
+
+    # Queued states, probed ahead of their harvest.
+    ("mainehealth",            "mainehealth.org"),   # 10 locations
+    ("novant",                 "novanthealth.org"),  # 20 locations
+
     # --- Arizona systems (verified 2026-11-22 against each parent's
     # cms-hpt.txt; 22 of AZ's 64 no_file hospitals are named in these four
     # manifests, and none of them had a domain in the registry at all, which
