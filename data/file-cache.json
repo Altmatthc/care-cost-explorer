@@ -7822,5 +7822,299 @@
   "last_modified": "Fri, 06 Nov 2026 00:47:01 GMT",
   "length": "13441236",
   "seen": null
+ },
+ "https://northmemorial.com/wp-content/uploads/2026/09/410829979_north-memorial-health-care_standardcharges.csv": {
+  "etag": "\"6ab69732-acbeb75\"",
+  "last_modified": "Fri, 25 Sep 2026 15:45:54 GMT",
+  "length": "181136245",
+  "seen": null
+ },
+ "https://www.aspirus.org/Uploads/Public/Documents/PriceEstimate/TransparencyFY27/410714079_1801835970_aspirus-st-lukes-hospital_standardcharges.json": {
+  "etag": "\"4e5ffb642ccdc1:0\"",
+  "last_modified": "Tue, 14 Apr 2026 19:08:07 GMT",
+  "length": "197752227",
+  "seen": null
+ },
+ "https://northmemorial.com/wp-content/uploads/2026/09/208316475_maple-grove-hospital-corporation_standardcharges.csv": {
+  "etag": "\"6ab6957a-724e889\"",
+  "last_modified": "Fri, 25 Sep 2026 15:38:34 GMT",
+  "length": "119859337",
+  "seen": null
+ },
+ "https://www.aspirus.org/Uploads/Public/Documents/PriceEstimate/TransparencyFY27/410786046_1023067642_aspirus-lake-view-hospital_standardcharges.json": {
+  "etag": "\"2cec5cad89d6dc1:0\"",
+  "last_modified": "Mon, 27 Apr 2026 21:06:12 GMT",
+  "length": "153214471",
+  "seen": null
+ },
+ "https://www.healthpartners.com/content/dam/brand-identity/pdfs/care/410832080_methodisthospital_standardcharges.csv": {
+  "etag": "\"21c749f-6609b50f65168\"",
+  "last_modified": "Thu, 19 Nov 2026 06:34:14 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.healthpartners.com/content/dam/brand-identity/pdfs/care/410811697_lakeviewhospital_standardcharges.csv": {
+  "etag": "\"158020d-6609c1f45e148\"",
+  "last_modified": "Thu, 19 Nov 2026 07:31:56 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.healthpartners.com/content/dam/brand-identity/pdfs/care/410956618_regionshospital_standardcharges.csv": {
+  "etag": "\"21927ce-6609c1f4bad9f\"",
+  "last_modified": "Thu, 19 Nov 2026 07:31:56 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.allinahealth.org/-/media/allina-health/files/customer-service/billing-and-insurance/price-transparency/363261413_cambridge-medical-center_standardcharges.csv": {
+  "etag": "be195ee7d15e4b3d87bc3f5b88080ab6",
+  "last_modified": "Wed, 24 Jun 2026 12:59:38 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.healthpartners.com/content/dam/brand-identity/pdfs/care/841715908_hutchinsonhospital_standardcharges.csv": {
+  "etag": "\"d3d8df-660bbaf860b71\"",
+  "last_modified": "Fri, 20 Nov 2026 21:11:20 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.healthpartners.com/content/dam/brand-identity/pdfs/care/416005580_oliviahospital_standardcharges.csv": {
+  "etag": "\"e8ad87-6608f81499646\"",
+  "last_modified": "Wed, 18 Nov 2026 16:28:45 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://requiredlearning.fairview.org/price_transparency/410991680-1083692941_fairview-health-services_standardcharges.csv": {
+  "etag": "\"0x8DEB5BF7E794289\"",
+  "last_modified": "Tue, 19 May 2026 15:58:39 GMT",
+  "length": "1190230367",
+  "seen": null
+ },
+ "https://requiredlearning.fairview.org/price_transparency/411865874_grand-itasca-clinic-and-hospital_standardcharges.csv": {
+  "etag": "\"0x8DEB5BAB6649570\"",
+  "last_modified": "Tue, 19 May 2026 15:24:26 GMT",
+  "length": "756266106",
+  "seen": null
+ },
+ "https://www.allinahealth.org/-/media/allina-health/files/customer-service/billing-and-insurance/price-transparency/363261413_abbott-northwestern-hospital_standardcharges.csv": {
+  "etag": "097a76aac29f45ce814b657c7f9258a4",
+  "last_modified": "Wed, 24 Jun 2026 13:53:28 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://requiredlearning.fairview.org/price_transparency/410991680-1922085299_fairview-health-services_standardcharges.csv": {
+  "etag": "\"0x8DEB5BFDA79CCD7\"",
+  "last_modified": "Tue, 19 May 2026 16:01:14 GMT",
+  "length": "1259267188",
+  "seen": null
+ },
+ "https://requiredlearning.fairview.org/price_transparency/410991680-1699752915_fairview-health-services_standardcharges.csv": {
+  "etag": "\"0x8DEB5D2BDC9C9FE\"",
+  "last_modified": "Tue, 19 May 2026 18:16:26 GMT",
+  "length": "1485733012",
+  "seen": null
+ },
+ "https://www.allinahealth.org/-/media/allina-health/files/customer-service/billing-and-insurance/price-transparency/363261413_owatonna-hospital_standardcharges.csv": {
+  "etag": "4d988dee9a444f4aac043660c5cd1698",
+  "last_modified": "Wed, 24 Jun 2026 13:01:32 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.allinahealth.org/-/media/allina-health/files/customer-service/billing-and-insurance/price-transparency/363261413_allina-health-faribault-medical-center_standardcharges.csv": {
+  "etag": "cdf76d439f5b4d74a42d4d8aad16c92b",
+  "last_modified": "Wed, 24 Jun 2026 12:48:31 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://requiredlearning.fairview.org/price_transparency/410991680-1245217520_fairview-health-services_standardcharges.csv": {
+  "etag": "\"0x8DEB5F3CC5E5341\"",
+  "last_modified": "Tue, 19 May 2026 22:13:04 GMT",
+  "length": "1365727719",
+  "seen": null
+ },
+ "https://www.allinahealth.org/-/media/allina-health/files/customer-service/billing-and-insurance/price-transparency/363261413_buffalo-hospital_standardcharges.csv": {
+  "etag": "f84cfc6cce7a413094878b133254e317",
+  "last_modified": "Wed, 24 Jun 2026 12:59:08 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://requiredlearning.fairview.org/price_transparency/410991680-1013994359_fairview-health-services_standardcharges.csv": {
+  "etag": "\"0x8DEB512F327EC90\"",
+  "last_modified": "Mon, 18 May 2026 19:23:32 GMT",
+  "length": "1864335830",
+  "seen": null
+ },
+ "https://www.cookhospital.org/wp-content/uploads/2026/08/410964895_the-cook-hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Mon, 10 Aug 2026 14:26:34 GMT",
+  "length": "8339956",
+  "seen": null
+ },
+ "https://jmhsmn.org/410694689_johnson-memorial-health-services_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Fri, 11 Sep 2026 16:51:34 GMT",
+  "length": "12038636",
+  "seen": null
+ },
+ "https://www.northfieldhospital.org/sites/default/files/2026-03/416007241_northfield-hospital_standardcharges.csv": {
+  "etag": "\"69e240a3-54fc22\"",
+  "last_modified": "Fri, 17 Apr 2026 14:16:03 GMT",
+  "length": "5569570",
+  "seen": null
+ },
+ "https://requiredlearning.fairview.org/price_transparency/411456897_healtheast-st-johns-hospital_standardcharges.csv": {
+  "etag": "\"0x8DEB5ED8A87917E\"",
+  "last_modified": "Tue, 19 May 2026 21:28:16 GMT",
+  "length": "1280776622",
+  "seen": null
+ },
+ "https://www.allinahealth.org/-/media/allina-health/files/customer-service/billing-and-insurance/price-transparency/363261413_mercy-hospital_standardcharges.csv": {
+  "etag": "4782b634efd248689a3d13719a0acf60",
+  "last_modified": "Wed, 24 Jun 2026 13:00:15 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://requiredlearning.fairview.org/price_transparency/411592761_healtheast-woodwinds-hospital_standardcharges.csv": {
+  "etag": "\"0x8DEB5ED875F81D9\"",
+  "last_modified": "Tue, 19 May 2026 21:28:11 GMT",
+  "length": "1185961465",
+  "seen": null
+ },
+ "https://www.allinahealth.org/-/media/allina-health/files/customer-service/billing-and-insurance/price-transparency/363261413_new-ulm-medical-center_standardcharges.csv": {
+  "etag": "1af760344a534e5eab8732185cdf79e1",
+  "last_modified": "Wed, 24 Jun 2026 13:01:04 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://bellin-ghs.pt.panaceainc.com/MRFDownload/bellin-ghs/gundersen-st-elizabeths": {
+  "etag": null,
+  "last_modified": null,
+  "length": "2252416",
+  "seen": null
+ },
+ "https://cloquethospital.com/wp-content/uploads/2026/06/410743546_community-memorial-hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Tue, 09 Jun 2026 17:11:40 GMT",
+  "length": "55087124",
+  "seen": null
+ },
+ "https://www.weliahealth.org/wp-content/uploads/welia-charges.csv": {
+  "etag": null,
+  "last_modified": "Wed, 20 May 2026 15:54:03 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.chistgabriels.com/410721642-1780630939_unity-family-healthcare_standardcharges.csv": {
+  "etag": "\"460fbad-6afcc7f1-51aac5f90996a9cb;;;\"",
+  "last_modified": "Tue, 17 Nov 2026 21:32:33 GMT",
+  "length": "73464749",
+  "seen": null
+ },
+ "https://chisjh.org/410695603-1023086055_st-josephs-area-health-services_standardcharges.csv": {
+  "etag": "\"28005f6-6afcc83f-44ad0b5651cadba;;;\"",
+  "last_modified": "Tue, 17 Nov 2026 21:33:51 GMT",
+  "length": "41944566",
+  "seen": null
+ },
+ "https://mcorgstatic.blob.core.windows.net/cms-price/410944601_mayo-clinic-hospital-rochester_standardcharges.csv": {
+  "etag": "0x8DEFA23F1AEF0F9",
+  "last_modified": "Fri, 14 Aug 2026 16:49:01 GMT",
+  "length": "13350569463",
+  "seen": null
+ },
+ "https://alomerehealth.com/wp-content/uploads/2026/03/411410148_1558236091_alomere-health_standardcharges.csv": {
+  "etag": "\"6a90b8aa-224ed2d\"",
+  "last_modified": "Thu, 27 Aug 2026 22:22:34 GMT",
+  "length": "35974445",
+  "seen": null
+ },
+ "https://mcorgstatic.blob.core.windows.net/cms-price/411404075_mayo-clinic-health-system-red-wing_standardcharges.csv": {
+  "etag": "0x8DF45C5CB5B08D9",
+  "last_modified": "Wed, 18 Nov 2026 22:46:33 GMT",
+  "length": "3594441925",
+  "seen": null
+ },
+ "https://mcorgstatic.blob.core.windows.net/cms-price/411404075_mayo-clinic-health-system-albert-lea-and-austin_standardcharges.csv": {
+  "etag": "0x8DE8B7F3B01928C",
+  "last_modified": "Thu, 26 Mar 2026 21:32:50 GMT",
+  "length": "4712626908",
+  "seen": null
+ },
+ "https://www.ridgeview.com/uploads/Standard_Charges/620579512_Ridgeview-Psychiatric-Hospital-and-Center,-Inc._standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Wed, 25 Mar 2026 15:04:34 EDT",
+  "length": "112854",
+  "seen": null
+ },
+ "https://mcorgstatic.blob.core.windows.net/cms-price/411236756_mayo-clinic-health-system-mankato_standardcharges.csv": {
+  "etag": "0x8DF45C67E255FB2",
+  "last_modified": "Wed, 18 Nov 2026 22:51:33 GMT",
+  "length": "5729580107",
+  "seen": null
+ },
+ "https://mcorgstatic.blob.core.windows.net/cms-price/410760836_mayo-clinic-health-system-fairmont_standardcharges.csv": {
+  "etag": "0x8DF45C5C7212A09",
+  "last_modified": "Wed, 18 Nov 2026 22:46:26 GMT",
+  "length": "3467570197",
+  "seen": null
+ },
+ "https://mcorgstatic.blob.core.windows.net/cms-price/410797368_mayo-clinic-health-system-st-james_standardcharges.csv": {
+  "etag": "0x8DF45C4C0E140B4",
+  "last_modified": "Wed, 18 Nov 2026 22:39:06 GMT",
+  "length": "3063034796",
+  "seen": null
+ },
+ "https://mcorgstatic.blob.core.windows.net/cms-price/411906820_mayo-clinic-health-system-lake-city_standardcharges.csv": {
+  "etag": "0x8DF45C5C70FD867",
+  "last_modified": "Wed, 18 Nov 2026 22:46:26 GMT",
+  "length": "3547298205",
+  "seen": null
+ },
+ "https://mcorgstatic.blob.core.windows.net/cms-price/411236756_mayo-clinic-health-system-waseca_standardcharges.csv": {
+  "etag": "0x8DF45C53E4F0D0F",
+  "last_modified": "Wed, 18 Nov 2026 22:42:36 GMT",
+  "length": "3265021172",
+  "seen": null
+ },
+ "https://mcorgstatic.blob.core.windows.net/cms-price/411404075_mayo-clinic-health-system-cannon-falls_standardcharges.csv": {
+  "etag": "0x8DF45C6101CE280",
+  "last_modified": "Wed, 18 Nov 2026 22:48:28 GMT",
+  "length": "3664189450",
+  "seen": null
+ },
+ "https://mcorgstatic.blob.core.windows.net/cms-price/411236756_mayo-clinic-health-system-new-prague_standardcharges.csv": {
+  "etag": "0x8DF45C58C1B263B",
+  "last_modified": "Wed, 18 Nov 2026 22:44:47 GMT",
+  "length": "3431642471",
+  "seen": null
+ },
+ "https://www.northshore.org/globalassets/about-us/billing/standard-charges/362167060_highland-park-hospital_standardcharges.csv": {
+  "etag": "\"1DB5B0539306A80\"",
+  "last_modified": "Mon, 30 Dec 2024 21:53:13 GMT",
+  "length": "161135111",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/8089/237159870_windom-area-hospital_standardcharges.csv": {
+  "etag": "0x8DE643EE873F700",
+  "last_modified": "Wed, 04 Feb 2026 22:44:08 GMT",
+  "length": "89580291",
+  "seen": null
+ },
+ "https://asterahealth.org/wp-content/uploads/2026/02/410713913_astera-health_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Thu, 26 Feb 2026 15:59:47 GMT",
+  "length": "92356676",
+  "seen": null
+ },
+ "https://stfrancismedicalcenter.com/wp-content/uploads/2026/09/930000157_StFrancisMedicalCenter_standardcharges.json": {
+  "etag": "\"2778063-65a87d3eeeec0-gzip\"",
+  "last_modified": "Wed, 02 Sep 2026 22:48:03 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.gillettechildrens.org/assets/uploads/documents/363379150-gillette-childrens-specialty-healthcare-standardcharges.csv": {
+  "etag": "\"6a3178a9-4b79507\"",
+  "last_modified": "Tue, 16 Jun 2026 16:24:09 GMT",
+  "length": "79140103",
+  "seen": null
  }
 }

@@ -689,5 +689,31 @@
    "816"
   ],
   "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-co"
+ },
+ "mn": {
+  "file": "mn.json",
+  "updated": "2026-11-30",
+  "hospitals": 52,
+  "procedures": 58,
+  "states": [
+   "MN"
+  ],
+  "zip3": [
+   "550",
+   "551",
+   "553",
+   "554",
+   "556",
+   "557",
+   "558",
+   "559",
+   "560",
+   "561",
+   "562",
+   "563",
+   "564",
+   "565",
+   "567"
+  ]
  }
 }
