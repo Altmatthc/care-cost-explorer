@@ -687,6 +687,7 @@
    "811",
    "813",
    "816"
-  ]
+  ],
+  "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-co"
  }
 }
