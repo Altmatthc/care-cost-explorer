@@ -7696,5 +7696,131 @@
   "last_modified": "Thu, 19 Nov 2026 23:39:42 GMT",
   "length": "15014045",
   "seen": null
+ },
+ "https://sanluis.pt.panaceainc.com/MRFDownload/sanluis/slvhealth": {
+  "etag": null,
+  "last_modified": null,
+  "length": "45485537",
+  "seen": null
+ },
+ "https://images.pricetransparency.healthcare/public-mrfs/banner/841287638_banner-north-colorado-medical-center_standardcharges.csv": {
+  "etag": "\"61c02f3092af406320b57d60ba72eb92\"",
+  "last_modified": "Wed, 30 Sep 2026 20:17:06 GMT",
+  "length": "81066167",
+  "seen": null
+ },
+ "https://sanluis.pt.panaceainc.com/MRFDownload/sanluis/slvconejos": {
+  "etag": null,
+  "last_modified": null,
+  "length": "38030940",
+  "seen": null
+ },
+ "http://nationaljewish.org/NJH/media/Price-Transparency/742044647_National-Jewish-Health_standardcharges.csv": {
+  "etag": "\"1dcff2e76906d01\"",
+  "last_modified": "Thu, 18 Jun 2026 14:26:34 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://images.pricetransparency.healthcare/public-mrfs/banner/841287638_banner-north-colorado-medical-center--loveland-campus_standardcharges.csv": {
+  "etag": "\"501b12380e2ab51374ca235f28ebbeed\"",
+  "last_modified": "Wed, 30 Sep 2026 20:17:24 GMT",
+  "length": "58651789",
+  "seen": null
+ },
+ "https://core.secure.ehc.com/src/util/detail-price-list/84-1321373_the-medical-center-aurora_standardcharges.csv": {
+  "etag": "dot:3a562ec5-43f0-4d90-afe4-035a4ca7df1b:1679513751000:3103214",
+  "last_modified": "Wed, 22 Mar 2023 19:35:51 +0000",
+  "length": "3103214",
+  "seen": null
+ },
+ "https://apim.services.craneware.com/api-pricing-transparency/api/public/3ec9916021b8a942a7592560cc3b7900/charges/mrf": {
+  "etag": null,
+  "last_modified": null,
+  "length": null,
+  "seen": null
+ },
+ "https://secure.claraprice.net/price-transparency/PJGJ-1779130304140/machine-readable/840574271_haxtun-hospital_standardcharges.json": {
+  "etag": "W/\"2fad85-OI5KRuBGI/9wwuNGzSV+HahUQZ4\"",
+  "last_modified": null,
+  "length": null,
+  "seen": null
+ },
+ "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/84-1321373_HCA-HEALTHONE-SKY-RIDGE_standardcharges.json": {
+  "etag": "\"0x8DF2F6C6600DE4F\"",
+  "last_modified": "Wed, 21 Oct 2026 12:11:12 GMT",
+  "length": "514854061",
+  "seen": null
+ },
+ "https://www.sclhealth.org/-/media/840482695_platte-valley-medical-center_standardcharges.csv": {
+  "etag": null,
+  "last_modified": null,
+  "length": null,
+  "seen": null
+ },
+ "https://apim.services.craneware.com/api-pricing-transparency/api/public/f73a5211c3c0ff9dedca389bbfa031d7/charges/mrf": {
+  "etag": null,
+  "last_modified": null,
+  "length": null,
+  "seen": null
+ },
+ "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/84-1321373_HCA-HEALTHONE-PRESBYTERIAN-ST-LUKES_standardcharges.json": {
+  "etag": "\"0x8DF2F6DE7BE9743\"",
+  "last_modified": "Wed, 21 Oct 2026 12:21:59 GMT",
+  "length": "615833937",
+  "seen": null
+ },
+ "https://mrfs.hyvehealthcare.com/KeefeMemorial/472340447_keefe-memorial-health-service-district_standardcharges.csv": {
+  "etag": "\"0x8DF3390B606364C\"",
+  "last_modified": "Mon, 26 Oct 2026 18:41:13 GMT",
+  "length": "96314821",
+  "seen": null
+ },
+ "https://aspen-valley-health-cms-hpt.s3.us-east-1.amazonaws.com/840720309_Aspen-Valley-Hospital-District_standardcharges.csv": {
+  "etag": "\"05751db65827cef476d0f9e06ea2c367-20\"",
+  "last_modified": "Fri, 27 Mar 2026 04:58:55 GMT",
+  "length": "327625319",
+  "seen": null
+ },
+ "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/84-1321373_HCA-HEALTHONE-ROSE_standardcharges.json": {
+  "etag": "\"0x8DF2F6EE9807308\"",
+  "last_modified": "Wed, 21 Oct 2026 12:29:12 GMT",
+  "length": "484664022",
+  "seen": null
+ },
+ "https://www.msrhc.org/840586742_MT-SAN-RAFAEL-HOSPITAL_standardcharges.csv": {
+  "etag": "\"6be456e9-6576173697800\"",
+  "last_modified": "Fri, 24 Jul 2026 20:45:20 GMT",
+  "length": "1810126569",
+  "seen": null
+ },
+ "https://secure.claraprice.net/price-transparency/5f8756768b/machine-readable/84-0592527_southeast-colorado-hospital-district_standardcharges.json": {
+  "etag": "W/\"3fc925-84czb1NZIXua0biGSumhCB2h14I\"",
+  "last_modified": null,
+  "length": null,
+  "seen": null
+ },
+ "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/84-1321373_HCA-HEALTHONE-SWEDISH_standardcharges.json": {
+  "etag": "\"0x8DF2F663ED10DCE\"",
+  "last_modified": "Wed, 21 Oct 2026 11:27:09 GMT",
+  "length": "554754997",
+  "seen": null
+ },
+ "https://stctrprodsnsvc00455826e6.blob.core.windows.net/pt-final-posting-files/84-1321373_HCA-HEALTHONE-MOUNTAIN-RIDGE_standardcharges.json": {
+  "etag": "\"0x8DF2F73FD16D2CB\"",
+  "last_modified": "Wed, 21 Oct 2026 13:05:32 GMT",
+  "length": "421828528",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/11872/840676212-1619962321_kremmling-memorial-hospital-district_standardcharges.csv": {
+  "etag": "0x8DF141C4F3E46A8",
+  "last_modified": "Wed, 16 Sep 2026 17:59:53 GMT",
+  "length": "49376403",
+  "seen": null
+ },
+ "https://pagosaspringsmedicalcenter.pg.revenuemasters.com/cdm-files/840866061_pagosa-springs-medical-center_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Fri, 06 Nov 2026 00:47:01 GMT",
+  "length": "13441236",
+  "seen": null
  }
 }

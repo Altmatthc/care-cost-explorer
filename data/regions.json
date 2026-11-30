@@ -665,5 +665,28 @@
    "993"
   ],
   "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-wa"
+ },
+ "co": {
+  "file": "co.json",
+  "updated": "2026-11-29",
+  "hospitals": 22,
+  "procedures": 58,
+  "states": [
+   "CO"
+  ],
+  "zip3": [
+   "800",
+   "801",
+   "802",
+   "804",
+   "805",
+   "806",
+   "807",
+   "808",
+   "810",
+   "811",
+   "813",
+   "816"
+  ]
  }
 }
