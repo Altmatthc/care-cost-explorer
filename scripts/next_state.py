@@ -271,6 +271,28 @@ def start_next(st: dict, out: list[str]) -> None:
     st["never_reharvested"] = False
     st.pop("never_ids_regen", None)
     st.pop("quota_wall_since", None)
+
+    # HOLD: stop launching NEW states while leaving the current one free to
+    # finish and publish. Set by `--hold <why>`, cleared by `--resume`.
+    #
+    # Why this exists: the gap between one state publishing and the next
+    # launching is the ONLY safe window for maintenance that touches shared
+    # files — hints.py edits, --only re-harvests of already-published states,
+    # build_data.py parser changes. Two harvests on different states still
+    # share data/host-cooldowns.json and the HTTP file-cache with NO locking,
+    # and a clobbered cache entry yields zero-row shards that look like a
+    # successful pass. That window is minutes wide and a tick closes it
+    # automatically, so it cannot be held open by intending to be quick —
+    # MN's 43-minute post-finish gap was lost exactly that way, leaving 14
+    # recoverable hospitals waiting on SC.
+    if st.get("hold"):
+        st["current"] = None
+        st["phase"] = "held"
+        out.append(f"program HELD — not starting a new state ({st['hold']}). "
+                   f"{len(st['queue'])} queued. Clear with: "
+                   f"next_state.py --resume")
+        return
+
     # Breadth-first by the user's standing choice: EVERY state gets first-pass
     # coverage and goes live before any published region is re-harvested. A
     # refresh costs about as much as a first pass (the 90d threshold is past
@@ -472,6 +494,12 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--show", action="store_true")
     ap.add_argument("--init", metavar="STATE", help="reset the program with STATE in flight (phase harvest)")
+    ap.add_argument("--hold", metavar="WHY",
+                    help="finish the current state, then stop before starting "
+                         "the next (keeps the post-publish maintenance window "
+                         "open for hints/re-harvests/parser edits)")
+    ap.add_argument("--resume", action="store_true",
+                    help="clear a --hold and let the program start states again")
     ap.add_argument("--_wrap", metavar="RCFILE")
     ap.add_argument("rest", nargs="*")
     a = ap.parse_args()
@@ -491,9 +519,31 @@ def main() -> int:
         return 1
     if a.show:
         print(json.dumps(st, indent=1))
+        if st.get("hold"):
+            print(f"\n*** HELD: {st['hold']} — no new state will start. "
+                  f"Clear with --resume ***")
         if st.get("current"):
             print(f"\n{st['current']}: {counts(st['current'])}")
             print(stage_tail(st["current"], 4))
+        return 0
+    if a.hold:
+        st["hold"] = a.hold
+        save_state(st)
+        cur = st.get("current")
+        print(f"HELD: {a.hold}")
+        print(f"  {cur or 'nothing'} in flight; it will finish and publish normally.")
+        print(f"  No new state starts until: next_state.py --resume")
+        print(f"  {len(st['queue'])} states queued.")
+        return 0
+    if a.resume:
+        why = st.pop("hold", None)
+        if st.get("phase") == "held":
+            # 'held' is not a phase tick() knows how to advance from; put the
+            # program back where start_next() can pick the next state.
+            st["phase"] = "complete"
+            st["current"] = None
+        save_state(st)
+        print(f"resumed (was held: {why})" if why else "not held; nothing to clear")
         return 0
     lines = tick(st)
     save_state(st)
