@@ -2682,9 +2682,9 @@
   "seen": null
  },
  "https://hospitalpricedisclosure.com/download.aspx": {
-  "etag": "0x8DF08784EA5693D",
-  "last_modified": "Tue, 01 Sep 2026 22:28:11 GMT",
-  "length": "27460114",
+  "etag": "0x8DF4580AADD5D7D",
+  "last_modified": "Wed, 18 Nov 2026 14:31:43 GMT",
+  "length": "20752389",
   "seen": null
  },
  "https://sthpiprd.blob.core.windows.net/machine-readable-files/100287/131740127_st-josephs-hospital-yonkers_standardcharges.csv": {
@@ -8115,6 +8115,192 @@
   "etag": "\"6a3178a9-4b79507\"",
   "last_modified": "Tue, 16 Jun 2026 16:24:09 GMT",
   "length": "79140103",
+  "seen": null
+ },
+ "https://www.mcleodhealth.org/wp-content/uploads/price-transparency/51-0473471_mcleod-health-dillon_standardcharges.csv": {
+  "etag": "\"6a7c8308-7afefab\"",
+  "last_modified": "Wed, 12 Aug 2026 14:28:24 GMT",
+  "length": "128970667",
+  "seen": null
+ },
+ "https://www.bonsecours.com/-/media/bon-secours/patients-and-visitors/corporate/pricing/582504530-1730123175_st-francis-hospital-inc_standardcharges.ashx": {
+  "etag": null,
+  "last_modified": "Mon, 27 Jul 2026 19:46:04 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.mcleodhealth.org/wp-content/uploads/price-transparency/57-0370242_mcleod-regional-medical-center_standardcharges.csv": {
+  "etag": "\"6a7c8308-7c9c833\"",
+  "last_modified": "Wed, 12 Aug 2026 14:28:24 GMT",
+  "length": "130664499",
+  "seen": null
+ },
+ "https://anmed.org/sites/default/files/pricing/570342027_anmed-health-cannon_standardcharges.zip": {
+  "etag": "\"69b1943d-3fe34ad\"",
+  "last_modified": "Wed, 11 Mar 2026 16:11:41 GMT",
+  "length": "66991277",
+  "seen": null
+ },
+ "https://rsfh.com/getContentAsset/6c52d325-86f9-45ee-b404-e4b51cabe5a4/7ac1fecb-c286-4874-bc71-62e245e8a59a/571067254_bon-secours-st-francis-xavier-hospital-inc_standardcharges.csv": {
+  "etag": "\"639210261580438317\"",
+  "last_modified": "Thu, 30 Jul 2026 16:35:58 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.mcleodhealth.org/wp-content/uploads/price-transparency/45-3576100_mcleod-health-loris_standardcharges.csv": {
+  "etag": "\"6a7c82e1-7d1997b\"",
+  "last_modified": "Wed, 12 Aug 2026 14:27:45 GMT",
+  "length": "131176827",
+  "seen": null
+ },
+ "https://rsfh.com/getContentAsset/76a9dca9-de9b-42a3-87f8-bcfa3d1343c3/7ac1fecb-c286-4874-bc71-62e245e8a59a/570828733_roper-hospital-inc_standardcharges.csv": {
+  "etag": "\"639210260876011609\"",
+  "last_modified": "Thu, 30 Jul 2026 16:34:47 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.conwaymedicalcenter.com/wp-content/uploads/570314381_conway-medical-center_standardcharges(in).csv": {
+  "etag": "\"6a18a17e-e0a8f0c\"",
+  "last_modified": "Thu, 28 May 2026 20:11:42 GMT",
+  "length": "235573004",
+  "seen": null
+ },
+ "https://www.mcleodhealth.org/wp-content/uploads/price-transparency/47-3712858_mcleod-health-cheraw_standardcharges.csv": {
+  "etag": "\"6a7c82bc-7c4f64e\"",
+  "last_modified": "Wed, 12 Aug 2026 14:27:08 GMT",
+  "length": "130348622",
+  "seen": null
+ },
+ "https://rsfh.com/getContentAsset/3beb6e6a-8ed7-4559-80e0-ca08e59b9b65/7ac1fecb-c286-4874-bc71-62e245e8a59a/570360499_roper-st-francis-mount-pleasant-hospital_standardcharges.csv": {
+  "etag": "\"639210260161012679\"",
+  "last_modified": "Thu, 30 Jul 2026 16:33:36 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.prismahealth.org/getmedia/c4894f84-f64f-40d5-a800-62f95ec032b5/811723202_prisma-health-oconee-memorial-hospital_standardcharges.zip": {
+  "etag": "\"639106600700701327\"",
+  "last_modified": "Wed, 01 Apr 2026 21:07:50 GMT",
+  "length": "15027601",
+  "seen": null
+ },
+ "https://www.mcleodhealth.org/wp-content/uploads/price-transparency/81-2772554_mcleod-health-clarendon_standardcharges.csv": {
+  "etag": "\"6a7c830b-80dce19\"",
+  "last_modified": "Wed, 12 Aug 2026 14:28:27 GMT",
+  "length": "135122457",
+  "seen": null
+ },
+ "https://rsfh.com/getContentAsset/62eca532-26ae-4371-b089-72ff70df5b06/7ac1fecb-c286-4874-bc71-62e245e8a59a/263710229_roper-st-francis-hospital-berkeley-inc_standardcharges.csv": {
+  "etag": "\"639210340723938113\"",
+  "last_modified": "Thu, 30 Jul 2026 18:47:52 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://anmed.org/sites/default/files/pricing/570359174_anmed-health_standardcharges.zip": {
+  "etag": "\"6aee597b-795fa6c\"",
+  "last_modified": "Fri, 06 Nov 2026 22:49:31 GMT",
+  "length": "127269484",
+  "seen": null
+ },
+ "https://core.secure.ehc.com/src/util/json-detail-price-list/57-0712623_colleton-medical-center_standardcharges.json": {
+  "etag": "dot:fe0cdf98-c4a6-4a43-8148-5021b73a924f:1747162561000:228356553",
+  "last_modified": "Tue, 13 May 2025 18:56:01 +0000",
+  "length": "228356553",
+  "seen": null
+ },
+ "https://www2.novanthealth.org/Public_Files/regulatory/934604680_hilton-head-medical-center-llc-dba-hilton-head-hospital_standardcharges.json": {
+  "etag": "\"efdce3eed3dc1:0\"",
+  "last_modified": "Fri, 24 Apr 2026 13:26:53 GMT",
+  "length": "213483919",
+  "seen": null
+ },
+ "https://uhsfilecdn.eskycity.net/ac/232791808_aiken-regional-medical-center_standardcharges.csv": {
+  "etag": "\"a7e2201bf7f565469d8a59988a136901-10\"",
+  "last_modified": "Tue, 13 Oct 2026 15:51:18 GMT",
+  "length": "52198450",
+  "seen": null
+ },
+ "https://www2.novanthealth.org/Public_Files/regulatory/934555562_east-cooper-medical-center-llc-dba-east-cooper-medical-center_standardcharges.json": {
+  "etag": "\"29b8f2bceed3dc1:0\"",
+  "last_modified": "Fri, 24 Apr 2026 13:32:03 GMT",
+  "length": "216803306",
+  "seen": null
+ },
+ "https://www.prismahealth.org/getmedia/fa6d72df-67d5-4a79-ab0e-25edb304c15b/811723202_prisma-health-baptist-easley-hospital_standardcharges.zip": {
+  "etag": "\"639106600223339407\"",
+  "last_modified": "Wed, 01 Apr 2026 21:07:02 GMT",
+  "length": "19590523",
+  "seen": null
+ },
+ "https://www.prismahealth.org/getmedia/00c3c12a-98d3-42af-8ef5-e7cb2df53d12/582296052_prisma-health-richland-hospital_standardcharges.zip": {
+  "etag": "\"639106599886042597\"",
+  "last_modified": "Wed, 01 Apr 2026 21:06:28 GMT",
+  "length": "15940229",
+  "seen": null
+ },
+ "https://www.prismahealth.org/getmedia/a74102ba-469c-49b8-bd6e-44081a3f586d/811723202_prisma-health-greer-memorial-hospital_standardcharges.zip": {
+  "etag": "\"639106600579917494\"",
+  "last_modified": "Wed, 01 Apr 2026 21:07:37 GMT",
+  "length": "14115025",
+  "seen": null
+ },
+ "https://www.prismahealth.org/getmedia/9dd6c2dc-0841-48ec-875a-3c14a5cb592f/811723202_prisma-health-hillcrest-hospital_standardcharges.zip": {
+  "etag": "\"639106600456322031\"",
+  "last_modified": "Wed, 01 Apr 2026 21:07:25 GMT",
+  "length": "14728047",
+  "seen": null
+ },
+ "https://www.prismahealth.org/getmedia/e97694dc-7094-40c3-bee3-66f231043d23/811723202_prisma-health-laurens-county-hospital_standardcharges.zip": {
+  "etag": "\"639106600336318952\"",
+  "last_modified": "Wed, 01 Apr 2026 21:07:13 GMT",
+  "length": "12569020",
+  "seen": null
+ },
+ "https://www.prismahealth.org/getmedia/88054115-f6e3-43d9-b038-0c51582676d3/474914917_prisma-health-tuomey-hospital_standardcharges.zip": {
+  "etag": "\"639106599691561740\"",
+  "last_modified": "Wed, 01 Apr 2026 21:06:09 GMT",
+  "length": "13428224",
+  "seen": null
+ },
+ "https://www.prismahealth.org/getmedia/c4111b11-015a-467c-92ed-8839b4f32e29/811723202_prisma-health-greenville-memorial-hospital_standardcharges.zip": {
+  "etag": "\"639106600050821926\"",
+  "last_modified": "Wed, 01 Apr 2026 21:06:45 GMT",
+  "length": "19834397",
+  "seen": null
+ },
+ "https://www.prismahealth.org/getmedia/a2ea5a41-a746-4ba8-af69-c368373af2db/582296052_prisma-health-baptist-columbia-hospital_standardcharges.zip": {
+  "etag": "\"639106599580119014\"",
+  "last_modified": "Wed, 01 Apr 2026 21:05:58 GMT",
+  "length": "14098731",
+  "seen": null
+ },
+ "https://www.prismahealth.org/getmedia/d60bdc1a-f9dc-4736-ae9f-1b0b2b65d620/811723202_prisma-health-patewood-hospital_standardcharges.zip": {
+  "etag": "\"639106600905871865\"",
+  "last_modified": "Wed, 01 Apr 2026 21:08:10 GMT",
+  "length": "13261152",
+  "seen": null
+ },
+ "https://www.prismahealth.org/getmedia/f63f7a42-1244-4e8b-811e-8c8135c2dca8/582296052_prisma-health-baptist-parkridge-hospital_standardcharges.zip": {
+  "etag": "\"639106599461989283\"",
+  "last_modified": "Wed, 01 Apr 2026 21:05:46 GMT",
+  "length": "15938850",
+  "seen": null
+ },
+ "https://www.lexmed.com/docs/patients/852276567_LexingtonMedicalCenter_standardcharges.json": {
+  "etag": null,
+  "last_modified": null,
+  "length": "32143",
+  "seen": null
+ },
+ "https://core.secure.ehc.com/src/util/detail-price-list/621768105_grand-strand-medical-center_standardcharges.csv": {
+  "etag": "dot:3fd01727-c317-46e3-ad80-201b2c3056ef:1708103739000:36640206",
+  "last_modified": "Fri, 16 Feb 2024 17:15:39 +0000",
+  "length": "36640206",
+  "seen": null
+ },
+ "https://core.secure.ehc.com/src/util/detail-price-list/621768106_trident-regional-medical-center_standardcharges.csv": {
+  "etag": "dot:559110af-b5b9-41a8-989a-45679c43a1f9:1708641611000:42445342",
+  "last_modified": "Thu, 22 Feb 2024 22:40:11 +0000",
+  "length": "42445342",
   "seen": null
  }
 }
