@@ -2682,9 +2682,9 @@
   "seen": null
  },
  "https://hospitalpricedisclosure.com/download.aspx": {
-  "etag": "0x8DF4580AADD5D7D",
-  "last_modified": "Wed, 18 Nov 2026 14:31:43 GMT",
-  "length": "20752389",
+  "etag": "0x8DF45809A4B9260",
+  "last_modified": "Wed, 18 Nov 2026 14:31:15 GMT",
+  "length": "18959240",
   "seen": null
  },
  "https://sthpiprd.blob.core.windows.net/machine-readable-files/100287/131740127_st-josephs-hospital-yonkers_standardcharges.csv": {
@@ -8463,6 +8463,204 @@
   "etag": "\"a17c43fe9c3dd092e34c593e8a2d592d-98\"",
   "last_modified": "Thu, 12 Nov 2026 16:53:12 GMT",
   "length": "2040593766",
+  "seen": null
+ },
+ "https://www.dalemedical.org/docs/636001875_dale-medical-center_standardcharges.csv": {
+  "etag": "\"24fdf9f-64e6a0c87f300\"",
+  "last_modified": "Wed, 01 Apr 2026 18:14:04 GMT",
+  "length": "38789023",
+  "seen": null
+ },
+ "https://www.namccares.com/docs/ahnorthalabamamedicalcenterlibraries/hcl/mrf3q26/621769635_north-alabama-medical-center_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Wed, 12 Aug 2026 22:09:14 GMT",
+  "length": "11472688",
+  "seen": null
+ },
+ "https://www.southeasthealth.org/wp-content/uploads/636004476_Southeast-Health-Medical-Center-_standardcharges.csv": {
+  "etag": "\"6aeba61d-2d901f0\"",
+  "last_modified": "Wed, 04 Nov 2026 21:39:41 GMT",
+  "length": "47776240",
+  "seen": null
+ },
+ "https://cdn.hs.uab.edu/static/63-6005396_University-of-Alabama-Hospital_standardcharges.zip": {
+  "etag": "\"3a5bd1f-64c48b7b95dcf\"",
+  "last_modified": "Thu, 05 Mar 2026 15:37:43 GMT",
+  "length": "61193503",
+  "seen": null
+ },
+ "https://cullmanregional.com/wp-content/uploads/2025/01/631058174_cullman-regional-medical-center_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Thu, 07 May 2026 15:00:04 GMT",
+  "length": "4960424",
+  "seen": null
+ },
+ "https://www.gadsdenregional.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/631102774_gadsden-regional-medical-center_standardcharges.csv": {
+  "etag": "\"74c2e6857577dd1:0\"",
+  "last_modified": "Wed, 18 Nov 2026 15:57:33 GMT",
+  "length": "119551828",
+  "seen": null
+ },
+ "https://www.mcehospital.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/631159023_medical-center-enterprise_standardcharges.csv": {
+  "etag": "\"09448b7577dd1:0\"",
+  "last_modified": "Wed, 18 Nov 2026 15:57:42 GMT",
+  "length": "56986790",
+  "seen": null
+ },
+ "https://dch.pt.panaceainc.com/MRFDownload/dch/fayette": {
+  "etag": null,
+  "last_modified": null,
+  "length": "210570047",
+  "seen": null
+ },
+ "https://www.flowershospital.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/621762412_flowers-hospital_standardcharges.csv": {
+  "etag": "\"3ca4a7f6f77dd1:0\"",
+  "last_modified": "Wed, 18 Nov 2026 15:14:25 GMT",
+  "length": "175885528",
+  "seen": null
+ },
+ "https://7e0044f8-5fb9-4984-9350-087babf169b4.usrfiles.com/ugd/7e0044_6573f99257b74b539626f8f9a8e23a49.csv": {
+  "etag": "\"a1a765d48818e414afa4a108a16f68c8\"",
+  "last_modified": "Thu, 13 Nov 2025 20:20:23 GMT",
+  "length": "532728",
+  "seen": null
+ },
+ "https://www.baldwinhealth.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/621811413_south-baldwin-regional-medical-center_standardcharges.csv": {
+  "etag": "\"7bd547857577dd1:0\"",
+  "last_modified": "Wed, 18 Nov 2026 15:57:32 GMT",
+  "length": "90718605",
+  "seen": null
+ },
+ "https://halecounty.pt.panaceainc.com/MRFDownload/halecounty/halecounty": {
+  "etag": null,
+  "last_modified": null,
+  "length": "27821571",
+  "seen": null
+ },
+ "https://www.dwmmh.org/docs/636000288_d.-w.-mcmillan-memorial-hospital_standardcharges.csv": {
+  "etag": "\"1b1de07-6607dd56af900\"",
+  "last_modified": "Tue, 17 Nov 2026 19:23:48 GMT",
+  "length": "28433927",
+  "seen": null
+ },
+ "https://www.infirmaryhealth.org/documents/price%20transparency%20files/630891904_Thomas-Hospital_standardcharges-2.csv": {
+  "etag": "\"ea96e847c39dd1:0\"",
+  "last_modified": "Mon, 31 Aug 2026 19:11:24 GMT",
+  "length": "166753057",
+  "seen": null
+ },
+ "https://www.infirmaryhealth.org/documents/price%20transparency%20files/630288856_Mobile-Infirmary_standardcharges(1).csv": {
+  "etag": "\"a734c2737c39dd1:0\"",
+  "last_modified": "Mon, 31 Aug 2026 19:10:57 GMT",
+  "length": "232778474",
+  "seen": null
+ },
+ "https://www.infirmaryhealth.org/documents/price%20transparency%20files/630891904_North-Baldwin-Infirmary_standardcharges-2.csv": {
+  "etag": "\"f4c177b7c39dd1:0\"",
+  "last_modified": "Mon, 31 Aug 2026 19:11:09 GMT",
+  "length": "105167493",
+  "seen": null
+ },
+ "https://www.grandviewhealth.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/203391873_grandview-medical-center_standardcharges.csv": {
+  "etag": "\"37634bbe6577dd1:0\"",
+  "last_modified": "Wed, 18 Nov 2026 14:04:35 GMT",
+  "length": "167487772",
+  "seen": null
+ },
+ "https://res.cloudinary.com/baptisthealth/raw/upload/v1659101684/BaptistJax/price-transparency/590747311_baptist-medical-center-south_standardcharges_xml.csv": {
+  "etag": "\"c598ff87924fc8be5fdf16d4c87ed0f8\"",
+  "last_modified": "Wed, 03 Aug 2022 20:16:49 GMT",
+  "length": "9409842",
+  "seen": null
+ },
+ "http://www.chal.org/Community_Hospital_Machine_Readable_Standard_Charges_12_2020.csv": {
+  "etag": "\"3520d89-6a078-5c7910aa00d80\"",
+  "last_modified": "Tue, 20 Jul 2021 17:04:06 GMT",
+  "length": "434296",
+  "seen": null
+ },
+ "https://www.troymedicalcenter.com/wp-content/uploads/2024/12/271534178_the-troy-hospital-health-care-authority_standardcharges-1.csv": {
+  "etag": null,
+  "last_modified": "Thu, 26 Dec 2024 15:17:25 GMT",
+  "length": "3818546",
+  "seen": null
+ },
+ "http://www.jmc.org/docs/920735990_jackson-medical-center_standardcharges.csv": {
+  "etag": "\"16aba7-659cc5ebdc573\"",
+  "last_modified": "Mon, 24 Aug 2026 15:09:17 GMT",
+  "length": "1485735",
+  "seen": null
+ },
+ "https://www.eastalabamahealth.org/assets/documents/patientsguests/636000526_eastalabama_standardcharges_updatedsheet.csv": {
+  "etag": "\"695d74f7-688c6c\"",
+  "last_modified": "Tue, 06 Jan 2026 20:47:51 GMT",
+  "length": "6851692",
+  "seen": null
+ },
+ "https://www.springhillmedicalcenter.com/sites/default/files/2026-04/630784458_springhill-memorial-hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Thu, 02 Apr 2026 21:18:46 GMT",
+  "length": "92189408",
+  "seen": null
+ },
+ "https://baptistfirst.pt.panaceainc.com/MRFDownload/baptistfirst/bmc-east": {
+  "etag": null,
+  "last_modified": null,
+  "length": "151751742",
+  "seen": null
+ },
+ "http://www.atmorehealth.org/docs/1336_BILLINGITEMLIST_CsvTallv2.0.0_20250401195853.csv": {
+  "etag": "\"1925806-631bcf7d7ed80\"",
+  "last_modified": "Tue, 01 Apr 2025 19:59:02 GMT",
+  "length": "26368006",
+  "seen": null
+ },
+ "https://secure.claraprice.net/price-transparency/IXIY-1769634466888/machine-readable/201282261_coosa-valley-medical-center_standardcharges.json": {
+  "etag": "W/\"14a3a7e-0jT2XQkuwnfL1adQ+gLrswZ3VNU\"",
+  "last_modified": null,
+  "length": null,
+  "seen": null
+ },
+ "https://ochsner-craft.s3.amazonaws.com/core/640655993_rush-hospitalbutler-inc._standardcharges.csv.csv": {
+  "etag": "\"f6630f623d2be6e0fa3f1dfba0962154-71\"",
+  "last_modified": "Wed, 23 Sep 2026 14:43:10 GMT",
+  "length": "369516386",
+  "seen": null
+ },
+ "https://www.tanner.org/upload/docs/PDFs/FinancialAssistance/475348597_Tanner-Medical-Center---East-Alabama_standardcharges.csv": {
+  "etag": "\"e22bc1d1d3add1:0\"",
+  "last_modified": "Tue, 01 Sep 2026 14:21:01 GMT",
+  "length": "32773745",
+  "seen": null
+ },
+ "https://cdnepic01.chsys.org/public-webserver/price-transparency/BRH/630307306_the-childrens-hospital-of-alabama_standardcharges.csv": {
+  "etag": "0x8DE8F58655198B4",
+  "last_modified": "Tue, 31 Mar 2026 19:04:55 GMT",
+  "length": "116120148",
+  "seen": null
+ },
+ "https://mrfs.hyvehealthcare.com/WashingtonCountyHealthcareAuthority/636003514_washington-county-healthcare-authority,-inc_standardcharges.json": {
+  "etag": "\"0x8DEF88E5C8E9B24\"",
+  "last_modified": "Wed, 12 Aug 2026 16:25:45 GMT",
+  "length": "25791491",
+  "seen": null
+ },
+ "https://ce2ea91a-ba41-4498-ab16-2bae48bc8556.usrfiles.com/ugd/ce2ea9_229d2d077ea74cf6a45992ffbb655715.csv": {
+  "etag": "\"a5ae6f1be9107b4ec6c5de3a008b21b9\"",
+  "last_modified": "Tue, 23 Sep 2025 13:26:41 GMT",
+  "length": "953559",
+  "seen": null
+ },
+ "https://crenshawcommunityhospital.com/wp-content/uploads/2025/10/000817582_crenshaw-community-hospital_standardcharges-2.csv": {
+  "etag": "\"3fbc18-6410ae4e69c5f\"",
+  "last_modified": "Mon, 13 Oct 2025 14:15:06 GMT",
+  "length": "4176920",
+  "seen": null
+ },
+ "https://mrfs.hyvehealthcare.com/LakelandCommunityHospital/472367677_lakeland-community-hospital%2C-inc._standardcharges.csv": {
+  "etag": "\"0x8DF40069724A3BC\"",
+  "last_modified": "Wed, 11 Nov 2026 15:15:15 GMT",
+  "length": "38322999",
   "seen": null
  }
 }
