@@ -90,7 +90,48 @@ DOMAIN_HINTS = [
 
     # Queued states, probed ahead of their harvest.
     ("mainehealth",            "mainehealth.org"),   # 10 locations
-    ("novant",                 "novanthealth.org"),  # 20 locations
+    ("novant",                 "novanthealth.org"),  # 20 locations -- PROVEN:
+                                                     # SC's 2 Novant hospitals
+                                                     # went guess-only -> ok on
+                                                     # this key's first harvest
+
+    # --- Large multi-state manifests (verified 2026-11-30) ---------------
+    # These match almost nothing in the states already harvested, which is the
+    # point: their value is the 28 states still queued. Each was confirmed by
+    # reading its manifest body, and checked against EVERY existing registry
+    # for hospitals it would steal (logs/bigsys-probe.json).
+    #
+    # Encompass Health is the single biggest unlock in the whole table: 186
+    # manifest locations, and the seed table shows its facilities spread
+    # across 18 queued states (AL 7, SC 7, AR 5, WV 4, KY 3, NV 3, ...).
+    # Rehab hospitals, so expect many to be rule-exempt or thin on curated
+    # procedures -- the hint still saves the name-guessing cost either way.
+    ("encompass health",       "encompasshealth.com"),
+    # 96 locations, 11 queued states. Long-term acute care.
+    ("select specialty",       "selectspecialtyhospitals.com"),
+    # Providence (61 locations: OR 9, AK 4, MT 2, NM 1) needs NO new entry --
+    # a "providence" -> providence.org key already exists below from the CA
+    # work and covers every queued state for free.
+    ("ochsner",                "ochsner.org"),        # 26 locations (LA)
+    ("unitypoint",             "unitypoint.org"),     # 18 locations (IA 14)
+    ("chi health",             "chihealth.com"),      # 17 locations (NE 11)
+    ("arh ",                   "arh.org"),            # 16 locations (KY 12, WV)
+    # 13 locations but ZERO .csv/.json urls in the manifest -- the file-type
+    # filter will reject every one, so this resolves the DOMAIN (stopping the
+    # name-guessing spend) without promising a harvestable file. Prisma is
+    # SC's dominant system (11 registry hospitals); worth a manual look at
+    # what shape those links actually are.
+    ("prisma health",          "prismahealth.org"),
+    #
+    # DELIBERATELY NOT ADDED: ("ascension", "healthcare.ascension.org").
+    # That manifest is real (93 locations) and is the verified host, BUT an
+    # "ascension" key would re-point 46 hospitals across FL/IN/MI/TN/TX/WI
+    # that already resolve via the existing ascension.org keys below -- most
+    # of them currently ok. Never re-point a working hospital for a
+    # theoretically better host. If Ascension coverage ever needs fixing, do
+    # it per-facility for the ones that are NOT ok.
+    # Same reasoning for muschealth.com (manifest empty) and baptistonline.org
+    # (22 locations, 1 url, EIN-prefixed names that no key would match).
 
     # --- Arizona systems (verified 2026-11-22 against each parent's
     # cms-hpt.txt; 22 of AZ's 64 no_file hospitals are named in these four
