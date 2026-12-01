@@ -8302,5 +8302,167 @@
   "last_modified": "Thu, 22 Feb 2024 22:40:11 +0000",
   "length": "42445342",
   "seen": null
+ },
+ "https://www.essentiahealth.org/standard-charges/2026/411878730_Essentia-Duluth_standardcharges.csv": {
+  "etag": "0x8DEDE24624BC9CA",
+  "last_modified": "Fri, 10 Jul 2026 01:41:38 GMT",
+  "length": "385170360",
+  "seen": null
+ },
+ "https://www.essentiahealth.org/standard-charges/2026/410695602_Essentia-St-Josephs_standardcharges.csv": {
+  "etag": "0x8DEDE1FCF6B5BE4",
+  "last_modified": "Fri, 10 Jul 2026 01:08:53 GMT",
+  "length": "244077886",
+  "seen": null
+ },
+ "https://www.essentiahealth.org/standard-charges/2026/460909870_Essentia-Virginia_standardcharges.csv": {
+  "etag": "0x8DEDE255DC7B046",
+  "last_modified": "Fri, 10 Jul 2026 01:48:40 GMT",
+  "length": "298209042",
+  "seen": null
+ },
+ "https://www.essentiahealth.org/standard-charges/2026/411620386_Essentia-St-Marys-Detroit-Lakes_standardcharges.csv": {
+  "etag": "0x8DEDE2342B016A0",
+  "last_modified": "Fri, 10 Jul 2026 01:33:35 GMT",
+  "length": "259684077",
+  "seen": null
+ },
+ "https://www.essentiahealth.org/standard-charges/2026/411884597_Essentia-Sandstone_standardcharges.csv": {
+  "etag": "0x8DEDE24EE5C0D14",
+  "last_modified": "Fri, 10 Jul 2026 01:45:33 GMT",
+  "length": "431622204",
+  "seen": null
+ },
+ "https://www.essentiahealth.org/standard-charges/2026/200479568_Essentia-Ada_standardcharges.csv": {
+  "etag": "0x8DEDE1EDD5AABB1",
+  "last_modified": "Fri, 10 Jul 2026 01:02:07 GMT",
+  "length": "410535705",
+  "seen": null
+ },
+ "https://www.essentiahealth.org/standard-charges/2026/410726173_Essentia-Holy-Trinity_standardcharges.csv": {
+  "etag": "0x8DEDE219523A249",
+  "last_modified": "Fri, 10 Jul 2026 01:21:35 GMT",
+  "length": "399307318",
+  "seen": null
+ },
+ "https://www.essentiahealth.org/standard-charges/2026/410841441_Essentia-Northern-Pines_standardcharges.csv": {
+  "etag": "0x8DEDE22104533A2",
+  "last_modified": "Fri, 10 Jul 2026 01:25:01 GMT",
+  "length": "441417300",
+  "seen": null
+ },
+ "https://www.essentiahealth.org/standard-charges/2026/845099016_Essentia-Moose-Lake_standardcharges.csv": {
+  "etag": "0x8DEDE260271726A",
+  "last_modified": "Fri, 10 Jul 2026 01:53:16 GMT",
+  "length": "400475304",
+  "seen": null
+ },
+ "https://www.essentiahealth.org/standard-charges/2026/410706143_Essentia-Fosston_standardcharges.csv": {
+  "etag": "0x8DEDE211C02AC00",
+  "last_modified": "Fri, 10 Jul 2026 01:18:11 GMT",
+  "length": "410381002",
+  "seen": null
+ },
+ "https://www.essentiahealth.org/standard-charges/2026/410844574_Essentia-Deer-River_standardcharges.csv": {
+  "etag": "0x8DEDE228B744EAC",
+  "last_modified": "Fri, 10 Jul 2026 01:28:28 GMT",
+  "length": "358041726",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/8080/841262971_poudre-valley-health-care-inc_standardcharges.csv": {
+  "etag": "0x8DF4978682F225B",
+  "last_modified": "Mon, 23 Nov 2026 15:42:40 GMT",
+  "length": "298065353",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/7840/841343242_denver-health-and-hospital-authority_standardcharges.csv": {
+  "etag": "0x8DEA6D0CC3CF122",
+  "last_modified": "Thu, 30 Apr 2026 15:54:44 GMT",
+  "length": "201084332",
+  "seen": null
+ },
+ "https://csdam.widen.net/content/03nxkoxsw8/original/840405257-1306857974_catholic-health-initiatives-colorado_standardcharges.csv": {
+  "etag": "\"d297ae1b5711a11865dd9361dd5a61c0-73\"",
+  "last_modified": "Fri, 06 Nov 2026 20:58:00 GMT",
+  "length": "1511585723",
+  "seen": null
+ },
+ "https://csdam.widen.net/content/jqh1qzx0xv/original/840405257-1164430567_catholic-health-initiatives-colorado_standardcharges.csv": {
+  "etag": "\"7e5e973bcf32412f43885ddd772fff77-101\"",
+  "last_modified": "Wed, 11 Nov 2026 18:21:38 GMT",
+  "length": "2111286878",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/11273/840175870_boulder-community-health_standardcharges.csv": {
+  "etag": "0x8DF14259445E995",
+  "last_modified": "Wed, 16 Sep 2026 19:06:14 GMT",
+  "length": "821097020",
+  "seen": null
+ },
+ "https://csdam.widen.net/content/dvtvn30byf/original/840405257-1932112125_catholic-health-initiatives-colorado-penrose-hospital_standardcharges.csv": {
+  "etag": "\"5bb7b11871315c7e55e76c3cd2b92889-14\"",
+  "last_modified": "Mon, 09 Nov 2026 23:23:57 GMT",
+  "length": "286486344",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/8075/840398876_yampa-valley-medical-center_standardcharges.csv": {
+  "etag": "0x8DF49795712E727",
+  "last_modified": "Mon, 23 Nov 2026 15:49:21 GMT",
+  "length": "141889746",
+  "seen": null
+ },
+ "https://csdam.widen.net/content/cqpbwbpelz/original/840405257-1619985942_catholic-health-iniatives-colorado_standardcharges.csv": {
+  "etag": "\"ccecf9f969bd135bfdacccd004a48d7e-95\"",
+  "last_modified": "Wed, 11 Nov 2026 18:34:17 GMT",
+  "length": "1974892327",
+  "seen": null
+ },
+ "https://csdam.widen.net/content/qoo2ibsdos/original/840405257-1720096092_catholic-health-initiatives-colorado_standardcharges.csv": {
+  "etag": "\"50c32bfe453f3a050537e0e0c30d9f3b-81\"",
+  "last_modified": "Fri, 06 Nov 2026 21:22:51 GMT",
+  "length": "1680584500",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/8081/430730045_medical-center-of-the-rockies_standardcharges.csv": {
+  "etag": "0x8DF4975863B3C3B",
+  "last_modified": "Mon, 23 Nov 2026 15:22:02 GMT",
+  "length": "304572266",
+  "seen": null
+ },
+ "https://csdam.widen.net/content/ymkobav4g8/original/371577105-1306176839_orthocolorado-llc_standardcharges.csv": {
+  "etag": "\"3fd42db931522577ee79a7126e05c013-77\"",
+  "last_modified": "Wed, 04 Nov 2026 23:18:19 GMT",
+  "length": "1594359061",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/8083/611786722_longs-peak-hospital_standardcharges.csv": {
+  "etag": "0x8DF497457574E02",
+  "last_modified": "Mon, 23 Nov 2026 15:13:34 GMT",
+  "length": "292229385",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/8084/473455146_uchealth-grandview-hospital_standardcharges.csv": {
+  "etag": "0x8DF4973141E9260",
+  "last_modified": "Mon, 23 Nov 2026 15:04:31 GMT",
+  "length": "261501243",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/8087/821885403_uchealth-highlands-ranch-hospital_standardcharges.csv": {
+  "etag": "0x8DF49739AC7D9E2",
+  "last_modified": "Mon, 23 Nov 2026 15:08:17 GMT",
+  "length": "252327281",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/8079/824191576_uchealth-pikes-peak-regional-hospital_standardcharges.csv": {
+  "etag": "0x8DF4977F0FF64F3",
+  "last_modified": "Mon, 23 Nov 2026 15:39:20 GMT",
+  "length": "66843901",
+  "seen": null
+ },
+ "https://csdam.widen.net/content/2auijugc1s/original/840405257-1922012350_catholic-health-initiatives-colorado_standardcharges.csv": {
+  "etag": "\"a17c43fe9c3dd092e34c593e8a2d592d-98\"",
+  "last_modified": "Thu, 12 Nov 2026 16:53:12 GMT",
+  "length": "2040593766",
+  "seen": null
  }
 }

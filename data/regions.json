@@ -693,7 +693,7 @@
  "mn": {
   "file": "mn.json",
   "updated": "2026-11-30",
-  "hospitals": 52,
+  "hospitals": 63,
   "procedures": 58,
   "states": [
    "MN"
@@ -713,6 +713,7 @@
    "563",
    "564",
    "565",
+   "566",
    "567"
   ],
   "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-mn"

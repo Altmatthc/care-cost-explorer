@@ -152,11 +152,13 @@
   "stars": 5,
   "hasER": true,
   "domain": null,
-  "verified_source": false,
+  "verified_source": true,
   "lat": 40.57222,
   "lng": -105.05782,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8080/841262971_poudre-valley-health-care-inc_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://search.hospitalpriceindex.com/40528",
+  "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8080/841262971_poudre-valley-health-care-inc_standardcharges.csv"
  },
  {
   "id": "ccn-060011",
@@ -174,11 +176,13 @@
   "stars": 3,
   "hasER": true,
   "domain": null,
-  "verified_source": false,
+  "verified_source": true,
   "lat": 39.72812,
   "lng": -104.99029,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7840/841343242_denver-health-and-hospital-authority_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://search.hospitalpriceindex.com/hpi2/machineReadable/DenverHealthMedicalCenter/7840",
+  "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7840/841343242_denver-health-and-hospital-authority_standardcharges.csv"
  },
  {
   "id": "ccn-060012",
@@ -196,11 +200,13 @@
   "stars": 4,
   "hasER": false,
   "domain": null,
-  "verified_source": false,
+  "verified_source": true,
   "lat": 38.23315,
   "lng": -104.62208,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://csdam.widen.net/content/03nxkoxsw8/original/840405257-1306857974_catholic-health-initiatives-colorado_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://www.mountain.commonspirit.org/price-transparency",
+  "source_url": "https://csdam.widen.net/content/03nxkoxsw8/original/840405257-1306857974_catholic-health-initiatives-colorado_standardcharges.csv"
  },
  {
   "id": "ccn-060013",
@@ -266,11 +272,13 @@
   "stars": 4,
   "hasER": true,
   "domain": null,
-  "verified_source": false,
+  "verified_source": true,
   "lat": 39.71794,
   "lng": -105.12755,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://csdam.widen.net/content/jqh1qzx0xv/original/840405257-1164430567_catholic-health-initiatives-colorado_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://www.mountain.commonspirit.org/price-transparency",
+  "source_url": "https://csdam.widen.net/content/jqh1qzx0xv/original/840405257-1164430567_catholic-health-initiatives-colorado_standardcharges.csv"
  },
  {
   "id": "ccn-060020",
@@ -378,11 +386,13 @@
   "stars": 4,
   "hasER": true,
   "domain": null,
-  "verified_source": false,
+  "verified_source": true,
   "lat": 40.0148,
   "lng": -105.23961,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/11273/840175870_boulder-community-health_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://search.hospitalpriceindex.com/hpi2/machineReadable/BoulderCommunityHealth/11273",
+  "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/11273/840175870_boulder-community-health_standardcharges.csv"
  },
  {
   "id": "ccn-060028",
@@ -446,11 +456,13 @@
   "stars": 3,
   "hasER": true,
   "domain": null,
-  "verified_source": false,
+  "verified_source": true,
   "lat": 38.876,
   "lng": -104.817,
-  "mrf_url": null,
-  "geo_approx": true
+  "mrf_url": "https://csdam.widen.net/content/dvtvn30byf/original/840405257-1932112125_catholic-health-initiatives-colorado-penrose-hospital_standardcharges.csv",
+  "geo_approx": true,
+  "price_page": "https://www.mountain.commonspirit.org/price-transparency",
+  "source_url": "https://csdam.widen.net/content/dvtvn30byf/original/840405257-1932112125_catholic-health-initiatives-colorado-penrose-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-060032",
@@ -560,11 +572,13 @@
   "stars": null,
   "hasER": true,
   "domain": null,
-  "verified_source": false,
+  "verified_source": true,
   "lat": 40.4622,
   "lng": -106.81797,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8075/840398876_yampa-valley-medical-center_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://search.hospitalpriceindex.com/40528",
+  "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8075/840398876_yampa-valley-medical-center_standardcharges.csv"
  },
  {
   "id": "ccn-060054",
@@ -830,11 +844,13 @@
   "stars": 5,
   "hasER": true,
   "domain": null,
-  "verified_source": false,
+  "verified_source": true,
   "lat": 39.95408,
   "lng": -104.99369,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://csdam.widen.net/content/cqpbwbpelz/original/840405257-1619985942_catholic-health-iniatives-colorado_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://www.mountain.commonspirit.org/price-transparency",
+  "source_url": "https://csdam.widen.net/content/cqpbwbpelz/original/840405257-1619985942_catholic-health-iniatives-colorado_standardcharges.csv"
  },
  {
   "id": "ccn-060107",
@@ -991,11 +1007,13 @@
   "stars": null,
   "hasER": true,
   "domain": null,
-  "verified_source": false,
+  "verified_source": true,
   "lat": 39.5589,
   "lng": -106.1332,
-  "mrf_url": null,
-  "geo_approx": true
+  "mrf_url": "https://csdam.widen.net/content/qoo2ibsdos/original/840405257-1720096092_catholic-health-initiatives-colorado_standardcharges.csv",
+  "geo_approx": true,
+  "price_page": "https://www.mountain.commonspirit.org/price-transparency",
+  "source_url": "https://csdam.widen.net/content/qoo2ibsdos/original/840405257-1720096092_catholic-health-initiatives-colorado_standardcharges.csv"
  },
  {
   "id": "ccn-060119",
@@ -1013,11 +1031,13 @@
   "stars": 5,
   "hasER": true,
   "domain": null,
-  "verified_source": false,
+  "verified_source": true,
   "lat": 40.4262,
   "lng": -105.09,
-  "mrf_url": null,
-  "geo_approx": true
+  "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8081/430730045_medical-center-of-the-rockies_standardcharges.csv",
+  "geo_approx": true,
+  "price_page": "https://search.hospitalpriceindex.com/40528",
+  "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8081/430730045_medical-center-of-the-rockies_standardcharges.csv"
  },
  {
   "id": "ccn-060124",
@@ -1035,11 +1055,13 @@
   "stars": null,
   "hasER": true,
   "domain": null,
-  "verified_source": false,
+  "verified_source": true,
   "lat": 39.71795,
   "lng": -105.12833,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://csdam.widen.net/content/ymkobav4g8/original/371577105-1306176839_orthocolorado-llc_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://www.mountain.commonspirit.org/price-transparency",
+  "source_url": "https://csdam.widen.net/content/ymkobav4g8/original/371577105-1306176839_orthocolorado-llc_standardcharges.csv"
  },
  {
   "id": "ccn-060125",
@@ -1103,11 +1125,13 @@
   "stars": 5,
   "hasER": true,
   "domain": null,
-  "verified_source": false,
+  "verified_source": true,
   "lat": 40.15242,
   "lng": -105.12092,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8083/611786722_longs-peak-hospital_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://search.hospitalpriceindex.com/40528",
+  "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8083/611786722_longs-peak-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-060129",
@@ -1148,11 +1172,13 @@
   "stars": null,
   "hasER": true,
   "domain": null,
-  "verified_source": false,
+  "verified_source": true,
   "lat": 38.9129,
   "lng": -104.7734,
-  "mrf_url": null,
-  "geo_approx": true
+  "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8084/473455146_uchealth-grandview-hospital_standardcharges.csv",
+  "geo_approx": true,
+  "price_page": "https://search.hospitalpriceindex.com/40528",
+  "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8084/473455146_uchealth-grandview-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-060131",
@@ -1193,11 +1219,13 @@
   "stars": 5,
   "hasER": true,
   "domain": null,
-  "verified_source": false,
+  "verified_source": true,
   "lat": 39.55336,
   "lng": -105.00571,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8087/821885403_uchealth-highlands-ranch-hospital_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://search.hospitalpriceindex.com/40528",
+  "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8087/821885403_uchealth-highlands-ranch-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-060133",
@@ -1829,11 +1857,13 @@
   "stars": null,
   "hasER": true,
   "domain": null,
-  "verified_source": false,
+  "verified_source": true,
   "lat": 38.97941,
   "lng": -105.07253,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8079/824191576_uchealth-pikes-peak-regional-hospital_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://search.hospitalpriceindex.com/40528",
+  "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8079/824191576_uchealth-pikes-peak-regional-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-061327",
@@ -1943,11 +1973,13 @@
   "stars": 4,
   "hasER": true,
   "domain": null,
-  "verified_source": false,
+  "verified_source": true,
   "lat": 38.45568,
   "lng": -105.22972,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://csdam.widen.net/content/2auijugc1s/original/840405257-1922012350_catholic-health-initiatives-colorado_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://www.mountain.commonspirit.org/price-transparency",
+  "source_url": "https://csdam.widen.net/content/2auijugc1s/original/840405257-1922012350_catholic-health-initiatives-colorado_standardcharges.csv"
  },
  {
   "id": "ccn-063301",
