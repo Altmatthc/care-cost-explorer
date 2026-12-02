@@ -204,5 +204,23 @@ jobs:
             echo "No changes to publish."
           else
             git commit -m "Refresh ${{ needs.registry.outputs.region }} price data ($(date -u +%Y-%m-%d))"
-            git push
+            # The local rolling-state program pushes to main several times a
+            # day, so a scheduled run that takes ~30 min between checkout and
+            # push will lose the race and die with "! [rejected] (fetch
+            # first)", throwing away the whole refresh. Rebase onto whatever
+            # landed and retry. --autostash is unnecessary (tree is clean
+            # after the commit) but harmless if a later step adds files.
+            for attempt in 1 2 3; do
+              if git push; then
+                echo "pushed on attempt $attempt"
+                exit 0
+              fi
+              echo "push rejected (attempt $attempt) - rebasing onto origin/main"
+              git pull --rebase --autostash origin main || {
+                echo "::error::rebase failed - data/ conflicts need a human"
+                exit 1
+              }
+            done
+            echo "::error::push still rejected after 3 rebase attempts"
+            exit 1
           fi
