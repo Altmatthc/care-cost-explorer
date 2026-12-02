@@ -793,5 +793,35 @@
    "714"
   ],
   "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-la"
+ },
+ "ky": {
+  "file": "ky.json",
+  "updated": "2026-12-02",
+  "hospitals": 31,
+  "procedures": 58,
+  "states": [
+   "KY"
+  ],
+  "zip3": [
+   "400",
+   "404",
+   "405",
+   "406",
+   "407",
+   "408",
+   "409",
+   "410",
+   "412",
+   "414",
+   "415",
+   "416",
+   "417",
+   "418",
+   "420",
+   "422",
+   "423",
+   "424",
+   "425"
+  ]
  }
 }

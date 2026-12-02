@@ -8914,5 +8914,179 @@
   "last_modified": "Mon, 28 Sep 2026 16:27:34 GMT",
   "length": "2211086",
   "seen": null
+ },
+ "https://www.arh.org/wp-content/uploads/2026/05/520795508_Whitesburg-ARH-Hospital_standardcharges.csv": {
+  "etag": "\"edaaf27cf789fec2\"",
+  "last_modified": "Wed, 13 May 2026 18:06:44 GMT",
+  "length": "18408194",
+  "seen": null
+ },
+ "https://www.stelizabeth.com/610445850_st-elizabeth-edgewood_standardcharges.json": {
+  "etag": null,
+  "last_modified": "Thu, 26 Mar 2026 21:03:20 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.arh.org/wp-content/uploads/2026/05/822577178_Highlands-ARH-Regional-Medical-Center_standardcharges.csv": {
+  "etag": "\"e827428ba976c943\"",
+  "last_modified": "Wed, 13 May 2026 18:06:48 GMT",
+  "length": "28305248",
+  "seen": null
+ },
+ "https://www.stelizabeth.com/610445850_st-elizabeth-florence_standardcharges.json": {
+  "etag": null,
+  "last_modified": "Thu, 26 Mar 2026 21:03:28 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.meadowviewregional.com/docs/meadowviewregionallibraries/hcl/mrf3q26/621757929_meadowview-regional-med_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Wed, 12 Aug 2026 17:58:48 GMT",
+  "length": "13486208",
+  "seen": null
+ },
+ "https://www.arh.org/wp-content/uploads/2026/05/520795508_Middlesboro-ARH-Hospital_standardcharges.csv": {
+  "etag": "\"f120344ef4a4b53e\"",
+  "last_modified": "Wed, 13 May 2026 18:06:33 GMT",
+  "length": "19141410",
+  "seen": null
+ },
+ "https://www.stelizabeth.com/610445850_st-elizabeth-grant_standardcharges.json": {
+  "etag": null,
+  "last_modified": "Thu, 26 Mar 2026 21:03:24 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.arh.org/wp-content/uploads/2026/05/520795508_Hazard-ARH-Regional-Medical-Center_standardcharges.csv": {
+  "etag": "\"804a8901c3288cde\"",
+  "last_modified": "Thu, 14 May 2026 12:54:10 GMT",
+  "length": "37828777",
+  "seen": null
+ },
+ "https://www.arh.org/wp-content/uploads/2026/05/520795508_Harlan-ARH-Hospital_standardcharges.csv": {
+  "etag": "\"ad027bca5b220974\"",
+  "last_modified": "Wed, 13 May 2026 18:06:26 GMT",
+  "length": "19174879",
+  "seen": null
+ },
+ "https://www.springviewhospital.com/docs/zahspringviewlibraries/hcl/mrf3q262/200155414_spring-view-hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Wed, 12 Aug 2026 00:57:24 GMT",
+  "length": "11801173",
+  "seen": null
+ },
+ "https://www.commonspirit.org/content/dam/commonspiritorg/en/chisj/soky/finance/price-transparency/611334601-1992701429_saint-joseph-health-system-inc_standardcharges.csv": {
+  "etag": "\"0x8DF39E07AEF30EC\"",
+  "last_modified": "Tue, 03 Nov 2026 19:27:20 GMT",
+  "length": "102504430",
+  "seen": null
+ },
+ "https://www.arh.org/wp-content/uploads/2026/05/520795508_Tug-Valley-ARH-Regional-Medical-Center_standardcharges.csv": {
+  "etag": "\"6bc47a4d0b03985f\"",
+  "last_modified": "Wed, 13 May 2026 18:06:39 GMT",
+  "length": "18300706",
+  "seen": null
+ },
+ "https://www.arh.org/wp-content/uploads/2026/05/822577178_Paintsville-ARH-Hospital_standardcharges.csv": {
+  "etag": "\"de37498d76e5489c\"",
+  "last_modified": "Wed, 13 May 2026 18:06:50 GMT",
+  "length": "14860218",
+  "seen": null
+ },
+ "https://www.arh.org/wp-content/uploads/2026/05/452696517_ARH-Our-Lady-of-the-Way_standardcharges.csv": {
+  "etag": "\"569b9973f3899be9\"",
+  "last_modified": "Wed, 13 May 2026 18:06:17 GMT",
+  "length": "7091095",
+  "seen": null
+ },
+ "https://www.arh.org/wp-content/uploads/2026/05/520795508_Morgan-County-ARH-Hospital_standardcharges.csv": {
+  "etag": "\"b86592f95809ce6d\"",
+  "last_modified": "Wed, 13 May 2026 18:06:35 GMT",
+  "length": "9233806",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/100109/610482973_jennie-stuart-medical-center_standardcharges.csv": {
+  "etag": "0x8DE6A45C6265836",
+  "last_modified": "Thu, 12 Feb 2026 14:48:24 GMT",
+  "length": "225853217",
+  "seen": null
+ },
+ "https://www.arh.org/wp-content/uploads/2026/05/452696517_ARH-Mary-Breckinridge-Health_standardcharges.csv": {
+  "etag": "\"33bda908ffad3e44\"",
+  "last_modified": "Wed, 13 May 2026 18:06:15 GMT",
+  "length": "8853493",
+  "seen": null
+ },
+ "https://www.commonspirit.org/content/dam/commonspiritorg/en/chisj/soky/finance/price-transparency/611334601-1447457775_saint-joseph-health-system-inc_standardcharges.csv": {
+  "etag": "\"0x8DF39E075370A88\"",
+  "last_modified": "Tue, 03 Nov 2026 19:27:11 GMT",
+  "length": "217853290",
+  "seen": null
+ },
+ "https://harrisonmemhosp.com/wp-content/uploads/2026/08/610420440_Harrison-Memorial-Hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Thu, 27 Aug 2026 18:07:06 GMT",
+  "length": "41729343",
+  "seen": null
+ },
+ "https://www.commonspirit.org/content/dam/commonspiritorg/en/chisj/soky/finance/price-transparency/611334601-1740488386_saint-joseph-health-system-inc_standardcharges.csv": {
+  "etag": "\"0x8DF39E07881313A\"",
+  "last_modified": "Tue, 03 Nov 2026 19:27:16 GMT",
+  "length": "67615711",
+  "seen": null
+ },
+ "https://www.jacksonpurchase.com/docs/ahjacksonpurchasemedicalcenterlibraries/hcl/mrf3q26/621757927_jackson-purchase-med-center_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Wed, 12 Aug 2026 17:54:24 GMT",
+  "length": "20816500",
+  "seen": null
+ },
+ "https://www.lakecumberlandhospital.com/docs/ahlakecumberlandregionalhospitallibraries/hcl/mrf3q26/621757920_lake-cumberland-regional_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Wed, 12 Aug 2026 22:46:20 GMT",
+  "length": "8945896",
+  "seen": null
+ },
+ "https://www.trigghospital.org/docs/610471581_trigg-county-hospital-_standardcharges.csv": {
+  "etag": "\"143665b-64c203a987b80\"",
+  "last_modified": "Tue, 03 Mar 2026 15:19:26 GMT",
+  "length": "21194331",
+  "seen": null
+ },
+ "https://hospitalpricetransparencyfiles.com/ohio-county-hospital-corporation/311131099_Ohio-County-Hospital-Corporation_standardcharges.csv": {
+  "etag": "\"48e3532f52126c064ce8941dc4fd83f8\"",
+  "last_modified": "Tue, 28 Jul 2026 18:25:20 GMT",
+  "length": "32487195",
+  "seen": null
+ },
+ "https://core.secure.ehc.com/src/util/detail-price-list/61-0859329_frankfort-regional-medical-ctr_standardcharges.csv": {
+  "etag": "dot:1d1e0f5c-8478-4a1e-9809-20930952b905:1703709190000:22133716",
+  "last_modified": "Wed, 27 Dec 2023 20:33:10 +0000",
+  "length": "22133716",
+  "seen": null
+ },
+ "https://emhealth.slicedhealth.io/pricer/61-0492356-1821135963_EphraimMcDowellHealth_standardcharges.CSV": {
+  "etag": "\"703a70317025bc847f639bee8aa2737b\"",
+  "last_modified": "Wed, 20 May 2026 15:26:59 GMT",
+  "length": "9178397",
+  "seen": null
+ },
+ "https://cleverleypteusstatic.blob.core.windows.net/readable/616001218_university-of-kentucky-hospital_standardcharges.json": {
+  "etag": "0x8DF2EC3F873CDCB",
+  "last_modified": "Tue, 20 Oct 2026 16:05:33 GMT",
+  "length": "49299571",
+  "seen": null
+ },
+ "https://www.caseycountyhospital.com/Content/Uploads/caseycountyhospital.com/files/061705652_Casey-County-Hospital_standardcharges(1).csv": {
+  "etag": "\"7e2269905d40dd1:0\"",
+  "last_modified": "Wed, 09 Sep 2026 13:17:28 GMT",
+  "length": "2203069",
+  "seen": null
+ },
+ "https://emhealth.slicedhealth.io/pricer/61-1388556-1932254265_EphraimMcDowellHealth_standardcharges.CSV": {
+  "etag": "\"64ba1773348c881464d09bbdd4e4fd07\"",
+  "last_modified": "Wed, 20 May 2026 15:27:52 GMT",
+  "length": "13050653",
+  "seen": null
  }
 }
