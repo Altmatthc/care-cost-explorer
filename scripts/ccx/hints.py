@@ -95,6 +95,62 @@ DOMAIN_HINTS = [
                                                      # went guess-only -> ok on
                                                      # this key's first harvest
 
+    # --- Queued-state clusters, probed ahead of harvest (2026-12-01) -----
+    # Method that produced these, in order (logs/prep-value.py ->
+    # logs/cluster-probe.json -> the audit in logs/hints-audit.py):
+    #   1. Build each QUEUED state's registry in memory (read-only) and keep
+    #      only hospitals with NO registry domain AND no existing hint --
+    #      "guess_only", the ~11-min-each name-guessing class. Hint work can
+    #      move hospitals out of that column and nowhere else.
+    #   2. Cluster those names by brand token; a cluster >=2 is worth a probe.
+    #   3. Probe the parent's /cms-hpt.txt, then match the manifest BODY
+    #      against the registry names before trusting it.
+    #   4. Audit for steals/shadowing BEFORE committing.
+    # Measured payoff of the block below: 43 hospitals across 11 states,
+    # ~7.9h of name-guessing avoided. Full queue still holds ~748 guess_only
+    # (~137h), most of them true independents in no cluster at all.
+    ("mercyone",              "mercyone.org"),       # 18 locs, 9 IA
+    ("sanford",               "sanfordhealth.org"),  # 26 locs, 12 IA/ND/SD
+    # Scoped deliberately: a bare "christus" key steals LA's "Christus
+    # Ochsner St Patrick"/"Christus Ochsner Lake Area" joint ventures, which
+    # correctly resolve via ochsner.org.
+    ("christus st",           "christushealth.org"),  # 42 locs
+    ("christus southern",     "christushealth.org"),
+    # Scoped to the Kentucky facilities: a bare "st elizabeth" key would
+    # override "Hshs St Elizabeth's Hospital" (IL) and "St Elizabeth Medical
+    # Center" (MN), BOTH currently ok. Never override a working hospital.
+    ("st elizabeth ft thomas", "stelizabeth.com"),
+    ("st elizabeth edgewood",  "stelizabeth.com"),
+    ("st elizabeth florence",  "stelizabeth.com"),
+    ("st elizabeth grant",     "stelizabeth.com"),
+    # Scoped per-facility: a bare "presbyterian hospital" key hits CA's
+    # "Emanate Health Foothill Presbyterian", which resolves via
+    # emanatehealth.org.
+    ("presbyterian espanola", "phs.org"),            # 9 locs
+    ("presbyterian santa fe", "phs.org"),
+    ("owensboro health",      "owensborohealth.org"),# 3 locs
+    ("st charles medical",    "stcharleshealthcare.org"),  # 4 locs
+    ("st charles madras",     "stcharleshealthcare.org"),
+    ("singing river",         "singingriverhealthsystem.com"),
+    ("saint alphonsus",       "saintalphonsus.org"), # 6 locs, ID+OR
+    ("sheridan memorial",     "sheridanhospital.org"),
+    ("university of iowa",    "uihc.org"),
+    ("nebraska methodist",    "bestcare.org"),
+    #
+    # PROBED AND REJECTED, so nobody re-probes them:
+    #   avera.org          403/WAF  (14 SD + 2 MN still stuck on this)
+    #   integrisok.com     403/WAF  (8 OK)
+    #   integris.org       200 but an EMPTY manifest
+    #   salemhealth.org    200, 2 locations, neither is OR's "Salem Hospital"
+    #   umc.edu            200, 4 locations, none is "University Of
+    #                      Mississippi Med Center" (5 MS hospitals)
+    #   crmcwy.org         URLError   osumc.com  RemoteDisconnected
+    # Several accepted domains list ZERO .csv/.json urls (mercyone.org,
+    # phs.org, owensborohealth.org, stcharleshealthcare.org, saintalphonsus.org,
+    # bestcare.org, sheridanhospital.org). The hint still pays: it resolves the
+    # DOMAIN, so discovery skips name-guessing even if the file-type filter
+    # then rejects what it finds.
+
     # --- Large multi-state manifests (verified 2026-11-30) ---------------
     # These match almost nothing in the states already harvested, which is the
     # point: their value is the 28 states still queued. Each was confirmed by
