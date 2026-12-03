@@ -202,7 +202,42 @@ def launch_detached(args: list[str], log: Path, rc_file: Path) -> None:
 def wrap(rc_file: str, cmd: list[str]) -> int:
     rc = subprocess.call(cmd, cwd=ROOT)
     Path(rc_file).write_text(str(rc), encoding="utf-8")
+    _handoff(Path(rc_file), rc)
     return rc
+
+
+def _handoff(rc_file: Path, rc: int) -> None:
+    """After a stage exits cleanly, run ONE tick so the queue advances now.
+
+    Without this the program only moves when the 4-hourly cron fires, so every
+    state ended with 0-4h of dead time (~2h average, ~2 days across a 23-state
+    queue). The publishing stage cannot advance the program itself: it exits,
+    leaving the rc file as a note, and reading that note is a separate job.
+    This hands the baton back instead of dropping it.
+
+    Deliberately narrow, because this runs INSIDE a detached stage process and
+    a mistake here launches states nobody asked for:
+      * only on rc == 0. A failure must stay parked for the retry/attempt
+        logic in tick() -- never advance past a broken state.
+      * only for a `finish` stage. A finished harvest already triggers the
+        next stage of the SAME state via the normal tick, and hooking it would
+        mean two writers to the program file during the longest stage.
+      * `check=False`, 5-minute cap, all exceptions swallowed. The stage's own
+        exit code is the contract with tick(); a failed hand-off must never
+        change it. Worst case we fall back to the cron, which is exactly
+        today's behaviour.
+      * tick() itself re-reads state from disk and its own guards (hold,
+        stage_active, finish_attempts) decide what happens -- this only
+        supplies the invocation, never the decision.
+    """
+    if rc != 0 or not rc_file.name.endswith("-finish.rc"):
+        return
+    try:
+        subprocess.run([PY, str(Path(__file__).resolve())], cwd=ROOT,
+                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                       stdin=subprocess.DEVNULL, timeout=300, check=False)
+    except Exception:
+        pass
 
 
 def read_rc(rc_file: Path):
