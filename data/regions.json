@@ -845,5 +845,29 @@
    "979"
   ],
   "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-or"
+ },
+ "ok": {
+  "file": "ok.json",
+  "updated": "2026-12-03",
+  "hospitals": 35,
+  "procedures": 57,
+  "states": [
+   "OK"
+  ],
+  "zip3": [
+   "730",
+   "731",
+   "734",
+   "735",
+   "737",
+   "738",
+   "740",
+   "741",
+   "743",
+   "744",
+   "745",
+   "747",
+   "748"
+  ]
  }
 }

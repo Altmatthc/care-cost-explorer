@@ -2682,9 +2682,9 @@
   "seen": null
  },
  "https://hospitalpricedisclosure.com/download.aspx": {
-  "etag": "0x8DF45809A4B9260",
-  "last_modified": "Wed, 18 Nov 2026 14:31:15 GMT",
-  "length": "18959240",
+  "etag": "0x8DF0878456B0D0F",
+  "last_modified": "Tue, 01 Sep 2026 22:27:56 GMT",
+  "length": "52388158",
   "seen": null
  },
  "https://sthpiprd.blob.core.windows.net/machine-readable-files/100287/131740127_st-josephs-hospital-yonkers_standardcharges.csv": {
@@ -9237,6 +9237,216 @@
   "etag": "\"3ed72709e171fb9865314cff5a4f011e\"",
   "last_modified": "Fri, 18 Dec 2020 20:27:34 GMT",
   "length": "1732128318",
+  "seen": null
+ },
+ "https://cdn.ardenthealthservices.com/price-transparency/82-0651263_Hillcrest-Hospital-Pyror_standardchanges.csv": {
+  "etag": "\"501838baf1f50898efeba0140ecfeae3-3\"",
+  "last_modified": "Wed, 15 Apr 2026 17:10:22 GMT",
+  "length": "49868028",
+  "seen": null
+ },
+ "https://mrfs.hyvehealthcare.com/DuncanRegionalHealth/731008550_duncan-regional-hospital_standardcharges.json": {
+  "etag": "\"0x8DE83A811FB8CAC\"",
+  "last_modified": "Mon, 16 Mar 2026 22:05:01 GMT",
+  "length": "86538585",
+  "seen": null
+ },
+ "https://cdn.ardenthealthservices.com/price-transparency/77-0633896_AHS-Hillcrest-Medical-Center_standardcharges.csv": {
+  "etag": "\"1a91943a01e9b452814db8222fb1495c-19\"",
+  "last_modified": "Wed, 15 Apr 2026 15:08:08 GMT",
+  "length": "314423919",
+  "seen": null
+ },
+ "https://mrfs.hyvehealthcare.com/DuncanRegionalHealth/731008550_jefferson-county-hospital-ok_standardcharges.json": {
+  "etag": "\"0x8DE83A81A64ECB8\"",
+  "last_modified": "Mon, 16 Mar 2026 22:05:15 GMT",
+  "length": "88326428",
+  "seen": null
+ },
+ "https://cdn.ardenthealthservices.com/price-transparency/45-2652006_Hillcrest-Hospital-Claremore_standardcharges.csv": {
+  "etag": "\"91a2e31675d36789dc0ddb1addd115d6-6\"",
+  "last_modified": "Wed, 15 Apr 2026 15:06:18 GMT",
+  "length": "98715913",
+  "seen": null
+ },
+ "https://mrfs.hyvehealthcare.com/StillwaterMedicalCenter/730927647_stillwater-medical-center-ok_standardcharges.json": {
+  "etag": "\"0x8DE995D7C932260\"",
+  "last_modified": "Mon, 13 Apr 2026 13:06:33 GMT",
+  "length": "81375888",
+  "seen": null
+ },
+ "https://pushmatahahospital.com/images/pt/736069650_pushmataha-county-city-of-antlers-hospital-authority_standardcharges.csv": {
+  "etag": "\"2cc10ec-e15db-65ce212b09dbe\"",
+  "last_modified": "Fri, 02 Oct 2026 21:18:26 GMT",
+  "length": "923099",
+  "seen": null
+ },
+ "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/730579285_mercy-hospital-oklahoma-city_standardcharges.zip": {
+  "etag": "\"0x8DED3AC30D78C37\"",
+  "last_modified": "Fri, 26 Jun 2026 17:56:04 GMT",
+  "length": "126806007",
+  "seen": null
+ },
+ "https://www.alliancehealthdurant.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/581725656_alliancehealth-durant_standardcharges.csv": {
+  "etag": "\"93d258746f77dd1:0\"",
+  "last_modified": "Wed, 18 Nov 2026 15:14:06 GMT",
+  "length": "232643954",
+  "seen": null
+ },
+ "https://cdn.ardenthealthservices.com/price-transparency/20-1024792_Hillcrest-Hospital-Cushing_standardcharges.csv": {
+  "etag": "\"99addc452a77b2c600e7f721a1a72d9c-5\"",
+  "last_modified": "Wed, 15 Apr 2026 15:06:50 GMT",
+  "length": "82398204",
+  "seen": null
+ },
+ "https://www.alliancehealthdurant.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/383862800_alliancehealth-madill_standardcharges.csv": {
+  "etag": "\"61c0fff06577dd1:0\"",
+  "last_modified": "Wed, 18 Nov 2026 14:06:00 GMT",
+  "length": "57177901",
+  "seen": null
+ },
+ "https://cdn.ardenthealthservices.com/price-transparency/20-1026264_Hillcrest-Hospital-Henryetta_standardcharges.csv": {
+  "etag": "\"5d0f8961f96721cd4788a31c40a65844-3\"",
+  "last_modified": "Wed, 15 Apr 2026 17:09:25 GMT",
+  "length": "38335313",
+  "seen": null
+ },
+ "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/462288155_mercy-hospital-ada_standardcharges.zip": {
+  "etag": "\"0x8DED3AC4A0F120F\"",
+  "last_modified": "Fri, 26 Jun 2026 17:56:46 GMT",
+  "length": "47789061",
+  "seen": null
+ },
+ "https://surgicalhospitalok.net/731521890_surgical-hospital-of-oklahoma-llc_standardcharges.csv": {
+  "etag": "\"4b05f2-6618a278fa61d\"",
+  "last_modified": "Tue, 01 Dec 2026 03:30:57 GMT",
+  "length": "4916722",
+  "seen": null
+ },
+ "https://cdn.ardenthealthservices.com/price-transparency/45-2711804_Hillcrest-Hospital-South_standardcharges.csv": {
+  "etag": "\"b52bd42fb3e50c60383be67c9bde6442-18\"",
+  "last_modified": "Wed, 15 Apr 2026 15:07:13 GMT",
+  "length": "307787388",
+  "seen": null
+ },
+ "https://lindsayhospital.com/wp-content/uploads/2026/04/730745473_lindsay-municipal-hospital_standardcharges.csv": {
+  "etag": "\"69d02847-6608d6\"",
+  "last_modified": "Fri, 03 Apr 2026 20:51:19 GMT",
+  "length": "6686934",
+  "seen": null
+ },
+ "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/731500629_mercy-hospital-ardmore_standardcharges.zip": {
+  "etag": "\"0x8DED3AC34424A1F\"",
+  "last_modified": "Fri, 26 Jun 2026 17:56:09 GMT",
+  "length": "68524676",
+  "seen": null
+ },
+ "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/455199762_mercy-hospital-watonga_standardcharges.zip": {
+  "etag": "\"0x8DED2C1F1EE5C27\"",
+  "last_modified": "Thu, 25 Jun 2026 13:59:16 GMT",
+  "length": "10231025",
+  "seen": null
+ },
+ "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/274433830_mercy-hospital-tishomingo_standardcharges.zip": {
+  "etag": "\"0x8DED2C1F392A74E\"",
+  "last_modified": "Thu, 25 Jun 2026 13:59:19 GMT",
+  "length": "2785682",
+  "seen": null
+ },
+ "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/ok-csv/730606129_jane-phillips-memorial-medical-center-inc_standardcharges.csv": {
+  "etag": "365ad294fdd24570935c810ddf98820d",
+  "last_modified": "Tue, 07 Apr 2026 16:41:41 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/263173902_mercy-hospital-healdton_standardcharges.zip": {
+  "etag": "\"0x8DED3AC76509E76\"",
+  "last_modified": "Fri, 26 Jun 2026 17:58:00 GMT",
+  "length": "14570474",
+  "seen": null
+ },
+ "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/463433074_mercy-hospital-kingfisher_standardcharges.zip": {
+  "etag": "\"0x8DED2145575A19A\"",
+  "last_modified": "Wed, 24 Jun 2026 17:16:30 GMT",
+  "length": "3178519",
+  "seen": null
+ },
+ "https://www.normanregional.com/documents/736048282_norman-regional-health-system_standardcharges.csv": {
+  "etag": "\"af8acf9f837edc1:0\"",
+  "last_modified": "Mon, 05 Jan 2026 20:41:10 GMT",
+  "length": "5409532",
+  "seen": null
+ },
+ "https://onecorehealth.slicedhealth.io/pricer/000000000_onecore-health_standardcharges.csv": {
+  "etag": "\"f7719326c8483d0faed481ad6c3e6056\"",
+  "last_modified": "Wed, 05 Aug 2026 20:04:47 GMT",
+  "length": "3359867",
+  "seen": null
+ },
+ "https://cdn.ardenthealthservices.com/price-transparency/20-1547519_Bailey-Medical-Center_standardcharges.csv": {
+  "etag": "\"0e33fe5cc10e01290cd639572a0d9367-6\"",
+  "last_modified": "Wed, 15 Apr 2026 14:58:17 GMT",
+  "length": "98810545",
+  "seen": null
+ },
+ "https://www.okheart.com/wp-content/uploads/price-transparency/731575187-1083617005_Oklahoma-Heart-Hospital-LLC_standardcharges.json": {
+  "etag": null,
+  "last_modified": "Wed, 02 Dec 2026 13:36:52 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/452998842_mercy-hospital-logan-county_standardcharges.zip": {
+  "etag": "\"0x8DED2145622E2C1\"",
+  "last_modified": "Wed, 24 Jun 2026 17:16:31 GMT",
+  "length": "4264812",
+  "seen": null
+ },
+ "https://www.clevelandareahospital.com/_files/ugd/fbc61d_211c88e7b24940b880623a970cfb0d4a.csv": {
+  "etag": "\"8a19da09f5ec683b410a9ebc334251d0\"",
+  "last_modified": "Wed, 04 Nov 2026 23:10:01 GMT",
+  "length": "40057702",
+  "seen": null
+ },
+ "https://haskellregionalhospital.com/wp-content/uploads/2026/09/844289495_haskell-regional-hospital_standardcharge-08-09-2026-14_13_30_534.csv": {
+  "etag": "\"1780008-9d1510-65b98f24a6baf\"",
+  "last_modified": "Wed, 16 Sep 2026 12:38:38 GMT",
+  "length": "10294544",
+  "seen": null
+ },
+ "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/ok-csv/203700131_owasso-medical-facility-inc_standardcharges.csv": {
+  "etag": "b9bb42d8beb64651a7d4c1da6f03221f",
+  "last_modified": "Tue, 07 Apr 2026 16:41:21 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/ok-csv/383833117_st-john-broken-arrow-inc_standardcharges.csv": {
+  "etag": "ea7f1c5320bf4283bf76acdea3603e05",
+  "last_modified": "Mon, 26 Oct 2026 13:24:53 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/ok-csv/730662663_st-john-sapulpa-inc_standardcharges.csv": {
+  "etag": "012f1bbc76474a4cadbd6add9a17dfb2",
+  "last_modified": "Tue, 07 Apr 2026 16:41:45 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://cdn.accureg.net/trans/jackson/63-6001820_Jackson-Hospital_standardcharges.csv": {
+  "etag": "\"0x8DED1339EE90F01\"",
+  "last_modified": "Tue, 23 Jun 2026 14:27:57 GMT",
+  "length": "40062025",
+  "seen": null
+ },
+ "https://oklahomaspine.com/wp-content/uploads/731538478_Oklahoma-Spine-Hospital-LLC_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Mon, 26 Oct 2026 21:05:30 GMT",
+  "length": "33972667",
+  "seen": null
+ },
+ "https://newmanmemorialhospital.org/wp-content/uploads/2026/07/730570773_newman-memorial-hospital-inc_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Tue, 28 Jul 2026 14:38:26 GMT",
+  "length": "19384690",
   "seen": null
  }
 }
