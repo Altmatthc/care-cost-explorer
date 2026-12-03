@@ -9088,5 +9088,155 @@
   "last_modified": "Wed, 20 May 2026 15:27:52 GMT",
   "length": "13050653",
   "seen": null
+ },
+ "https://pricetransparency.providence.org/oregon/live/930386929_providence-st-vincent-medical-center_standardcharges.json": {
+  "etag": "W/\"dcf29897adc3dc1:0\"",
+  "last_modified": "Fri, 03 Apr 2026 21:05:25 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://tuality.org/wp-content/uploads/930430029_tuality-healthcare_standardcharges.csv": {
+  "etag": "\"6afe5645-88fd33a\"",
+  "last_modified": "Thu, 19 Nov 2026 01:52:05 GMT",
+  "length": "143643450",
+  "seen": null
+ },
+ "https://www.legacyhealth.org/-/media/Files/CSV/930386823_legacy-Unity-Adolescent-IP_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Wed, 27 May 2026 22:18:55 GMT",
+  "length": "62596821",
+  "seen": null
+ },
+ "https://stcharleshealthcare.org/pricetransparency/93-0602940_StCharlesHealthSystem_Bend_standardcharges.zip": {
+  "etag": "\"23a8aa5-6549f8960f880\"",
+  "last_modified": "Fri, 19 Jun 2026 18:34:01 GMT",
+  "length": "37391013",
+  "seen": null
+ },
+ "https://pricetransparency.providence.org/oregon/live/931146501_providence-newberg-medical-center_standardcharges.json": {
+  "etag": "W/\"d2373baacc3dc1:0\"",
+  "last_modified": "Fri, 03 Apr 2026 20:59:13 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.legacyhealth.org/-/media/Files/JSON/930591528_legacy-mount-hood-medical-center_standardcharges.json": {
+  "etag": null,
+  "last_modified": "Thu, 28 May 2026 17:01:41 GMT",
+  "length": "61377486",
+  "seen": null
+ },
+ "https://stcharleshealthcare.org/pricetransparency/93-0602940_StCharlesHealthSystem_Prineville_standardcharges.zip": {
+  "etag": "\"470580a-6549f63956e05\"",
+  "last_modified": "Fri, 19 Jun 2026 18:23:27 GMT",
+  "length": "74471434",
+  "seen": null
+ },
+ "https://pricetransparency.providence.org/oregon/live/611659489_providence-willamette-falls-medical-center_standardcharges.json": {
+  "etag": "W/\"b2365fadc3dc1:0\"",
+  "last_modified": "Fri, 03 Apr 2026 21:01:36 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.legacyhealth.org/-/media/Files/JSON/930281321_legacy-silverton-medical-center_standardcharges.json": {
+  "etag": null,
+  "last_modified": "Thu, 28 May 2026 16:36:06 GMT",
+  "length": "37832246",
+  "seen": null
+ },
+ "https://www.skylakes.org/wp-content/uploads/2026/03/930508781_sky-lakes-medical-center_standardcharges.zip": {
+  "etag": "\"69f3a3ec-6202f8e\"",
+  "last_modified": "Thu, 30 Apr 2026 18:48:12 GMT",
+  "length": "102772622",
+  "seen": null
+ },
+ "https://pricetransparency.providence.org/oregon/live/930386906_providence-portland-medical-center_standardcharges.json": {
+  "etag": "W/\"5fbf5c3eadc3dc1:0\"",
+  "last_modified": "Fri, 03 Apr 2026 21:02:55 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.legacyhealth.org/-/media/Files/JSON/930618975_legacy-meridian-park-medical-center_standardcharges.json": {
+  "etag": null,
+  "last_modified": "Thu, 28 May 2026 17:02:02 GMT",
+  "length": "63170781",
+  "seen": null
+ },
+ "https://www.willamettevalleymedical.com/docs/ahwillamettevalleymedicalcenterlibraries/hcl/mrf3q262/621762552_willamette-valley-medical-center_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Thu, 17 Sep 2026 21:50:18 GMT",
+  "length": "19743179",
+  "seen": null
+ },
+ "https://stcharleshealthcare.org/pricetransparency/93-0602940_StCharlesHealthSystem_Madras_standardcharges.zip": {
+  "etag": "\"4968052-6549f71d55d45\"",
+  "last_modified": "Fri, 19 Jun 2026 18:27:26 GMT",
+  "length": "76972114",
+  "seen": null
+ },
+ "https://pricetransparency.providence.org/oregon/live/930386912_providence-medford-medical-center_standardcharges.json": {
+  "etag": "W/\"73bfea68adc3dc1:0\"",
+  "last_modified": "Fri, 03 Apr 2026 21:04:07 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://pricetransparency.providence.org/oregon/live/930924302_providence-milwaukie-hospital_standardcharges.json": {
+  "etag": "W/\"4047c395acc3dc1:0\"",
+  "last_modified": "Fri, 03 Apr 2026 20:58:12 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://apim.services.craneware.com/api-pricing-transparency/api/public/ddf337f5c91ecd4ab2af2a271901674d/charges/mrf": {
+  "etag": null,
+  "last_modified": null,
+  "length": null,
+  "seen": null
+ },
+ "https://pricetransparency.providence.org/oregon/live/930796090_providence-seaside-hospital_standardcharges.json": {
+  "etag": "W/\"ad4afb68acc3dc1:0\"",
+  "last_modified": "Fri, 03 Apr 2026 20:56:57 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://apim.services.craneware.com/api-pricing-transparency/api/public/b3802a2f7c5adf80aae9a4c10d28b2e3/charges/mrf": {
+  "etag": null,
+  "last_modified": null,
+  "length": null,
+  "seen": null
+ },
+ "https://pricetransparency.providence.org/oregon/live/931265038_providence-hood-river-memorial-hospital_standardcharges.json": {
+  "etag": "W/\"acb5bbdfacc3dc1:0\"",
+  "last_modified": "Fri, 03 Apr 2026 21:00:16 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://hpt.trinity-health.org/271789847_saint-alphonsus-medical-center-ontario_standardcharges.zip": {
+  "etag": "\"04817039d4dc1:0\"",
+  "last_modified": "Fri, 24 Apr 2026 22:26:48 GMT",
+  "length": "264256198",
+  "seen": null
+ },
+ "https://healthy.kaiserpermanente.org/content/dam/kporg/final/documents/health-plan-documents/coverage-information/machine-readable/941105628-sunnyside-medical-center-standard-charges-nw-en.csv": {
+  "etag": null,
+  "last_modified": "Wed, 25 Nov 2026 02:32:33 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://healthy.kaiserpermanente.org/content/dam/kporg/final/documents/health-plan-documents/coverage-information/machine-readable/941105628-westside-medical-center-standard-charges-nw-en.csv": {
+  "etag": "\"00acb32198b6a04806861d6acae18b76:1785187005.666101\"",
+  "last_modified": "Mon, 27 Jul 2026 21:16:45 GMT",
+  "length": "7118",
+  "seen": null
+ },
+ "https://apim.services.craneware.com/api-pricing-transparency/api/public/1d4f883a27f95c6823c22aca21c1dcef/charges/mrf": {
+  "etag": null,
+  "last_modified": null,
+  "length": null,
+  "seen": null
+ },
+ "https://storage.googleapis.com/moad-outputs/columbia-memorial-hospital_standardcharges.json": {
+  "etag": "\"3ed72709e171fb9865314cff5a4f011e\"",
+  "last_modified": "Fri, 18 Dec 2020 20:27:34 GMT",
+  "length": "1732128318",
+  "seen": null
  }
 }
