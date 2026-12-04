@@ -9448,5 +9448,35 @@
   "last_modified": "Tue, 28 Jul 2026 14:38:26 GMT",
   "length": "19384690",
   "seen": null
+ },
+ "https://www.connecticutchildrens.org/sites/default/files/2026-10/060646755_ConnecticutChildrensMedicalCenter_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Wed, 04 Nov 2026 14:15:38 GMT",
+  "length": "180014330",
+  "seen": null
+ },
+ "https://hartfordhealthcare.org/file%20library/price%20data/060646678_charlotte_hungerford_hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": null,
+  "length": null,
+  "seen": null
+ },
+ "https://daykimball.pt.panaceainc.com/MRFDownload/daykimball/daykimball/": {
+  "etag": null,
+  "last_modified": null,
+  "length": "65872218",
+  "seen": null
+ },
+ "https://hartfordhealthcare.org/file%20library/price%20data/060646668_hartford_hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": null,
+  "length": null,
+  "seen": null
+ },
+ "https://hartfordhealthcare.org/file%20library/price%20data/393859332_manchester-memorial-hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": null,
+  "length": null,
+  "seen": null
  }
 }
