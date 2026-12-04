@@ -5742,9 +5742,9 @@
   "seen": null
  },
  "https://linkprotect.cudasvc.com/url": {
-  "etag": "\"4ba41d578739b6cdf04ad524678a2cda-4\"",
-  "last_modified": "Wed, 13 May 2026 18:44:14 GMT",
-  "length": "18796829",
+  "etag": "\"3eb3e3438b22075d07694cb540e41e53\"",
+  "last_modified": "Thu, 26 Mar 2026 15:30:27 GMT",
+  "length": "15599267",
   "seen": null
  },
  "https://morganmedical.org/582223937_morgan-county-georgia-hospital-authority_standardcharges.csv": {
@@ -9681,6 +9681,186 @@
   "etag": "dot:d917ea94-52ef-459d-b872-1c200ba076c7:1697201499000:8350251",
   "last_modified": "Fri, 13 Oct 2023 12:51:39 +0000",
   "length": "8350251",
+  "seen": null
+ },
+ "https://www.chihealth.com/content/dam/chihealthcom/documents/patients-and-visitors/financial-assistance/price-transparency-standard-charges/470484764-1265517759_alegent-health-bergan-mercy-health-system_standardcharges.json": {
+  "etag": "\"7ffbc36-65f63c8786b80-gzip\"",
+  "last_modified": "Tue, 03 Nov 2026 18:53:50 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://bestcare.org/sites/default/files/2026-02/420680355_Jennie-Edmundson-Memorial-Hospital_standardcharges.zip": {
+  "etag": null,
+  "last_modified": "Wed, 25 Feb 2026 14:11:17 GMT",
+  "length": "98427116",
+  "seen": null
+ },
+ "https://www.ottumwaregionalhealth.com/docs/ahottumwaregionalhealthcenterlibraries/hcl/mrf3q262/272200283_ottumwa-regional-health-center_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Wed, 12 Aug 2026 00:47:03 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.chihealth.com/content/dam/chihealthcom/documents/patients-and-visitors/financial-assistance/price-transparency-standard-charges/420782518-1699856260_alegent-health-mercy-hospital-corning-iowa_standardcharges.json": {
+  "etag": "\"b12b6e2-65f63cf627080-gzip\"",
+  "last_modified": "Tue, 03 Nov 2026 18:55:46 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.spencerhospital.org/webres/File/Pricing/426005883_spencer-municipal-hospital_standardcharges.csv": {
+  "etag": "\"26da5d9e7e39dd1:0\"",
+  "last_modified": "Mon, 31 Aug 2026 19:26:27 GMT",
+  "length": "8568993",
+  "seen": null
+ },
+ "https://HospitalPriceDisclosure.com/Default.aspx": {
+  "etag": "0x8DF0ABE38C833DC",
+  "last_modified": "Fri, 04 Sep 2026 19:53:42 GMT",
+  "length": "32369425",
+  "seen": null
+ },
+ "https://www.guttenberghospital.org/download/426038728_guttenbergmunicipalhospital_standardcharges": {
+  "etag": null,
+  "last_modified": "Fri, 17 Apr 2026 19:46:37 GMT",
+  "length": "15276741",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/7948/815034179_unitypoint-health-marshalltown_standardcharges.csv": {
+  "etag": "0x8DF3AB2C3864839",
+  "last_modified": "Wed, 04 Nov 2026 20:32:36 GMT",
+  "length": "118393338",
+  "seen": null
+ },
+ "https://www.chihealth.com/content/dam/chihealthcom/documents/patients-and-visitors/financial-assistance/price-transparency-standard-charges/420776568-1508964123_alegent-health-community-memorial-hospital-of-missouri-valley-iowa_standardcharges.json": {
+  "etag": "\"c29bc8e-65f63ce9c1340-gzip\"",
+  "last_modified": "Tue, 03 Nov 2026 18:55:33 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://bellin-ghs.pt.panaceainc.com/MRFDownload/bellin-ghs/gundersen-palmer": {
+  "etag": null,
+  "last_modified": null,
+  "length": "2226199",
+  "seen": null
+ },
+ "https://www.dallascohospital.org/sites/default/files/426037739_dallas-county-hospital_standardcharges.csv": {
+  "etag": "\"6a1f16ca-1e2c9b7\"",
+  "last_modified": "Tue, 02 Jun 2026 17:45:46 GMT",
+  "length": "31639991",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/7957/421009175_trinity-regional-medical-center_standardcharges.csv": {
+  "etag": "0x8DF3AB38EF363DE",
+  "last_modified": "Wed, 04 Nov 2026 20:38:18 GMT",
+  "length": "123729758",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/7956/362739299-1124110820_trinity-medical-center_standardcharges.csv": {
+  "etag": "0x8DF3AB358BFF666",
+  "last_modified": "Wed, 04 Nov 2026 20:36:47 GMT",
+  "length": "190075656",
+  "seen": null
+ },
+ "https://www.gcmchealth.com/filesimages/PriceTransparency/426037888_Greene-County-Medical-Center_StandardCharges.csv": {
+  "etag": "\"fd2e4d8b7ec0dc1:0\"",
+  "last_modified": "Mon, 30 Mar 2026 19:51:04 GMT",
+  "length": "20602188",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/7942/420698265_allen-memorial-hospital-corporation_standardcharges.csv": {
+  "etag": "0x8DF3AB022A140E1",
+  "last_modified": "Wed, 04 Nov 2026 20:13:47 GMT",
+  "length": "169589365",
+  "seen": null
+ },
+ "https://hpt.trinity-health.org/311373080_mercy-health-services-iowa-corp_standardcharges.zip": {
+  "etag": "\"0aba3139d4dc1:0\"",
+  "last_modified": "Fri, 24 Apr 2026 22:23:42 GMT",
+  "length": "71959232",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/7943/420680354_the-finley-hospital_standardcharges.csv": {
+  "etag": "0x8DF3AB190DF348C",
+  "last_modified": "Wed, 04 Nov 2026 20:24:02 GMT",
+  "length": "169998091",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/7954/421019872_northwest-iowa-hospital-corporation_standardcharges.csv": {
+  "etag": "0x8DF3AB338F3671E",
+  "last_modified": "Wed, 04 Nov 2026 20:35:53 GMT",
+  "length": "195664609",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/7944/420933383_grinnell-regional-medical-center_standardcharges.csv": {
+  "etag": "0x8DF3AB224A13F9A",
+  "last_modified": "Wed, 04 Nov 2026 20:28:10 GMT",
+  "length": "120944322",
+  "seen": null
+ },
+ "https://www.storymedical.org/filesimages/charge-masters/426037754_Story-County-Hospital_StandardCharges.csv": {
+  "etag": "\"f05d2bb4fc1dc1:0\"",
+  "last_modified": "Tue, 31 Mar 2026 20:43:34 GMT",
+  "length": "26567351",
+  "seen": null
+ },
+ "https://bchealth.org/wp-content/uploads/2026/04/420727498_Buchanan-County-Health-Center_StandardCharges.csv": {
+  "etag": "\"69dd07a8-ef58d4\"",
+  "last_modified": "Mon, 13 Apr 2026 15:11:36 GMT",
+  "length": "15685844",
+  "seen": null
+ },
+ "https://www.stewartmemorial.org/wp-content/uploads/2025/12/420860039_Stewart-Memorial-Community-Hospital_StandardCharges.csv": {
+  "etag": "\"1ff72d-6450fa3e84c40\"",
+  "last_modified": "Wed, 03 Dec 2025 17:35:37 GMT",
+  "length": "2094893",
+  "seen": null
+ },
+ "https://greatriver.pt.panaceainc.com/MRFDownload/greatriver/henrycounty": {
+  "etag": null,
+  "last_modified": null,
+  "length": "220493077",
+  "seen": null
+ },
+ "https://hpt.trinity-health.org/420680448-1508964883_catholic-health-initiatives-iowa-corp_standardcharges.zip": {
+  "etag": "\"09dd65c3bd4dc1:0\"",
+  "last_modified": "Fri, 24 Apr 2026 22:40:34 GMT",
+  "length": "145976297",
+  "seen": null
+ },
+ "https://www.healthcare.uiowa.edu/marcom/uihc/billing/426004813-1699541870_state-university-of-iowa_standardcharges.csv": {
+  "etag": "\"0ca4738ca7dd1:0\"",
+  "last_modified": "Mon, 29 Jun 2026 13:21:40 GMT",
+  "length": "1583312047",
+  "seen": null
+ },
+ "https://www.loringhospital.org/filesimages/421418132_LoringHospital_StandardCharges.csv": {
+  "etag": "\"2fa7f975f936dd1:0\"",
+  "last_modified": "Fri, 28 Aug 2026 14:28:14 GMT",
+  "length": "10094618",
+  "seen": null
+ },
+ "https://www.bvrmc.org/wp-content/uploads/2026/04/426037827_Buena-Vista-Regional-Medical-Center_StandardCharges.csv": {
+  "etag": null,
+  "last_modified": "Mon, 13 Apr 2026 18:48:18 GMT",
+  "length": "26227533",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/8369/460388596_sanford-sheldon-medical-center_standardcharges.csv": {
+  "etag": "0x8DEA4A4A412AA46",
+  "last_modified": "Mon, 27 Apr 2026 21:33:36 GMT",
+  "length": "101545624",
+  "seen": null
+ },
+ "https://www.healthcare.uiowa.edu/marcom/uihc/billing/426004813-1376544320_state-university-of-iowa_standardcharges.csv": {
+  "etag": "\"01fb7f6c97dd1:0\"",
+  "last_modified": "Mon, 29 Jun 2026 13:19:50 GMT",
+  "length": "1597353362",
+  "seen": null
+ },
+ "https://www.hawardenregionalhealthcare.com/patients-visitors/price-transparency/426005851_hawardenregionalhealthcare_standardcharges.csv": {
+  "etag": "W/\"9c14817a3fcbffd985e638d343536f41\"",
+  "last_modified": null,
+  "length": null,
   "seen": null
  }
 }

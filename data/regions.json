@@ -905,5 +905,37 @@
    "847"
   ],
   "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-ut"
+ },
+ "ia": {
+  "file": "ia.json",
+  "updated": "2026-12-04",
+  "hospitals": 34,
+  "procedures": 57,
+  "states": [
+   "IA"
+  ],
+  "zip3": [
+   "500",
+   "501",
+   "502",
+   "503",
+   "504",
+   "505",
+   "506",
+   "507",
+   "508",
+   "510",
+   "511",
+   "512",
+   "513",
+   "514",
+   "515",
+   "520",
+   "521",
+   "522",
+   "525",
+   "526",
+   "527"
+  ]
  }
 }
