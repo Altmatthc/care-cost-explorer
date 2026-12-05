@@ -955,5 +955,29 @@
    "898"
   ],
   "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-nv"
+ },
+ "ar": {
+  "file": "ar.json",
+  "updated": "2026-12-05",
+  "hospitals": 25,
+  "procedures": 58,
+  "states": [
+   "AR"
+  ],
+  "zip3": [
+   "716",
+   "717",
+   "719",
+   "720",
+   "721",
+   "722",
+   "723",
+   "724",
+   "725",
+   "726",
+   "727",
+   "728",
+   "729"
+  ]
  }
 }

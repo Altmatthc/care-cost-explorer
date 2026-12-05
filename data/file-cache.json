@@ -9964,5 +9964,155 @@
   "last_modified": "Tue, 22 Sep 2026 18:20:10 GMT",
   "length": null,
   "seen": null
+ },
+ "https://www.jrmc.com/wp-content/uploads/2025/12/710403278_johnson-regional-medical-center_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Fri, 05 Dec 2025 22:40:31 GMT",
+  "length": "2969033",
+  "seen": null
+ },
+ "https://washingtonregionalmedicalcenter.pg.revenuemasters.com/cdm-files/710664687_washington-regional-medical-center_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Fri, 30 Oct 2026 23:20:13 GMT",
+  "length": "169998254",
+  "seen": null
+ },
+ "https://apim.services.craneware.com/api-pricing-transparency/api/public/8179f216930ea52889ace48af58b8713/charges/mrf": {
+  "etag": null,
+  "last_modified": null,
+  "length": null,
+  "seen": null
+ },
+ "https://www.saintmarysregional.com/docs/ahsaintmaryregionalhealthlibraries/hcl/mrf3q26/621771866_st--mary's-regional-health-system_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Wed, 12 Aug 2026 18:03:30 GMT",
+  "length": "9601415",
+  "seen": null
+ },
+ "https://s3.amazonaws.com/ycubaa-production-marlin-1-charge-management-public/facilities/f76605c4-3372-458f-b443-765cba65564a/710766341_OUACHITA-COUNTY-MEDICAL-CENTER_standardcharges.csv": {
+  "etag": "\"c93dffe6ca30ca07d020d13ffcb069c4\"",
+  "last_modified": "Tue, 31 Mar 2026 18:51:08 GMT",
+  "length": "216725461",
+  "seen": null
+ },
+ "https://forrestcitymedicalcenter.com/wp-content/uploads/2022/04/ForrestCity_CMList_01_10_2022.csv": {
+  "etag": null,
+  "last_modified": "Tue, 08 Nov 2022 20:37:22 GMT",
+  "length": "121736",
+  "seen": null
+ },
+ "https://www.nationalparkmedical.com/docs/ahnationalparkmedicalcenterlibraries/hcl/mrf3q262/62-1769635_national-park-medical-center_standardcharges.csv.zip": {
+  "etag": null,
+  "last_modified": "Thu, 17 Sep 2026 21:39:33 GMT",
+  "length": "378427",
+  "seen": null
+ },
+ "https://www.salinememorial.org/docs/ahsalinememorialhospitallibraries/hcl/mrf3q262/812816675_saline-memorial-hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Thu, 17 Sep 2026 21:42:21 GMT",
+  "length": "14351749",
+  "seen": null
+ },
+ "https://www.mchsys.org/assets/MCHS-Theme1/price-transparency/716042625_MCHS-GREAT-RIVER-MEDICAL-CENTER_standardcharges.zip": {
+  "etag": "\"471aa5b-65d24ba1c3e90\"",
+  "last_modified": "Tue, 06 Oct 2026 04:49:42 GMT",
+  "length": "74558043",
+  "seen": null
+ },
+ "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/621684203_mercy-hospital-northwest-arkansas_standardcharges.zip": {
+  "etag": "\"0x8DED2145149E3BD\"",
+  "last_modified": "Wed, 24 Jun 2026 17:16:23 GMT",
+  "length": "86318045",
+  "seen": null
+ },
+ "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/710240352_mercy-hospital-fort-smith_standardcharges.zip": {
+  "etag": "\"0x8DED3AC3A5F07B4\"",
+  "last_modified": "Fri, 26 Jun 2026 17:56:20 GMT",
+  "length": "80175002",
+  "seen": null
+ },
+ "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/710655753_mercy-hospital-paris_standardcharges.zip": {
+  "etag": "\"0x8DED2C1F44F9427\"",
+  "last_modified": "Thu, 25 Jun 2026 13:59:20 GMT",
+  "length": "16734853",
+  "seen": null
+ },
+ "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/710689680_mercy-hospital-ozark_standardcharges.zip": {
+  "etag": "\"0x8DED2C1F5011B62\"",
+  "last_modified": "Thu, 25 Jun 2026 13:59:21 GMT",
+  "length": "18432972",
+  "seen": null
+ },
+ "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/710557895_mercy-hospital-waldron_standardcharges.zip": {
+  "etag": "\"0x8DED2C1F1C887FE\"",
+  "last_modified": "Thu, 25 Jun 2026 13:59:16 GMT",
+  "length": "12780355",
+  "seen": null
+ },
+ "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/463851119_mercy-hospital-booneville_standardcharges.zip": {
+  "etag": "\"0x8DED3AC4CC33BE5\"",
+  "last_modified": "Fri, 26 Jun 2026 17:56:50 GMT",
+  "length": "39617469",
+  "seen": null
+ },
+ "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/710759299_mercy-hospital-berryville_standardcharges.zip": {
+  "etag": "\"0x8DED3AC36D961F5\"",
+  "last_modified": "Fri, 26 Jun 2026 17:56:14 GMT",
+  "length": "56430320",
+  "seen": null
+ },
+ "https://sites.bmhcc.org/-/media/Pricing-Documents/AR/261214372_nea-baptist-memorial-hospital_standardcharges.zip": {
+  "etag": "\"53695645b0dc1:0\"",
+  "last_modified": "Mon, 09 Mar 2026 20:43:32 GMT",
+  "length": "53462106",
+  "seen": null
+ },
+ "https://sites.bmhcc.org/-/media/Pricing-Documents/AR/823844150_baptist-memorial-hospitalcrittendeninc_standardcharges.zip": {
+  "etag": "\"e42094ea29acdc1:0\"",
+  "last_modified": "Wed, 04 Mar 2026 22:54:54 GMT",
+  "length": "67301015",
+  "seen": null
+ },
+ "https://mcgeheehospital.org/wp-content/uploads/2026/04/364664248-1770802217_mcgehee-hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Fri, 10 Apr 2026 16:05:28 GMT",
+  "length": "22190424",
+  "seen": null
+ },
+ "https://www.fultoncountyhospital.org/plugins/show_image.php": {
+  "etag": null,
+  "last_modified": null,
+  "length": "3858812",
+  "seen": null
+ },
+ "https://mrfs.hyvehealthcare.com/BradleyCountyMedicalCenter/710797499_bradley-county-medical-center_standardcharges.csv": {
+  "etag": "\"0x8DE9644C3E62BCC\"",
+  "last_modified": "Thu, 09 Apr 2026 14:32:02 GMT",
+  "length": "57623069",
+  "seen": null
+ },
+ "https://clariti-health.com/csp/clariti/machinereadable/710858717_Arkansas%20Surgical%20Hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Thu, 02 Nov 2023 01:21:24 UTC",
+  "length": "333127",
+  "seen": null
+ },
+ "https://www.baxterhealth.org/documents/systems/710561765_baxter-health_standardcharges.csv": {
+  "etag": "\"ca7bc27c211add1:0\"",
+  "last_modified": "Wed, 22 Jul 2026 21:31:42 GMT",
+  "length": "50929339",
+  "seen": null
+ },
+ "https://whiteriverhealth.slicedhealth.io/pricer/71-0411459-1710943881_WhiteRiverHealth_standardcharges.CSV": {
+  "etag": "\"7940a99d3eb6c25571c10bdf0df0c93c-6\"",
+  "last_modified": "Tue, 11 Aug 2026 18:31:06 GMT",
+  "length": "44197075",
+  "seen": null
+ },
+ "https://dallascountymedicalcenter.pg.quadax.revenuemasters.com/cdm-files/270029542_dallas-county-medical-center_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Wed, 01 Jul 2026 16:19:16 GMT",
+  "length": "8581890",
+  "seen": null
  }
 }
