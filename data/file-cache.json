@@ -9862,5 +9862,107 @@
   "last_modified": null,
   "length": null,
   "seen": null
+ },
+ "https://northvistahospital.com/wp-content/uploads/2026/09/649HOS47_NorthVistaHospital_standardcharges.json": {
+  "etag": "\"21997e3-65a821c946700-gzip\"",
+  "last_modified": "Wed, 02 Sep 2026 15:58:52 GMT",
+  "length": "1173866",
+  "seen": null
+ },
+ "https://www.nnrhospital.com/docs/ahnortheasternnevadaregionalhospitallibraries/hcl/mrf3q26/621740235_northeastern-nevada-regional-elko_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Wed, 12 Aug 2026 16:56:33 GMT",
+  "length": "17449937",
+  "seen": null
+ },
+ "https://uhsfilecdn.eskycity.net/ac/232939047_summerlin-hospital-medical-center_standardcharges.csv": {
+  "etag": "\"db9b8140683e4b760ab96f8863b4a1f0-34\"",
+  "last_modified": "Mon, 28 Sep 2026 17:35:24 GMT",
+  "length": "176615762",
+  "seen": null
+ },
+ "https://uhsfilecdn.eskycity.net/ac/721549752_spring-valley-hospital-medical-center_standardcharges.csv": {
+  "etag": "\"bc61dc6ad27c3c8da76928f321182c95-36\"",
+  "last_modified": "Tue, 13 Oct 2026 15:53:33 GMT",
+  "length": "186268225",
+  "seen": null
+ },
+ "https://uhsfilecdn.eskycity.net/ac/811112022_henderson-hospital_standardcharges.csv": {
+  "etag": "\"071e8688c3aef0fdd5e7b599dc0ebc76-34\"",
+  "last_modified": "Thu, 10 Sep 2026 21:05:17 GMT",
+  "length": "176615862",
+  "seen": null
+ },
+ "https://bmgh.org/resources/public-pricing/880186024_BattleMountainGeneralHospital_standardcharges-2026.csv": {
+  "etag": null,
+  "last_modified": "Tue, 06 Jan 2026 00:14:31 GMT",
+  "length": "1411845",
+  "seen": null
+ },
+ "https://core.secure.ehc.com/src/util/detail-price-list/62-1762537_sunrise-hospital-and-medical-center_standardcharges.csv": {
+  "etag": "dot:f919112d-5c1e-4217-b521-008df5d9d689:1710865262000:41391800",
+  "last_modified": "Tue, 19 Mar 2024 16:21:02 +0000",
+  "length": "41391800",
+  "seen": null
+ },
+ "https://uhsfilecdn.eskycity.net/ac/232973511_valley-hospital-medical-center_standardcharges.csv": {
+  "etag": "\"1c08fc3b5a9e9a9e376bf112b7a43840-12\"",
+  "last_modified": "Tue, 13 Oct 2026 15:52:37 GMT",
+  "length": "62404951",
+  "seen": null
+ },
+ "https://images.pricetransparency.healthcare/public-mrfs/banner/880321712_banner-churchill-community-hospital_standardcharges.csv": {
+  "etag": "\"b19f5f9efa86c00c52421976467f485c\"",
+  "last_modified": "Wed, 30 Sep 2026 20:17:57 GMT",
+  "length": "27097095",
+  "seen": null
+ },
+ "https://slmcnv.org/wp-content/uploads/2023/11/880256932_south-lyon-medical-center_standardcharges.csv": {
+  "etag": "W/\"6567d6da-766cf\"",
+  "last_modified": "Thu, 30 Nov 2023 00:27:06 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://carsonvalleyhealth.pt.panaceainc.com/MRFDownload/carsonvalleyhealth/carsonvalley": {
+  "etag": null,
+  "last_modified": null,
+  "length": "59877471",
+  "seen": null
+ },
+ "https://renown.pt.panaceainc.com/MRFDownload/renown/regional-medical-center": {
+  "etag": null,
+  "last_modified": null,
+  "length": "311177165",
+  "seen": null
+ },
+ "https://renown.pt.panaceainc.com/MRFDownload/renown/south-meadows-medical-center": {
+  "etag": null,
+  "last_modified": null,
+  "length": "296253056",
+  "seen": null
+ },
+ "https://core.secure.ehc.com/src/util/json-detail-price-list/62-1600397_mountainview-hospital-and-medical-center_standardcharges.json": {
+  "etag": "dot:cf7d048d-e594-43d2-86a7-7762ce86f675:1735943200000:604711278",
+  "last_modified": "Fri, 03 Jan 2025 22:26:40 +0000",
+  "length": "604711278",
+  "seen": null
+ },
+ "https://core.secure.ehc.com/src/util/detail-price-list/743048428_southern-hills-hosp-med-ctr-las-vegas_standardcharges.csv": {
+  "etag": "dot:ab802856-dacd-47c3-82a7-5edefbd61df0:1708103729000:40060799",
+  "last_modified": "Fri, 16 Feb 2024 17:15:29 +0000",
+  "length": "40060799",
+  "seen": null
+ },
+ "https://www.dignityhealth.org/content/dam/dignity-health/documents/pricing-procedure-spreadsheets-2020/941196203_St-Rose-Dominican-Rose-de-Lima_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Tue, 22 Sep 2026 18:20:10 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.dignityhealth.org/content/dam/dignity-health/documents/pricing-procedure-spreadsheets-2020/941196203_St-Rose-Dominican-San-Martin_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Tue, 22 Sep 2026 18:20:10 GMT",
+  "length": null,
+  "seen": null
  }
 }
