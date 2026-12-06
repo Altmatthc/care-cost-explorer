@@ -10318,5 +10318,185 @@
   "last_modified": "Mon, 29 Jun 2026 13:10:08 GMT",
   "length": "1437594",
   "seen": null
+ },
+ "https://hospitalpricetransparencyfiles.com/hutchinson-regional-medical-center-inc/480774005_Hutchinson-Regional-Medical-Center-Inc_standardcharges.csv": {
+  "etag": "\"4fdc21540fda2f35973f00bb75fd8cb6\"",
+  "last_modified": "Sun, 29 Nov 2026 21:49:24 GMT",
+  "length": "8123201",
+  "seen": null
+ },
+ "https://apim.services.craneware.com/api-pricing-transparency/api/public/8a15f8f47eb640c1696af37b6c70ac7c/charges/mrf": {
+  "etag": null,
+  "last_modified": null,
+  "length": null,
+  "seen": null
+ },
+ "https://cdn.ardenthealthservices.com/price-transparency/82-2034009_The-University-of-Kansas-Health-System-St-Francis-Campus_standardcharges.csv": {
+  "etag": "\"aeb393b38406d2210ab926dea9cd79b8-14\"",
+  "last_modified": "Wed, 01 Apr 2026 13:18:49 GMT",
+  "length": "232844747",
+  "seen": null
+ },
+ "https://www.stormontvail.org/wp-content/uploads/480543789_STORMONTVAIL_STANDARDCHARGES.csv": {
+  "etag": "\"be6f32-6464ffea74640\"",
+  "last_modified": "Fri, 19 Dec 2025 15:47:29 GMT",
+  "length": "12480306",
+  "seen": null
+ },
+ "https://labettehealth.pt.panaceainc.com/MRFDownload/labettehealth/labettehealth": {
+  "etag": null,
+  "last_modified": null,
+  "length": "119263725",
+  "seen": null
+ },
+ "https://pricetransparency.providence.org/alaska/live/920016429_providence-alaska-medical-center_standardcharges.json": {
+  "etag": "W/\"2d6c69b5636add1:0\"",
+  "last_modified": "Mon, 02 Nov 2026 00:47:16 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://csdam.widen.net/content/io4ekzbiq8/original/480543721-1689317190_commonspirit-kansas-inc_standardcharges.csv": {
+  "etag": "\"0be25639c6f74754e554bb50f44562d9-26\"",
+  "last_modified": "Thu, 05 Nov 2026 23:25:07 GMT",
+  "length": "525145171",
+  "seen": null
+ },
+ "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/ks-csv/481172106_ascension-via-christi-hospitals-wichita-inc_standardcharges.csv": {
+  "etag": "b436834fe9af49a3ab019fedbec72f0a",
+  "last_modified": "Tue, 09 Jun 2026 15:52:19 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://core.secure.ehc.com/src/util/detail-price-list/45-0503116_overland-park-regional-medical-center_standardcharges.csv": {
+  "etag": "dot:bbefbf6c-2788-4182-8ee1-3cfb5351c483:1708104465000:31712219",
+  "last_modified": "Fri, 16 Feb 2024 17:27:45 +0000",
+  "length": "31712219",
+  "seen": null
+ },
+ "https://irp.cdn-website.com/fa377abf/files/uploaded/48-1148580_Kansas%20Surgery%20and%20Recovery%20Center_standardcharges.csv": {
+  "etag": "\"74fa5bf15042f4fae9622a6183565752\"",
+  "last_modified": "Fri, 02 Jul 2021 14:26:43 GMT",
+  "length": "125719",
+  "seen": null
+ },
+ "https://www.saintlukeskc.org/hpt/31/481203262_SaintLukesSouthHospital_standardcharges.json": {
+  "etag": null,
+  "last_modified": "Wed, 24 Jun 2026 13:42:40 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.saintlukeskc.org/hpt/6/742849611_AndersonCountyHospital_standardcharges.json": {
+  "etag": null,
+  "last_modified": "Wed, 24 Jun 2026 16:08:28 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://kcoi.pt.panaceainc.com/MRFDownload/kcoi/kcoi": {
+  "etag": null,
+  "last_modified": null,
+  "length": "231145698",
+  "seen": null
+ },
+ "https://apim.services.craneware.com/api-pricing-transparency/api/public/80b49e7e4d81721153e53e7620151ead/charges/mrf": {
+  "etag": null,
+  "last_modified": null,
+  "length": null,
+  "seen": null
+ },
+ "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/843730625_mercy-hospital-southeast-kansas-specialty-hospital_standardcharges.zip": {
+  "etag": "\"0x8DED2C1EE8FCE13\"",
+  "last_modified": "Thu, 25 Jun 2026 13:59:10 GMT",
+  "length": "13308156",
+  "seen": null
+ },
+ "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/270842031_mercy-hospital-maude-norton_standardcharges.zip": {
+  "etag": "\"0x8DED2145166424B\"",
+  "last_modified": "Wed, 24 Jun 2026 17:16:24 GMT",
+  "length": "9732006",
+  "seen": null
+ },
+ "https://www.kearnycountyhospital.com/wp-content/uploads/2026/03/48_0568594_Kearny_County_Hospital_standardcharges_20260401.csv": {
+  "etag": null,
+  "last_modified": "Thu, 26 Mar 2026 15:41:03 GMT",
+  "length": "1688632",
+  "seen": null
+ },
+ "https://core.secure.ehc.com/src/util/detail-price-list/48-1301826_menorah-medical-center_standardcharges.csv": {
+  "etag": "dot:2523b636-99a5-48da-9432-b9eecdf00f6d:1710865063000:32071241",
+  "last_modified": "Tue, 19 Mar 2024 16:17:43 +0000",
+  "length": "32071241",
+  "seen": null
+ },
+ "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/ks-csv/271965272_ascension-via-christi-hospital-wichita-st-teresa-inc_standardcharges.csv": {
+  "etag": "972bab427eea4d69ae36dc87e85cc9d4:dtagent10349261020121938WcpZ",
+  "last_modified": "Mon, 30 Mar 2026 21:36:31 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.ntcohosp.com/48-6013207_norton-county-hospital_standardcharges.json": {
+  "etag": "W/\"4592d0-653340bbe4083\"",
+  "last_modified": "Mon, 01 Jun 2026 16:54:20 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.hillsborohospital.com/docs/HIL_MRF_FINAL_9.17.26.csv": {
+  "etag": "\"8c300-65bb25a024754\"",
+  "last_modified": "Thu, 17 Sep 2026 18:57:12 GMT",
+  "length": "574208",
+  "seen": null
+ },
+ "https://apim.services.craneware.com/api-pricing-transparency/api/public/4cf51e9a0a8b4190896bc4ad80d1d24d/charges/mrf": {
+  "etag": null,
+  "last_modified": null,
+  "length": null,
+  "seen": null
+ },
+ "https://www.scotthospital.net/docs/480812417_scott-county-hospital_standardcharges.csv": {
+  "etag": "\"a2a4bf-64ee103967c0c\"",
+  "last_modified": "Tue, 07 Apr 2026 16:09:55 GMT",
+  "length": "10659007",
+  "seen": null
+ },
+ "https://amberwellhealth.org/wp-content/uploads/2022/01/480561974_Amberwell_Atchison_Association_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Fri, 07 Jan 2022 21:21:38 GMT",
+  "length": "1259420",
+  "seen": null
+ },
+ "https://nmrmc.com/Documents/486075784_neosho-memorial-regional-medical-center_standardcharges%20(4).csv": {
+  "etag": null,
+  "last_modified": null,
+  "length": "42485160",
+  "seen": null
+ },
+ "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/ks-csv/721526400_wamego-hospital-association_standardcharges.csv": {
+  "etag": "6e6fe1ffb03d412aae62a4d43bb9c1c0:dtagent10349261020121938WcpZ",
+  "last_modified": "Mon, 30 Mar 2026 21:40:03 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.childrensmercy.org/siteassets/media-documents-for-depts-section/documents-for-your-visit/billing-and-insurance/440605373_childrens-mercy-hospital-kansas_standardcharges.csv": {
+  "etag": "\"1dcc39546443942\"",
+  "last_modified": "Fri, 03 Apr 2026 18:11:13 GMT",
+  "length": "120639426",
+  "seen": null
+ },
+ "https://ukhspricetransparency.blob.core.windows.net/ukhs-price-transparency/48-0577664_TheUniversityOfKansasHealthSystemOlatheCampus_standardcharges.csv": {
+  "etag": "0x8DF42CF39666286",
+  "last_modified": "Sun, 15 Nov 2026 04:16:29 GMT",
+  "length": "10094712698",
+  "seen": null
+ },
+ "https://hospitalpricetransparencyfiles.com/salina-surgical-hospital-llc/481169103_Salina-Surgical-Hospital-LLC_standardcharges.csv": {
+  "etag": "\"10d65738c66860932b8cf428e463f679\"",
+  "last_modified": "Tue, 29 Sep 2026 21:12:30 GMT",
+  "length": "11618099",
+  "seen": null
+ },
+ "https://hospitalpricetransparencyfiles.com/manhattan-surgical-hospital-llc/481202466_Manhattan-Surgical-Hospital-LLC_standardcharges.csv": {
+  "etag": "\"8e55bca7e088832f6a30118d364b80a4\"",
+  "last_modified": "Tue, 17 Nov 2026 13:47:44 GMT",
+  "length": "1402976",
+  "seen": null
  }
 }
