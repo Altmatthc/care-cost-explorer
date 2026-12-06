@@ -10804,5 +10804,35 @@
   "last_modified": "Mon, 03 Aug 2026 13:16:54 GMT",
   "length": "55902603",
   "seen": null
+ },
+ "https://www.queens.org/wp-content/uploads/990073524_queens-medical-center_standardcharges-4.csv": {
+  "etag": "\"69e6b75e-5a4ce5d\"",
+  "last_modified": "Mon, 20 Apr 2026 23:31:42 GMT",
+  "length": "94686813",
+  "seen": null
+ },
+ "https://tq-consumer-static-prd.turquoise.health/consumer-downloads/machine-readable-files/943282424_hilo-benioff-medical-center_standardcharges.csv": {
+  "etag": "\"1ea346260f8c86df79181fb8b5cef98b-5\"",
+  "last_modified": "Fri, 04 Sep 2026 18:19:25 GMT",
+  "length": "41345526",
+  "seen": null
+ },
+ "https://www.queens.org/wp-content/uploads/990260423_queens-north-hawaii-community-hospital_standardcharges-3.csv": {
+  "etag": "\"69b38282-32e794b\"",
+  "last_modified": "Fri, 13 Mar 2026 03:20:34 GMT",
+  "length": "53377355",
+  "seen": null
+ },
+ "https://www.queens.org/wp-content/uploads/990251372_molokai-general-hospital_standardcharges-3.csv": {
+  "etag": "\"69b38239-13645ff\"",
+  "last_modified": "Fri, 13 Mar 2026 03:19:21 GMT",
+  "length": "20334079",
+  "seen": null
+ },
+ "https://hph.pt.panaceainc.com/MRFDownload/hph/wilcox/990074365_Wilcox-Medical-Center_standardcharges.csv": {
+  "etag": null,
+  "last_modified": null,
+  "length": "200708906",
+  "seen": null
  }
 }

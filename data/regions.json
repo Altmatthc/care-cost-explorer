@@ -1101,5 +1101,18 @@
    "266",
    "267"
   ]
+ },
+ "hi": {
+  "file": "hi.json",
+  "updated": "2026-12-06",
+  "hospitals": 5,
+  "procedures": 57,
+  "states": [
+   "HI"
+  ],
+  "zip3": [
+   "967",
+   "968"
+  ]
  }
 }
