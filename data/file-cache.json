@@ -108,8 +108,8 @@
   "seen": null
  },
  "https://pricetransparency.providence.org/norcal/live/814791043_providence-st-joseph-hospital-eureka_standardcharges.json": {
-  "etag": "W/\"87899e3abc3dc1:0\"",
-  "last_modified": "Fri, 03 Apr 2026 20:53:13 GMT",
+  "etag": "W/\"6464dc3f7c6add1:0\"",
+  "last_modified": "Mon, 02 Nov 2026 03:42:57 GMT",
   "length": null,
   "seen": null
  },
@@ -2682,9 +2682,9 @@
   "seen": null
  },
  "https://hospitalpricedisclosure.com/download.aspx": {
-  "etag": "0x8DF0878456B0D0F",
-  "last_modified": "Tue, 01 Sep 2026 22:27:56 GMT",
-  "length": "52388158",
+  "etag": "0x8DEE73B15B88D5C",
+  "last_modified": "Tue, 21 Jul 2026 15:16:48 GMT",
+  "length": "3292359",
   "seen": null
  },
  "https://sthpiprd.blob.core.windows.net/machine-readable-files/100287/131740127_st-josephs-hospital-yonkers_standardcharges.csv": {
@@ -10911,6 +10911,12 @@
   "etag": "0x8DF5267BED4E559",
   "last_modified": "Sat, 05 Dec 2026 00:36:04 GMT",
   "length": "1166277906",
+  "seen": null
+ },
+ "https://pricetransparency.providence.org/wamt/live/810231793_st-patrick-hospital_standardcharges.json": {
+  "etag": "W/\"ea5fcb79b1c3dc1:0\"",
+  "last_modified": "Fri, 03 Apr 2026 21:33:13 GMT",
+  "length": null,
   "seen": null
  }
 }

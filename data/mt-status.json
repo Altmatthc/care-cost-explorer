@@ -1,0 +1,72 @@
+{
+ "ccn-270014": {
+  "name": "St. Patrick Hospital",
+  "status": "ok",
+  "detail": "",
+  "rows": 441,
+  "source_url": "https://pricetransparency.providence.org/wamt/live/810231793_st-patrick-hospital_standardcharges.json",
+  "last_attempt": "2026-12-06",
+  "last_success": "2026-12-06",
+  "last_verified": "2026-12-06",
+  "attempts": 1,
+  "consecutive_failures": 0,
+  "rule_applies": true,
+  "catalogued": 11396
+ },
+ "ccn-271343": {
+  "name": "Providence St Joseph Medical Center",
+  "status": "ok",
+  "detail": "",
+  "rows": 567,
+  "source_url": "https://pricetransparency.providence.org/norcal/live/814791043_providence-st-joseph-hospital-eureka_standardcharges.json",
+  "last_attempt": "2026-12-06",
+  "last_success": "2026-12-06",
+  "last_verified": "2026-12-06",
+  "attempts": 1,
+  "consecutive_failures": 0,
+  "rule_applies": true,
+  "catalogued": 14708
+ },
+ "ccn-270051": {
+  "name": "Logan Health Medical Center",
+  "status": "ok",
+  "detail": "",
+  "rows": 92,
+  "source_url": "https://hospitalpricedisclosure.com/download.aspx",
+  "last_attempt": "2026-12-06",
+  "last_success": "2026-12-06",
+  "last_verified": "2026-12-06",
+  "attempts": 1,
+  "consecutive_failures": 0,
+  "rule_applies": true,
+  "catalogued": 1207
+ },
+ "ccn-271324": {
+  "name": "Pondera Medical Center",
+  "status": "no_file",
+  "detail": "nothing published at logan.org/cms-hpt.txt",
+  "rows": 0,
+  "source_url": null,
+  "last_attempt": "2026-12-06",
+  "last_success": null,
+  "last_verified": null,
+  "attempts": 1,
+  "consecutive_failures": 1,
+  "rule_applies": true,
+  "catalogued": 0
+ },
+ "ccn-271328": {
+  "name": "Logan Health - Shelby",
+  "status": "no_file",
+  "detail": "nothing published at logan.org/cms-hpt.txt",
+  "rows": 0,
+  "source_url": null,
+  "last_attempt": "2026-12-06",
+  "last_success": null,
+  "last_verified": null,
+  "attempts": 1,
+  "consecutive_failures": 1,
+  "rule_applies": true,
+  "catalogued": 0
+ }
+}

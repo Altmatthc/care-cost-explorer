@@ -1145,5 +1145,18 @@
    "047",
    "049"
   ]
+ },
+ "mt": {
+  "file": "mt.json",
+  "updated": "2026-12-06",
+  "hospitals": 3,
+  "procedures": 58,
+  "states": [
+   "MT"
+  ],
+  "zip3": [
+   "598",
+   "599"
+  ]
  }
 }
