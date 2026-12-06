@@ -10936,5 +10936,35 @@
   "last_modified": "Tue, 31 Mar 2026 17:44:30 GMT",
   "length": "33621126",
   "seen": null
+ },
+ "https://www.tidalhealth.org/sites/default/files/2026-04/510069243_tidalhealth-nanticoke-inc_standardcharges.csv": {
+  "etag": "\"69efac15-d15cf1\"",
+  "last_modified": "Mon, 27 Apr 2026 18:33:57 GMT",
+  "length": "13720817",
+  "seen": null
+ },
+ "https://www.bayhealth.org/-/media/files/patients-and-visitors/billing-financial-aid/price-transparency/2026/510064318bayhealthmedicalcenterkentcampusstandardcharges.json": {
+  "etag": null,
+  "last_modified": null,
+  "length": "29438161",
+  "seen": null
+ },
+ "https://www.bayhealth.org/-/media/files/patients-and-visitors/billing-financial-aid/price-transparency/2026/510064318bayhealthhospitalsussexcampusstandardcharges.json": {
+  "etag": null,
+  "last_modified": null,
+  "length": "28878658",
+  "seen": null
+ },
+ "https://www.nemours.org/content/dam/nemours/nemours-org/en/documents/590634433-1467505073_Nemours-Childrens-Hospital_standardcharges.csv": {
+  "etag": "\"0x8DE8FF7CAC80001\"",
+  "last_modified": "Wed, 01 Apr 2026 14:05:55 GMT",
+  "length": "111220220",
+  "seen": null
+ },
+ "https://documents.christianacare.org/Finance/510103684_christianacare_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Tue, 31 Mar 2026 18:21:56 GMT",
+  "length": "149664560",
+  "seen": null
  }
 }
