@@ -1584,8 +1584,8 @@
   "seen": null
  },
  "https://pricetransparency.providence.org/txnm/live/822913146_covenant-medical-center_standardcharges.json": {
-  "etag": "W/\"ef9f20b4c3dc1:0\"",
-  "last_modified": "Fri, 03 Apr 2026 21:52:11 GMT",
+  "etag": "W/\"83789b2f7b6add1:0\"",
+  "last_modified": "Mon, 02 Nov 2026 03:35:20 GMT",
   "length": null,
   "seen": null
  },
@@ -10497,6 +10497,78 @@
   "etag": "\"8e55bca7e088832f6a30118d364b80a4\"",
   "last_modified": "Tue, 17 Nov 2026 13:47:44 GMT",
   "length": "1402976",
+  "seen": null
+ },
+ "https://www.christushealth.org/-/media/christus-health/plan-care/files/bill-pay/machine-readable-files/850106941_stvincentregionalmedicalcenter_standardcharges.json": {
+  "etag": null,
+  "last_modified": "Fri, 24 Apr 2026 05:56:09 GMT",
+  "length": "123620676",
+  "seen": null
+ },
+ "https://cdn.ardenthealthservices.com/price-transparency/85-0327237_Lovelace-Medical-Center_standardcharges.csv": {
+  "etag": "\"17b3b07a0ddddf4b8ec5ac2172b3da89-10\"",
+  "last_modified": "Thu, 28 May 2026 16:34:00 GMT",
+  "length": "154937146",
+  "seen": null
+ },
+ "https://cdn.ardenthealthservices.com/price-transparency/85-0327237_Lovelace-Womens-Hospital_standardcharges.csv": {
+  "etag": "\"66f6cbc8f97c99362a241bb896a98758-15\"",
+  "last_modified": "Wed, 15 Apr 2026 15:13:42 GMT",
+  "length": "243753858",
+  "seen": null
+ },
+ "https://cdn.ardenthealthservices.com/price-transparency/85-0327237_Lovelace_Westside_Hospital_standardcharges.csv": {
+  "etag": "\"54ee92974af8b106b09154b648629fc9-14\"",
+  "last_modified": "Wed, 15 Apr 2026 15:11:44 GMT",
+  "length": "229703224",
+  "seen": null
+ },
+ "https://cdn.ardenthealthservices.com/price-transparency/85-0327237_Lovelace-Regional-Hospital-Roswell_standardcharges.csv": {
+  "etag": "\"efd31908716d3ec8d4d304e7b9373b52-7\"",
+  "last_modified": "Wed, 15 Apr 2026 15:13:07 GMT",
+  "length": "108620736",
+  "seen": null
+ },
+ "https://onbaseext.phs.org/PEL/DisplayDocument": {
+  "etag": "W/\"151982757-36\"",
+  "last_modified": "Wed, 08 Apr 2026 21:54:42 GMT",
+  "length": "36949228",
+  "seen": null
+ },
+ "https://www.mmclc.org/docs/ahmemorialmedicalcenterlibraries/hcl/mrf3q262/270085482_memorial-medical-center-las-cruces_standardcharges.csv.zip": {
+  "etag": null,
+  "last_modified": "Wed, 12 Aug 2026 00:41:34 GMT",
+  "length": "1916561",
+  "seen": null
+ },
+ "https://pricetransparency.healthcare/artesia-general-hospital/charges/export": {
+  "etag": "\"f6b390201242a19e617a214894c86fc5-10\"",
+  "last_modified": "Mon, 23 Feb 2026 20:41:00 GMT",
+  "length": "164157366",
+  "seen": null
+ },
+ "https://unmhealth.org/patients-visitors/_files/856003005_university-of-new-mexico-hospital_standardcharges.csv": {
+  "etag": "\"bdf78e9d07ddd1:0\"",
+  "last_modified": "Wed, 25 Nov 2026 17:15:48 GMT",
+  "length": "480186504",
+  "seen": null
+ },
+ "https://www.enmmc.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/742870118_eastern-new-mexico-medical-center_standardcharges.csv": {
+  "etag": "\"a71075a77577dd1:0\"",
+  "last_modified": "Wed, 18 Nov 2026 15:58:29 GMT",
+  "length": "371233120",
+  "seen": null
+ },
+ "https://www.carlsbadmedicalcenter.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/621762526_carlsbad-medical-center_standardcharges.csv": {
+  "etag": "\"222b0eb7177dd1:0\"",
+  "last_modified": "Wed, 18 Nov 2026 15:31:44 GMT",
+  "length": "54018225",
+  "seen": null
+ },
+ "https://www.mountainviewregional.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/752905434_mountainview-regional-medical-center_standardcharges.csv": {
+  "etag": "\"ebb37ba87577dd1:0\"",
+  "last_modified": "Wed, 18 Nov 2026 15:58:31 GMT",
+  "length": "67392134",
   "seen": null
  }
 }

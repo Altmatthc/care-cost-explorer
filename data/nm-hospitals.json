@@ -15,10 +15,13 @@
   "stars": 2,
   "hasER": true,
   "domain": "unmhealth.org",
-  "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "verified_source": true,
+  "lat": 35.08753,
+  "lng": -106.61642,
+  "mrf_url": "https://unmhealth.org/patients-visitors/_files/856003005_university-of-new-mexico-hospital_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://unmhealth.org/patients-visitors/billing-insurance/charge-masters.html",
+  "source_url": "https://unmhealth.org/patients-visitors/_files/856003005_university-of-new-mexico-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-320002",
@@ -36,10 +39,13 @@
   "stars": 4,
   "hasER": true,
   "domain": "christushealth.org",
-  "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "verified_source": true,
+  "lat": 35.6219,
+  "lng": -105.8688,
+  "mrf_url": "https://www.christushealth.org/-/media/christus-health/plan-care/files/bill-pay/machine-readable-files/850106941_stvincentregionalmedicalcenter_standardcharges.json",
+  "geo_approx": true,
+  "price_page": "https://www.christushealth.org/plan-care/bill-pay/pricing-transparency",
+  "source_url": "https://www.christushealth.org/-/media/christus-health/plan-care/files/bill-pay/machine-readable-files/850106941_stvincentregionalmedicalcenter_standardcharges.json"
  },
  {
   "id": "ccn-320004",
@@ -58,9 +64,11 @@
   "hasER": true,
   "domain": "christushealth.org",
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 32.92565,
+  "lng": -105.93276,
+  "mrf_url": "",
+  "geo_approx": false,
+  "price_page": "https://www.christushealth.org/plan-care/bill-pay/pricing-transparency"
  },
  {
   "id": "ccn-320005",
@@ -79,9 +87,10 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 36.72426,
+  "lng": -108.21563,
+  "mrf_url": null,
+  "geo_approx": false
  },
  {
   "id": "ccn-320006",
@@ -99,10 +108,13 @@
   "stars": 1,
   "hasER": true,
   "domain": "enmmc.com",
-  "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "verified_source": true,
+  "lat": 33.42335,
+  "lng": -104.52752,
+  "mrf_url": "https://www.enmmc.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/742870118_eastern-new-mexico-medical-center_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://www.enmmc.com/pricing-information",
+  "source_url": "https://www.enmmc.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/742870118_eastern-new-mexico-medical-center_standardcharges.csv"
  },
  {
   "id": "ccn-320009",
@@ -120,10 +132,13 @@
   "stars": 2,
   "hasER": true,
   "domain": "lovelace.com",
-  "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "verified_source": true,
+  "lat": 35.08565,
+  "lng": -106.64045,
+  "mrf_url": "https://cdn.ardenthealthservices.com/price-transparency/85-0327237_Lovelace-Medical-Center_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://lovelace.com/price-transparency",
+  "source_url": "https://cdn.ardenthealthservices.com/price-transparency/85-0327237_Lovelace-Medical-Center_standardcharges.csv"
  },
  {
   "id": "ccn-320011",
@@ -141,10 +156,13 @@
   "stars": null,
   "hasER": true,
   "domain": "phs.org",
-  "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "verified_source": true,
+  "lat": 35.99707,
+  "lng": -106.08595,
+  "mrf_url": "https://onbaseext.phs.org/PEL/DisplayDocument",
+  "geo_approx": false,
+  "price_page": "https://www.phs.org/tools-resources/patient/standard-charges",
+  "source_url": "https://onbaseext.phs.org/PEL/DisplayDocument"
  },
  {
   "id": "ccn-320017",
@@ -162,10 +180,13 @@
   "stars": 4,
   "hasER": true,
   "domain": "lovelace.com",
-  "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "verified_source": true,
+  "lat": 35.13101,
+  "lng": -106.59104,
+  "mrf_url": "https://cdn.ardenthealthservices.com/price-transparency/85-0327237_Lovelace-Womens-Hospital_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://lovelace.com/price-transparency",
+  "source_url": "https://cdn.ardenthealthservices.com/price-transparency/85-0327237_Lovelace-Womens-Hospital_standardcharges.csv"
  },
  {
   "id": "ccn-320018",
@@ -183,10 +204,13 @@
   "stars": 2,
   "hasER": true,
   "domain": "mmclc.org",
-  "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "verified_source": true,
+  "lat": 32.29241,
+  "lng": -106.73517,
+  "mrf_url": "https://www.mmclc.org/docs/ahmemorialmedicalcenterlibraries/hcl/mrf3q262/270085482_memorial-medical-center-las-cruces_standardcharges.csv.zip",
+  "geo_approx": false,
+  "price_page": "https://www.mmclc.org/hospital-charges-listing",
+  "source_url": "https://www.mmclc.org/docs/ahmemorialmedicalcenterlibraries/hcl/mrf3q262/270085482_memorial-medical-center-las-cruces_standardcharges.csv.zip"
  },
  {
   "id": "ccn-320021",
@@ -205,9 +229,10 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 35.08231,
+  "lng": -106.63495,
+  "mrf_url": null,
+  "geo_approx": false
  },
  {
   "id": "ccn-320022",
@@ -226,9 +251,10 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 34.41932,
+  "lng": -103.23183,
+  "mrf_url": null,
+  "geo_approx": false
  },
  {
   "id": "ccn-320030",
@@ -246,10 +272,13 @@
   "stars": null,
   "hasER": true,
   "domain": "artesiageneral.com",
-  "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "verified_source": true,
+  "lat": 32.84867,
+  "lng": -104.41267,
+  "mrf_url": "https://pricetransparency.healthcare/artesia-general-hospital/charges/export",
+  "geo_approx": false,
+  "price_page": "https://pricetransparency.healthcare/artesia-general-hospital/charges/",
+  "source_url": "https://pricetransparency.healthcare/artesia-general-hospital/charges/export"
  },
  {
   "id": "ccn-320033",
@@ -268,9 +297,10 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 35.88185,
+  "lng": -106.32178,
+  "mrf_url": null,
+  "geo_approx": false
  },
  {
   "id": "ccn-320057",
@@ -289,9 +319,10 @@
   "hasER": false,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 35.6975,
+  "lng": -105.9821,
+  "mrf_url": null,
+  "geo_approx": true
  },
  {
   "id": "ccn-320059",
@@ -310,9 +341,10 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 36.656,
+  "lng": -108.7355,
+  "mrf_url": null,
+  "geo_approx": true
  },
  {
   "id": "ccn-32005F",
@@ -331,9 +363,10 @@
   "hasER": true,
   "domain": "hcahealthcare.com",
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 35.05403,
+  "lng": -106.57775,
+  "mrf_url": null,
+  "geo_approx": false
  },
  {
   "id": "ccn-320060",
@@ -352,9 +385,10 @@
   "hasER": false,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 35.0684,
+  "lng": -108.8336,
+  "mrf_url": null,
+  "geo_approx": true
  },
  {
   "id": "ccn-320061",
@@ -373,9 +407,10 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 35.50841,
+  "lng": -108.73036,
+  "mrf_url": null,
+  "geo_approx": false
  },
  {
   "id": "ccn-320062",
@@ -394,9 +429,10 @@
   "hasER": true,
   "domain": "hcahealthcare.com",
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 35.7206,
+  "lng": -108.0271,
+  "mrf_url": null,
+  "geo_approx": true
  },
  {
   "id": "ccn-320063",
@@ -414,10 +450,13 @@
   "stars": 1,
   "hasER": true,
   "domain": "carlsbadmedicalcenter.com",
-  "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "verified_source": true,
+  "lat": 32.44193,
+  "lng": -104.25868,
+  "mrf_url": "https://www.carlsbadmedicalcenter.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/621762526_carlsbad-medical-center_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://www.carlsbadmedicalcenter.com/pricing-information",
+  "source_url": "https://www.carlsbadmedicalcenter.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/621762526_carlsbad-medical-center_standardcharges.csv"
  },
  {
   "id": "ccn-320065",
@@ -435,10 +474,13 @@
   "stars": 3,
   "hasER": true,
   "domain": "providence.org",
-  "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "verified_source": true,
+  "lat": 32.76063,
+  "lng": -103.18085,
+  "mrf_url": "https://pricetransparency.providence.org/txnm/live/822913146_covenant-medical-center_standardcharges.json",
+  "geo_approx": false,
+  "price_page": "https://www.providence.org/billing-support/pricing-transparency",
+  "source_url": "https://pricetransparency.providence.org/txnm/live/822913146_covenant-medical-center_standardcharges.json"
  },
  {
   "id": "ccn-320074",
@@ -456,10 +498,13 @@
   "stars": 4,
   "hasER": true,
   "domain": "lovelace.com",
-  "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "verified_source": true,
+  "lat": 35.20587,
+  "lng": -106.67528,
+  "mrf_url": "https://cdn.ardenthealthservices.com/price-transparency/85-0327237_Lovelace_Westside_Hospital_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://lovelace.com/price-transparency",
+  "source_url": "https://cdn.ardenthealthservices.com/price-transparency/85-0327237_Lovelace_Westside_Hospital_standardcharges.csv"
  },
  {
   "id": "ccn-320084",
@@ -478,9 +523,10 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 34.16931,
+  "lng": -103.36308,
+  "mrf_url": null,
+  "geo_approx": false
  },
  {
   "id": "ccn-320085",
@@ -498,10 +544,13 @@
   "stars": 2,
   "hasER": true,
   "domain": "mountainviewregional.com",
-  "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "verified_source": true,
+  "lat": 32.32388,
+  "lng": -106.7263,
+  "mrf_url": "https://www.mountainviewregional.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/752905434_mountainview-regional-medical-center_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://www.mountainviewregional.com/pricing-information",
+  "source_url": "https://www.mountainviewregional.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/752905434_mountainview-regional-medical-center_standardcharges.csv"
  },
  {
   "id": "ccn-320086",
@@ -519,10 +568,13 @@
   "stars": 2,
   "hasER": true,
   "domain": "lovelace.com",
-  "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "verified_source": true,
+  "lat": 33.41601,
+  "lng": -104.52091,
+  "mrf_url": "https://cdn.ardenthealthservices.com/price-transparency/85-0327237_Lovelace-Regional-Hospital-Roswell_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://lovelace.com/price-transparency",
+  "source_url": "https://cdn.ardenthealthservices.com/price-transparency/85-0327237_Lovelace-Regional-Hospital-Roswell_standardcharges.csv"
  },
  {
   "id": "ccn-320090",
@@ -540,10 +592,13 @@
   "stars": 5,
   "hasER": true,
   "domain": "phs.org",
-  "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "verified_source": true,
+  "lat": 35.6141,
+  "lng": -106.02616,
+  "mrf_url": "https://onbaseext.phs.org/PEL/DisplayDocument",
+  "geo_approx": false,
+  "price_page": "https://www.phs.org/tools-resources/patient/standard-charges",
+  "source_url": "https://onbaseext.phs.org/PEL/DisplayDocument"
  },
  {
   "id": "ccn-320091",
@@ -562,9 +617,10 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 32.33486,
+  "lng": -106.77825,
+  "mrf_url": null,
+  "geo_approx": false
  },
  {
   "id": "ccn-321300",
@@ -583,9 +639,10 @@
   "hasER": false,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 33.13911,
+  "lng": -107.24334,
+  "mrf_url": null,
+  "geo_approx": false
  },
  {
   "id": "ccn-321301",
@@ -604,9 +661,10 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 34.04265,
+  "lng": -106.90927,
+  "mrf_url": null,
+  "geo_approx": false
  },
  {
   "id": "ccn-321302",
@@ -625,9 +683,10 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 35.15632,
+  "lng": -103.72348,
+  "mrf_url": null,
+  "geo_approx": false
  },
  {
   "id": "ccn-321304",
@@ -646,9 +705,10 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 36.45508,
+  "lng": -103.19327,
+  "mrf_url": null,
+  "geo_approx": false
  },
  {
   "id": "ccn-321305",
@@ -667,9 +727,10 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 32.96494,
+  "lng": -103.34853,
+  "mrf_url": null,
+  "geo_approx": false
  },
  {
   "id": "ccn-321306",
@@ -688,9 +749,10 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 33.32312,
+  "lng": -105.63032,
+  "mrf_url": null,
+  "geo_approx": false
  },
  {
   "id": "ccn-321307",
@@ -709,9 +771,10 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 36.86329,
+  "lng": -104.44318,
+  "mrf_url": null,
+  "geo_approx": false
  },
  {
   "id": "ccn-321308",
@@ -730,9 +793,10 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 35.16124,
+  "lng": -107.82745,
+  "mrf_url": null,
+  "geo_approx": false
  },
  {
   "id": "ccn-321309",
@@ -751,9 +815,10 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 32.2612,
+  "lng": -107.7694,
+  "mrf_url": null,
+  "geo_approx": false
  },
  {
   "id": "ccn-321310",
@@ -772,9 +837,10 @@
   "hasER": true,
   "domain": "hcahealthcare.com",
   "verified_source": true,
-  "lat": null,
-  "lng": null,
-  "mrf_url": "https://hpt.trinity-health.org/590791028_holy-cross-hospital-ft-lauderdale_standardcharges.zip"
+  "lat": 36.3953,
+  "lng": -105.5847,
+  "mrf_url": "https://hpt.trinity-health.org/590791028_holy-cross-hospital-ft-lauderdale_standardcharges.zip",
+  "geo_approx": true
  },
  {
   "id": "ccn-321311",
@@ -793,9 +859,10 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 32.79551,
+  "lng": -108.26152,
+  "mrf_url": null,
+  "geo_approx": false
  },
  {
   "id": "ccn-321312",
@@ -814,9 +881,10 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 35.5949,
+  "lng": -105.2272,
+  "mrf_url": null,
+  "geo_approx": true
  },
  {
   "id": "ccn-321313",
@@ -835,8 +903,9 @@
   "hasER": true,
   "domain": null,
   "verified_source": false,
-  "lat": null,
-  "lng": null,
-  "mrf_url": null
+  "lat": 35.50799,
+  "lng": -108.72722,
+  "mrf_url": null,
+  "geo_approx": false
  }
 ]
