@@ -980,5 +980,27 @@
    "729"
   ],
   "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-ar"
+ },
+ "ms": {
+  "file": "ms.json",
+  "updated": "2026-12-06",
+  "hospitals": 34,
+  "procedures": 58,
+  "states": [
+   "MS"
+  ],
+  "zip3": [
+   "386",
+   "387",
+   "388",
+   "390",
+   "391",
+   "392",
+   "393",
+   "394",
+   "395",
+   "396",
+   "397"
+  ]
  }
 }

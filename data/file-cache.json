@@ -1554,9 +1554,9 @@
   "seen": null
  },
  "https://hospitalpricedisclosure.com/Download.aspx": {
-  "etag": "0x8DED2D0E3297430",
-  "last_modified": "Thu, 25 Jun 2026 15:46:13 GMT",
-  "length": "19363174",
+  "etag": "0x8DF4580A6329525",
+  "last_modified": "Wed, 18 Nov 2026 14:31:35 GMT",
+  "length": "16339563",
   "seen": null
  },
  "https://hospitalpricedisclosure.com/select (Palomar Escondido/Downtown)": {
@@ -10113,6 +10113,210 @@
   "etag": null,
   "last_modified": "Wed, 01 Jul 2026 16:19:16 GMT",
   "length": "8581890",
+  "seen": null
+ },
+ "https://singingriverhealthsystem.com/wp-content/uploads/646000515_Pascagoula-Hospital-_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Wed, 06 May 2026 16:22:38 GMT",
+  "length": "88859154",
+  "seen": null
+ },
+ "https://singingriverhealthsystem.com/wp-content/uploads/851538878_Singing-River-Gulfport-_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Tue, 12 May 2026 15:48:47 GMT",
+  "length": "74551339",
+  "seen": null
+ },
+ "https://www.deltahealthsystem.org/documents/640586958_Delta-Regional-Medical-Center_standardcharges-08252026.csv": {
+  "etag": "\"3351695eeb5bdd1:0\"",
+  "last_modified": "Wed, 14 Oct 2026 14:50:35 GMT",
+  "length": "12310604",
+  "seen": null
+ },
+ "https://sites.bmhcc.org/-/media/Pricing-Documents/MS/630997281_baptist-memorial-hospitalunion-county_standardcharges.zip": {
+  "etag": "\"b6829c829acdc1:0\"",
+  "last_modified": "Wed, 04 Mar 2026 22:53:56 GMT",
+  "length": "49341987",
+  "seen": null
+ },
+ "https://www.merithealthriverregion.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/621752111_merit-health-river-region_standardcharges.csv": {
+  "etag": "\"f23430836f77dd1:0\"",
+  "last_modified": "Wed, 18 Nov 2026 15:14:31 GMT",
+  "length": "167828878",
+  "seen": null
+ },
+ "https://ochsner-craft.s3.amazonaws.com/core/640833381_rush-care-inc._standardcharges.csv.csv": {
+  "etag": "\"12ef027e304a716570372e567f206fdc\"",
+  "last_modified": "Wed, 23 Sep 2026 14:40:37 GMT",
+  "length": "6625031",
+  "seen": null
+ },
+ "https://sites.bmhcc.org/-/media/Pricing-Documents/MS/640772726_baptist-memorial-hospitalnorth-mississippi_standardcharges.zip": {
+  "etag": "\"fe68f1d829acdc1:0\"",
+  "last_modified": "Wed, 04 Mar 2026 22:54:24 GMT",
+  "length": "54702820",
+  "seen": null
+ },
+ "https://sites.bmhcc.org/-/media/Pricing-Documents/MS/640663760_baptist-memorial-hospitalbooneville_standardcharges.zip": {
+  "etag": "\"1c769acf29acdc1:0\"",
+  "last_modified": "Wed, 04 Mar 2026 22:54:09 GMT",
+  "length": "48646042",
+  "seen": null
+ },
+ "https://sites.bmhcc.org/-/media/Pricing-Documents/MS/621519754_baptist-memorial-hospitalgolden-triangle_standardcharges.zip": {
+  "etag": "\"124d43c529acdc1:0\"",
+  "last_modified": "Wed, 04 Mar 2026 22:53:51 GMT",
+  "length": "52708858",
+  "seen": null
+ },
+ "https://sites.bmhcc.org/-/media/Pricing-Documents/MS/640881013_mississippi-baptist-medical-center_standardcharges.zip": {
+  "etag": "\"76fe3df29acdc1:0\"",
+  "last_modified": "Wed, 04 Mar 2026 22:54:36 GMT",
+  "length": "50550547",
+  "seen": null
+ },
+ "https://ochsner-craft.s3.amazonaws.com/core/822869576_ochsner-medical-center-%E2%80%93-hancock-llc_standardcharges.csv.csv": {
+  "etag": "\"ac82bcbfce6dfad2b9bda0172e39fa12-26\"",
+  "last_modified": "Wed, 23 Sep 2026 21:09:52 GMT",
+  "length": "438971833",
+  "seen": null
+ },
+ "https://memorialhealthsystem.pt.panaceainc.com/MRFDownload/memorialhealthsystem/memorialgulfport": {
+  "etag": null,
+  "last_modified": null,
+  "length": "544998321",
+  "seen": null
+ },
+ "https://sites.bmhcc.org/-/media/Pricing-Documents/MS/640682111_baptist-memorial-hospitaldesoto_standardcharges.zip": {
+  "etag": "\"41fb96d729acdc1:0\"",
+  "last_modified": "Wed, 04 Mar 2026 22:54:22 GMT",
+  "length": "78722686",
+  "seen": null
+ },
+ "https://www.merithealthcentral.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/640907122_merit-health-central_standardcharges.csv": {
+  "etag": "\"3ed25917577dd1:0\"",
+  "last_modified": "Wed, 18 Nov 2026 15:57:51 GMT",
+  "length": "164108938",
+  "seen": null
+ },
+ "https://sites.bmhcc.org/-/media/Pricing-Documents/MS/640844470_baptist-medical-center--yazoo-inc_standardcharges.zip": {
+  "etag": "\"d844c8e329acdc1:0\"",
+  "last_modified": "Wed, 04 Mar 2026 22:54:42 GMT",
+  "length": "109659469",
+  "seen": null
+ },
+ "https://sites.bmhcc.org/-/media/Pricing-Documents/MS/452896080_baptist-medical-center--leake-inc_standardcharges.zip": {
+  "etag": "\"2b6d659729acdc1:0\"",
+  "last_modified": "Wed, 04 Mar 2026 22:52:34 GMT",
+  "length": "107835118",
+  "seen": null
+ },
+ "https://ochsner-craft.s3.amazonaws.com/core/640345119_rush-medical-foundation_standardcharges.csv.csv": {
+  "etag": "\"22810dba3c83835c31e669f5f04e4b57-69\"",
+  "last_modified": "Wed, 23 Sep 2026 14:52:31 GMT",
+  "length": "356772189",
+  "seen": null
+ },
+ "https://www.merithealthnatchez.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/640833457_merit-health-natchez_standardcharges.csv": {
+  "etag": "\"cfafbd8e7577dd1:0\"",
+  "last_modified": "Wed, 18 Nov 2026 15:57:48 GMT",
+  "length": "140538536",
+  "seen": null
+ },
+ "https://www.merithealthwesley.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/522050792_merit-health-wesley_standardcharges.csv": {
+  "etag": "\"d79d9b4f6f77dd1:0\"",
+  "last_modified": "Wed, 18 Nov 2026 15:13:05 GMT",
+  "length": "140921029",
+  "seen": null
+ },
+ "https://sites.bmhcc.org/-/media/Pricing-Documents/MS/473684354_baptist-medical-center--attala-inc_standardcharges.zip": {
+  "etag": "\"f6a6f89f29acdc1:0\"",
+  "last_modified": "Wed, 04 Mar 2026 22:52:49 GMT",
+  "length": "105172487",
+  "seen": null
+ },
+ "https://cdn.accureg.net/trans/smrmc/640468873_Southwest-Mississippi-Regional-Medical-Center_standardcharges.csv": {
+  "etag": "\"0x8DF402FFE357C1A\"",
+  "last_modified": "Wed, 11 Nov 2026 20:11:38 GMT",
+  "length": "42020679",
+  "seen": null
+ },
+ "https://cdn.accureg.net/trans/smrmc/640468873_Lawrence-County-Hospital_standardcharges.csv": {
+  "etag": "\"0x8DF403355391AB8\"",
+  "last_modified": "Wed, 11 Nov 2026 20:35:32 GMT",
+  "length": "13316516",
+  "seen": null
+ },
+ "https://ochsner-craft.s3.amazonaws.com/core/201835779_laird-hospital-inc._standardcharges.csv.csv": {
+  "etag": "\"ce8e806dadedf7a2c748a8538be3b259-71\"",
+  "last_modified": "Wed, 23 Sep 2026 14:45:55 GMT",
+  "length": "371255529",
+  "seen": null
+ },
+ "https://mghosp.org/magee-price-transparency/640324402_magee-general-hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Tue, 13 Oct 2026 13:51:32 GMT",
+  "length": "120482243",
+  "seen": null
+ },
+ "https://www.merithealthmadison.com/Uploads/Public/Documents/charge-masters/030400182_Merit%20Madison_standardcharges.csv": {
+  "etag": null,
+  "last_modified": null,
+  "length": null,
+  "seen": null
+ },
+ "https://ochsner-craft.s3.amazonaws.com/core/260792328_scott-regional-medical-center-inc._standardcharges.csv.csv": {
+  "etag": "\"0a448edacd647725bb3cae356c30f6f1-70\"",
+  "last_modified": "Wed, 23 Sep 2026 14:37:21 GMT",
+  "length": "362139802",
+  "seen": null
+ },
+ "https://www.merithealthriveroaks.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/640626874_merit-health-river-oaks_standardcharges.csv": {
+  "etag": "\"f798498d7577dd1:0\"",
+  "last_modified": "Wed, 18 Nov 2026 15:57:45 GMT",
+  "length": "405887985",
+  "seen": null
+ },
+ "https://monroeregionalhospital.com/wp-content/uploads/2026/09/821859395_monroe-regional-hospital_standardcharges.csv": {
+  "etag": "W/\"144154b-f9db4a-65bc256032921\"",
+  "last_modified": "Fri, 18 Sep 2026 14:01:25 GMT",
+  "length": null,
+  "seen": null
+ },
+ "http://fhsms.org/wp-content/uploads/2026/07/646009174_field-memorial-community-hospital_standardcharges.csv": {
+  "etag": "W/\"3080c48-c867a2-6558f34611334\"",
+  "last_modified": "Wed, 01 Jul 2026 16:30:07 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://ochsner-craft.s3.amazonaws.com/core/271757642_kemper-cah-inc.-_standardcharges.csv.csv": {
+  "etag": "\"ce60b778721a0285d7f38042e70e638a-31\"",
+  "last_modified": "Wed, 23 Sep 2026 15:29:01 GMT",
+  "length": "522461201",
+  "seen": null
+ },
+ "https://copiahcountymedicalcenter.pg.quadax.revenuemasters.com/cdm-files/646001347_copiah-county-medical-center_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Mon, 27 Jul 2026 17:31:56 GMT",
+  "length": "6232373",
+  "seen": null
+ },
+ "https://www.fcmh.net/price-transparency/646001390_franklin-county-memorial-hospital_standardcharges.csv": {
+  "etag": "0x8DEE8F9501EAEDB",
+  "last_modified": "Thu, 23 Jul 2026 20:31:02 GMT",
+  "length": "10623941",
+  "seen": null
+ },
+ "https://www.choctawregional.com/wp-content/uploads/2026/10/471298267_choctaw-regional-medical-center_standardcharges.csv": {
+  "etag": "\"532037d-400f0b-65e74a2cbf830\"",
+  "last_modified": "Thu, 22 Oct 2026 21:35:00 GMT",
+  "length": "4198155",
+  "seen": null
+ },
+ "https://docs.google.com/uc": {
+  "etag": null,
+  "last_modified": "Mon, 29 Jun 2026 13:10:08 GMT",
+  "length": "1437594",
   "seen": null
  }
 }
