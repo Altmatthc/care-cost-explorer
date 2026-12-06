@@ -1114,5 +1114,18 @@
    "967",
    "968"
   ]
+ },
+ "nh": {
+  "file": "nh.json",
+  "updated": "2026-12-06",
+  "hospitals": 2,
+  "procedures": 57,
+  "states": [
+   "NH"
+  ],
+  "zip3": [
+   "030",
+   "037"
+  ]
  }
 }

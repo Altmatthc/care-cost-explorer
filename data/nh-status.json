@@ -1,0 +1,44 @@
+{
+ "ccn-300011": {
+  "name": "St Joseph Hospital",
+  "status": "ok",
+  "detail": "",
+  "rows": 647,
+  "source_url": "https://stjosephhospital.com/CMS%20Files/020222215_st-joseph-hospital-of-nashua_standardcharges.csv",
+  "last_attempt": "2026-12-06",
+  "last_success": "2026-12-06",
+  "last_verified": "2026-12-06",
+  "attempts": 1,
+  "consecutive_failures": 0,
+  "rule_applies": true,
+  "catalogued": 12569
+ },
+ "ccn-300003": {
+  "name": "Mary Hitchcock Memorial Hospital",
+  "status": "ok",
+  "detail": "",
+  "rows": 19060,
+  "source_url": "https://www.dartmouth-hitchcock.org/02-0222140_Mary%20Hitchcock%20Memorial%20Hospital_standardcharges.zip",
+  "last_attempt": "2026-12-06",
+  "last_success": "2026-12-06",
+  "last_verified": "2026-12-06",
+  "attempts": 1,
+  "consecutive_failures": 0,
+  "rule_applies": true,
+  "catalogued": 27015
+ },
+ "ccn-300012": {
+  "name": "Elliot Hospital",
+  "status": "no_file",
+  "detail": "nothing published at elliothospital.org/cms-hpt.txt",
+  "rows": 0,
+  "source_url": null,
+  "last_attempt": "2026-12-06",
+  "last_success": null,
+  "last_verified": null,
+  "attempts": 1,
+  "consecutive_failures": 1,
+  "rule_applies": true,
+  "catalogued": 0
+ }
+}

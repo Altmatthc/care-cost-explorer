@@ -10834,5 +10834,17 @@
   "last_modified": null,
   "length": "200708906",
   "seen": null
+ },
+ "https://stjosephhospital.com/CMS%20Files/020222215_st-joseph-hospital-of-nashua_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Wed, 02 Dec 2026 16:11:37 GMT",
+  "length": "25717483",
+  "seen": null
+ },
+ "https://www.dartmouth-hitchcock.org/02-0222140_Mary%20Hitchcock%20Memorial%20Hospital_standardcharges.zip": {
+  "etag": "\"6b0c58d8-1c3ce0b\"",
+  "last_modified": "Sun, 29 Nov 2026 16:54:48 GMT",
+  "length": "29609483",
+  "seen": null
  }
 }
