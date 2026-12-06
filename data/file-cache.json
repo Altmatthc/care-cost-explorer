@@ -10744,5 +10744,65 @@
   "last_modified": "Fri, 20 Nov 2026 15:48:58 GMT",
   "length": "192542056",
   "seen": null
+ },
+ "https://wvumedicine.org/wp-content/uploads/2026/10/550643304_West-Virginia-University-Hospitals-Inc._standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Thu, 29 Oct 2026 17:22:52 GMT",
+  "length": "253030232",
+  "seen": null
+ },
+ "https://wvumedicine.org/wp-content/uploads/2026/08/550525724_United-Hospital-Center_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Mon, 03 Aug 2026 13:16:39 GMT",
+  "length": "54200173",
+  "seen": null
+ },
+ "https://wvumedicine.org/wp-content/uploads/2026/08/550357045_Reynolds-Memorial-Hospital-Inc._standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Mon, 03 Aug 2026 13:21:36 GMT",
+  "length": "105820226",
+  "seen": null
+ },
+ "https://wvumedicine.org/wp-content/uploads/2026/11/550357057_Wheeling-Hospital-Inc._standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Tue, 03 Nov 2026 20:12:53 GMT",
+  "length": "129731640",
+  "seen": null
+ },
+ "https://wvumedicine.org/wp-content/uploads/2026/08/311524546_Camden-Clark-Memorial-Hospital-Corporation_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Mon, 03 Aug 2026 13:23:04 GMT",
+  "length": "144505691",
+  "seen": null
+ },
+ "https://wvumedicine.org/wp-content/uploads/2026/08/843480493_Wetzel-County-Hospital-Inc._standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Mon, 03 Aug 2026 13:17:29 GMT",
+  "length": "60105569",
+  "seen": null
+ },
+ "https://wvumedicine.org/wp-content/uploads/2026/08/550611919_Braxton-County-Memorial-Hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Mon, 03 Aug 2026 13:09:03 GMT",
+  "length": "23529080",
+  "seen": null
+ },
+ "https://wvumedicine.org/wp-content/uploads/2026/08/550420956_Potomac-Valley-Hospital-of-WV-Inc._standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Mon, 03 Aug 2026 13:11:01 GMT",
+  "length": "29772917",
+  "seen": null
+ },
+ "https://wvumedicine.org/wp-content/uploads/2026/08/550359755_Jefferson-Medical-Center-_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Mon, 03 Aug 2026 13:07:45 GMT",
+  "length": "20171886",
+  "seen": null
+ },
+ "https://wvumedicine.org/wp-content/uploads/2026/08/550356996_St.-Josephs-Hospital-of-Buckhannon-Inc._standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Mon, 03 Aug 2026 13:16:54 GMT",
+  "length": "55902603",
+  "seen": null
  }
 }
