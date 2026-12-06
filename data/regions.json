@@ -1158,5 +1158,18 @@
    "598",
    "599"
   ]
+ },
+ "ri": {
+  "file": "ri.json",
+  "updated": "2026-12-06",
+  "hospitals": 3,
+  "procedures": 58,
+  "states": [
+   "RI"
+  ],
+  "zip3": [
+   "028",
+   "029"
+  ]
  }
 }
