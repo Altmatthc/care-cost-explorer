@@ -1554,9 +1554,9 @@
   "seen": null
  },
  "https://hospitalpricedisclosure.com/Download.aspx": {
-  "etag": "0x8DF4580A6329525",
-  "last_modified": "Wed, 18 Nov 2026 14:31:35 GMT",
-  "length": "16339563",
+  "etag": "0x8DF4580A41289E7",
+  "last_modified": "Wed, 18 Nov 2026 14:31:32 GMT",
+  "length": "25903931",
   "seen": null
  },
  "https://hospitalpricedisclosure.com/select (Palomar Escondido/Downtown)": {
@@ -10707,6 +10707,42 @@
   "etag": "W/\"54522e-MgsPEj4Q71fvRXRE0EYrvTZB+qE\"",
   "last_modified": null,
   "length": null,
+  "seen": null
+ },
+ "https://assets.slhs.org/download/assets/562570686_St-Lukes-Magic-Valley-Regional-Medical-Center-LTD_standardcharges.csv/c858a3662a2111f192bf16988bbe7db4": {
+  "etag": "\"c858a3662a2111f192bf16988bbe7db4-2026-03-29T19:20:55Z\"",
+  "last_modified": "Sun, 29 Mar 2026 19:20:55 GMT",
+  "length": "468941139",
+  "seen": null
+ },
+ "https://assets.slhs.org/download/assets/820161600_St-Lukes-Regional-Medical-Center-LTD_standardcharges.csv/58d75b022a1e11f1b53a0a82e5b91713": {
+  "etag": "\"58d75b022a1e11f1b53a0a82e5b91713-2026-03-29T19:21:12Z\"",
+  "last_modified": "Sun, 29 Mar 2026 19:21:12 GMT",
+  "length": "481358442",
+  "seen": null
+ },
+ "https://assets.slhs.org/download/assets/821162805_St-Lukes-Nampa-Medical-Center-LTD_standardcharges.csv/7cd427a82a2111f1be00eeb323b4f562": {
+  "etag": "\"7cd427a82a2111f1be00eeb323b4f562-2026-03-29T19:21:31Z\"",
+  "last_modified": "Sun, 29 Mar 2026 19:21:31 GMT",
+  "length": "347096093",
+  "seen": null
+ },
+ "https://assets.slhs.org/download/assets/841421665_St-Lukes-Wood-River-Medical-Center-LTD_standardcharges.csv/aa6baaec2a2111f1a390eeb323b4f562": {
+  "etag": "\"aa6baaec2a2111f1a390eeb323b4f562-2026-03-29T19:22:06Z\"",
+  "last_modified": "Sun, 29 Mar 2026 19:22:06 GMT",
+  "length": "390583776",
+  "seen": null
+ },
+ "https://hpt.trinity-health.org/820200895_saint-alphonsus-regional-medical-center-boise_standardcharges.zip": {
+  "etag": "\"80757646776dd1:0\"",
+  "last_modified": "Mon, 16 Nov 2026 20:15:51 GMT",
+  "length": "283292354",
+  "seen": null
+ },
+ "https://hpt.trinity-health.org/820200896_saint-alphonsus-medical-center-nampa_standardcharges.zip": {
+  "etag": "\"0919fa7679dd1:0\"",
+  "last_modified": "Fri, 20 Nov 2026 15:48:58 GMT",
+  "length": "192542056",
   "seen": null
  }
 }
