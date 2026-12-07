@@ -11116,5 +11116,17 @@
   "last_modified": "Wed, 25 Nov 2026 22:30:04 GMT",
   "length": "58450587",
   "seen": null
+ },
+ "https://core.secure.ehc.com/src/util/detail-price-list/45-0503141_lees-summit-medical-center_standardcharges.csv": {
+  "etag": "dot:41686e7d-4e22-407e-9ddc-b4eed0ccc951:1708104479000:30854377",
+  "last_modified": "Fri, 16 Feb 2024 17:27:59 +0000",
+  "length": "30854377",
+  "seen": null
+ },
+ "https://starvalleyhealth.org/wp-content/uploads/830327251_star-valley-health_standardcharges.csv": {
+  "etag": "\"6a6492f-629bb2f37f7e5\"",
+  "last_modified": "Fri, 20 Dec 2024 22:29:48 GMT",
+  "length": "111561007",
+  "seen": null
  }
 }

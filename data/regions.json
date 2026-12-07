@@ -1261,15 +1261,16 @@
  "wy": {
   "file": "wy.json",
   "updated": "2026-12-06",
-  "hospitals": 3,
-  "procedures": 57,
+  "hospitals": 5,
+  "procedures": 58,
   "states": [
    "WY"
   ],
   "zip3": [
    "820",
    "825",
-   "826"
+   "826",
+   "831"
   ]
  }
 }

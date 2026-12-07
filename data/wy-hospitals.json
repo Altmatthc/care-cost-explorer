@@ -181,8 +181,9 @@
   "verified_source": false,
   "lat": 42.84063,
   "lng": -106.23083,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://core.secure.ehc.com/src/util/detail-price-list/45-0503141_lees-summit-medical-center_standardcharges.csv",
+  "geo_approx": false,
+  "source_url": "https://core.secure.ehc.com/src/util/detail-price-list/45-0503141_lees-summit-medical-center_standardcharges.csv"
  },
  {
   "id": "ccn-530038",
@@ -507,12 +508,13 @@
   "type": "Critical Access Hospitals",
   "stars": 3,
   "hasER": true,
-  "domain": null,
+  "domain": "codyregionalhealth.com",
   "verified_source": false,
   "lat": 44.52609,
   "lng": -109.07422,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "",
+  "geo_approx": false,
+  "price_page": "https://apps.para-hcfs.com/HPT/west-park-hospital-cody-regional"
  },
  {
   "id": "ccn-531313",
@@ -529,12 +531,14 @@
   "type": "Critical Access Hospitals",
   "stars": null,
   "hasER": true,
-  "domain": null,
-  "verified_source": false,
+  "domain": "starvalleyhealth.org",
+  "verified_source": true,
   "lat": 42.71744,
   "lng": -110.93136,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://starvalleyhealth.org/wp-content/uploads/830327251_star-valley-health_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://starvalleyhealth.org/",
+  "source_url": "https://starvalleyhealth.org/wp-content/uploads/830327251_star-valley-health_standardcharges.csv"
  },
  {
   "id": "ccn-531314",
@@ -663,11 +667,12 @@
   "type": "Critical Access Hospitals",
   "stars": null,
   "hasER": true,
-  "domain": null,
+  "domain": "evanstonregionalhospital.com",
   "verified_source": false,
   "lat": 41.24227,
   "lng": -110.99126,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "",
+  "geo_approx": false,
+  "price_page": "https://apps.para-hcfs.com/PTT/FinalLinks/Evanston.aspx"
  }
 ]
