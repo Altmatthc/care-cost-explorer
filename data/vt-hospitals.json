@@ -15,11 +15,12 @@
   "stars": 3,
   "hasER": true,
   "domain": "cvmc.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 44.17145,
   "lng": -72.50858,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://www.uvmhealth.org/sites/default/files/222547186_central-vermont-medical-center-inc_standardcharges.csv",
+  "price_page": "https://www.uvmhealth.org/patients-visitors/billing-insurance/price-transparency",
+  "source_url": "https://www.uvmhealth.org/sites/default/files/222547186_central-vermont-medical-center-inc_standardcharges.csv"
  },
  {
   "id": "ccn-470003",
@@ -40,8 +41,7 @@
   "verified_source": false,
   "lat": 44.48192,
   "lng": -73.19327,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-470005",
@@ -62,8 +62,7 @@
   "verified_source": false,
   "lat": 43.59899,
   "lng": -72.95671,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-470011",
@@ -81,11 +80,12 @@
   "stars": 3,
   "hasER": true,
   "domain": "bmhvt.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 42.84234,
   "lng": -72.56576,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/10714/030107300_brattleboro-memorial-hospital_standardcharges.csv",
+  "price_page": "https://search.hospitalpriceindex.com/hpi2/machineReadable/Brattleboro%20Memorial%20Hospital/10714",
+  "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/10714/030107300_brattleboro-memorial-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-470012",
@@ -106,8 +106,7 @@
   "verified_source": false,
   "lat": 42.87335,
   "lng": -73.20687,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-47001F",
@@ -128,8 +127,7 @@
   "verified_source": false,
   "lat": 43.64803,
   "lng": -72.34267,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-470024",
@@ -150,8 +148,7 @@
   "verified_source": false,
   "lat": 44.80657,
   "lng": -73.07268,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-471300",
@@ -168,12 +165,13 @@
   "type": "Critical Access Hospitals",
   "stars": null,
   "hasER": false,
-  "domain": "cottagehealth.org",
-  "verified_source": false,
+  "domain": "gracecottage.org",
+  "verified_source": true,
   "lat": 43.0622,
   "lng": -72.6687,
-  "mrf_url": null,
-  "geo_approx": true
+  "mrf_url": "https://secure.claraprice.net/price-transparency/5f6520a384/machine-readable/030343282_grace-cottage-hospital_standardcharges.json",
+  "price_page": "https://secure.claraprice.net/price-transparency/grace-cottage",
+  "source_url": "https://secure.claraprice.net/price-transparency/5f6520a384/machine-readable/030343282_grace-cottage-hospital_standardcharges.json"
  },
  {
   "id": "ccn-471301",
@@ -194,8 +192,7 @@
   "verified_source": false,
   "lat": 43.91541,
   "lng": -72.66529,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-471302",
@@ -212,12 +209,13 @@
   "type": "Critical Access Hospitals",
   "stars": null,
   "hasER": true,
-  "domain": "secure.claraprice.net",
-  "verified_source": false,
+  "domain": "mtascutneyhospital.org",
+  "verified_source": true,
   "lat": 43.48841,
   "lng": -72.40169,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://secure.claraprice.net/price-transparency/5fcd5b479a/machine-readable/510194237_mt-ascutney-hospital-and-health-center_standardcharges.json",
+  "price_page": "https://secure.claraprice.net/price-transparency/mt-ascutney",
+  "source_url": "https://secure.claraprice.net/price-transparency/5fcd5b479a/machine-readable/510194237_mt-ascutney-hospital-and-health-center_standardcharges.json"
  },
  {
   "id": "ccn-471303",
@@ -235,11 +233,12 @@
   "stars": 3,
   "hasER": true,
   "domain": "nvrh.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 44.44534,
   "lng": -72.00943,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://nvrh.org/wp-content/uploads/2026/08/036013761_NORTHEASTERN-VERMONT-Regional-Hospital_standardcharges-2.csv",
+  "price_page": "https://nvrh.org/patients-visitors/billing-financial/",
+  "source_url": "https://nvrh.org/wp-content/uploads/2026/08/036013761_NORTHEASTERN-VERMONT-Regional-Hospital_standardcharges-2.csv"
  },
  {
   "id": "ccn-471304",
@@ -257,11 +256,12 @@
   "stars": 1,
   "hasER": true,
   "domain": "northcountryhospital.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 44.95467,
   "lng": -72.20038,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://northcountryhospital.org/wp-content/uploads/030185556_north-country-hospital-and-health-center-inc_standardcharges.csv",
+  "price_page": "https://northcountryhospital.com/financial-services/",
+  "source_url": "https://northcountryhospital.org/wp-content/uploads/030185556_north-country-hospital-and-health-center-inc_standardcharges.csv"
  },
  {
   "id": "ccn-471305",
@@ -282,8 +282,7 @@
   "verified_source": false,
   "lat": 44.55411,
   "lng": -72.59123,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": null
  },
  {
   "id": "ccn-471306",
@@ -304,8 +303,7 @@
   "verified_source": false,
   "lat": 43.3034,
   "lng": -72.4778,
-  "mrf_url": null,
-  "geo_approx": true
+  "mrf_url": null
  },
  {
   "id": "ccn-471307",
@@ -323,10 +321,11 @@
   "stars": 3,
   "hasER": true,
   "domain": "portermedical.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 43.99932,
   "lng": -73.16914,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://www.uvmhealth.org/sites/default/files/030181058_porter-hospital-inc_standardcharges.csv",
+  "price_page": "https://www.uvmhealth.org/patients-visitors/billing-insurance/price-transparency",
+  "source_url": "https://www.uvmhealth.org/sites/default/files/030181058_porter-hospital-inc_standardcharges.csv"
  }
 ]

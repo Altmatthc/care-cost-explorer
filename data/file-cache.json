@@ -11062,5 +11062,47 @@
   "last_modified": "Wed, 01 Apr 2026 18:06:30 GMT",
   "length": "130616328",
   "seen": null
+ },
+ "https://www.uvmhealth.org/sites/default/files/222547186_central-vermont-medical-center-inc_standardcharges.csv": {
+  "etag": "\"3272075-65da4a4131e40\"",
+  "last_modified": "Mon, 12 Oct 2026 13:26:09 GMT",
+  "length": "52895861",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/10714/030107300_brattleboro-memorial-hospital_standardcharges.csv": {
+  "etag": "0x8DE46EFE02F4BDE",
+  "last_modified": "Mon, 29 Dec 2025 15:35:20 GMT",
+  "length": "173236470",
+  "seen": null
+ },
+ "https://nvrh.org/wp-content/uploads/2026/08/036013761_NORTHEASTERN-VERMONT-Regional-Hospital_standardcharges-2.csv": {
+  "etag": null,
+  "last_modified": "Mon, 31 Aug 2026 16:20:33 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://northcountryhospital.org/wp-content/uploads/030185556_north-country-hospital-and-health-center-inc_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Fri, 17 Jul 2026 10:56:17 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://secure.claraprice.net/price-transparency/5fcd5b479a/machine-readable/510194237_mt-ascutney-hospital-and-health-center_standardcharges.json": {
+  "etag": "W/\"4f4acc-hrNXBoycD/8vYIz2fMYKhU1fwnk\"",
+  "last_modified": null,
+  "length": null,
+  "seen": null
+ },
+ "https://www.uvmhealth.org/sites/default/files/030181058_porter-hospital-inc_standardcharges.csv": {
+  "etag": "\"4cc22dd-66001eaee8d40\"",
+  "last_modified": "Wed, 11 Nov 2026 15:33:33 GMT",
+  "length": "80487133",
+  "seen": null
+ },
+ "https://secure.claraprice.net/price-transparency/5f6520a384/machine-readable/030343282_grace-cottage-hospital_standardcharges.json": {
+  "etag": "W/\"3bf852-5VHsK6fioM76TlQgDKjYpq2wnlU\"",
+  "last_modified": null,
+  "length": null,
+  "seen": null
  }
 }
