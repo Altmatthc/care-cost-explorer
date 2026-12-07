@@ -1185,5 +1185,18 @@
    "198",
    "199"
   ]
+ },
+ "sd": {
+  "file": "sd.json",
+  "updated": "2026-12-06",
+  "hospitals": 2,
+  "procedures": 56,
+  "states": [
+   "SD"
+  ],
+  "zip3": [
+   "570",
+   "571"
+  ]
  }
 }

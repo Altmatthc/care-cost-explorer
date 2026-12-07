@@ -1,0 +1,44 @@
+{
+ "ccn-430008": {
+  "name": "Brookings Health System",
+  "status": "ok",
+  "detail": "",
+  "rows": 1357,
+  "source_url": "https://www.brookingshealth.org/sites/default/files/2026-10/466000069_brookings-health-system_standardcharges.csv",
+  "last_attempt": "2026-12-06",
+  "last_success": "2026-12-06",
+  "last_verified": "2026-12-06",
+  "attempts": 1,
+  "consecutive_failures": 0,
+  "rule_applies": true,
+  "catalogued": 2049
+ },
+ "ccn-430012": {
+  "name": "Avera Sacred Heart Hospital",
+  "status": "unreachable",
+  "detail": "HTTPSConnectionPool(host='healthcare.ascension.org', port=443): Max retries exceeded with url: /-/media/projec",
+  "rows": 0,
+  "source_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/fl-csv/590634434_sacred-heart-health-system-inc_standardcharges.csv",
+  "last_attempt": "2026-12-06",
+  "last_success": null,
+  "last_verified": null,
+  "attempts": 1,
+  "consecutive_failures": 1,
+  "rule_applies": true,
+  "catalogued": 0
+ },
+ "ccn-430027": {
+  "name": "Sanford Usd Medical Center",
+  "status": "ok",
+  "detail": "",
+  "rows": 3685,
+  "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8368/460227855_sanford-usd-medical-center_standardcharges.csv",
+  "last_attempt": "2026-12-06",
+  "last_success": "2026-12-06",
+  "last_verified": "2026-12-06",
+  "attempts": 1,
+  "consecutive_failures": 0,
+  "rule_applies": true,
+  "catalogued": 18305
+ }
+}

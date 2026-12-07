@@ -10966,5 +10966,17 @@
   "last_modified": "Tue, 31 Mar 2026 18:21:56 GMT",
   "length": "149664560",
   "seen": null
+ },
+ "https://www.brookingshealth.org/sites/default/files/2026-10/466000069_brookings-health-system_standardcharges.csv": {
+  "etag": "\"256f34d-65f0035d42c00\"",
+  "last_modified": "Thu, 29 Oct 2026 20:06:08 GMT",
+  "length": "39252813",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/8368/460227855_sanford-usd-medical-center_standardcharges.csv": {
+  "etag": "0x8DEA4A8DD2657F7",
+  "last_modified": "Mon, 27 Apr 2026 22:03:50 GMT",
+  "length": "1007368312",
+  "seen": null
  }
 }
