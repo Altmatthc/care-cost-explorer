@@ -1,0 +1,30 @@
+{
+ "ccn-090004": {
+  "name": "Medstar Georgetown University Hospital",
+  "status": "ok",
+  "detail": "",
+  "rows": 7233,
+  "source_url": "https://www.medstarhealth.org/-/media/project/mho/medstar/billing-and-insurance/2026/522218584_medstar_georgetown_university_hospital_standardcharges.csv",
+  "last_attempt": "2026-12-06",
+  "last_success": "2026-12-06",
+  "last_verified": "2026-12-06",
+  "attempts": 1,
+  "consecutive_failures": 0,
+  "rule_applies": true,
+  "catalogued": 5392
+ },
+ "ccn-090011": {
+  "name": "Medstar Washington Hospital Center",
+  "status": "no_file",
+  "detail": "nothing published at whhs.com/cms-hpt.txt",
+  "rows": 0,
+  "source_url": null,
+  "last_attempt": "2026-12-06",
+  "last_success": null,
+  "last_verified": null,
+  "attempts": 1,
+  "consecutive_failures": 1,
+  "rule_applies": true,
+  "catalogued": 0
+ }
+}

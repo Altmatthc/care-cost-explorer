@@ -1229,5 +1229,17 @@
    "995",
    "996"
   ]
+ },
+ "dc": {
+  "file": "dc.json",
+  "updated": "2026-12-06",
+  "hospitals": 1,
+  "procedures": 38,
+  "states": [
+   "DC"
+  ],
+  "zip3": [
+   "200"
+  ]
  }
 }
