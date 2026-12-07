@@ -10978,5 +10978,53 @@
   "last_modified": "Mon, 27 Apr 2026 22:03:50 GMT",
   "length": "1007368312",
   "seen": null
+ },
+ "https://altru.org/documents/450310462altru-hospitalstandardcharges.csv": {
+  "etag": null,
+  "last_modified": null,
+  "length": "43220776",
+  "seen": null
+ },
+ "https://www.chistalexiushealth.org/content/dam/stalexiushealthorg/documents/financial/price-transparency-standard-charges/450226711-1306832654_st-alexius-medical-center_standardcharges.json": {
+  "etag": "\"46b9778-65f62c4b69e00-gzip\"",
+  "last_modified": "Tue, 03 Nov 2026 17:41:12 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.chistalexiushealth.org/content/dam/stalexiushealthorg/documents/financial/price-transparency-standard-charges/450227752-1982674560_garrison-memorial-hospital_standardcharges.json": {
+  "etag": "\"4aee238-65f62c5216dc0-gzip\"",
+  "last_modified": "Tue, 03 Nov 2026 17:41:19 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.chistalexiushealth.org/content/dam/stalexiushealthorg/documents/financial/price-transparency-standard-charges/450227311-1205807013_carrington-health-center_standardcharges.json": {
+  "etag": "\"16a85bc-65f62c4d52280-gzip\"",
+  "last_modified": "Tue, 03 Nov 2026 17:41:14 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.essentiahealth.org/standard-charges/2026/261175213_Essentia-Fargo_standardcharges.csv": {
+  "etag": "0x8DEDE1F3C55D832",
+  "last_modified": "Fri, 10 Jul 2026 01:04:47 GMT",
+  "length": "289999069",
+  "seen": null
+ },
+ "https://c0646bfd-6d8a-4859-b3e4-deaab1755134.usrfiles.com/ugd/c0646b_29458d89e0d74059b9cc73adf6458d9c.json": {
+  "etag": "\"52e12418f6a663ca95d5e11e2120df52\"",
+  "last_modified": "Wed, 03 Jun 2026 23:06:56 GMT",
+  "length": "8714542",
+  "seen": null
+ },
+ "https://oakeshospital.com/450231675-1598848517_oakes-community-hospital_standardcharges.json": {
+  "etag": "W/\"b84f2d-6a2c06f3-0;;;\"",
+  "last_modified": "Fri, 12 Jun 2026 13:17:39 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://hospitalpricetransparencyfiles.com/christian-unity-hospital-corporation/450310159_Christian-Unity-Hospital-Corporation_standardcharges.csv": {
+  "etag": "\"87e6a7582975ebf694f97b8101d9b4ba\"",
+  "last_modified": "Tue, 28 Jul 2026 18:21:29 GMT",
+  "length": "1970980",
+  "seen": null
  }
 }
