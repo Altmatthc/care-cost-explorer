@@ -1216,5 +1216,18 @@
    "586",
    "588"
   ]
+ },
+ "ak": {
+  "file": "ak.json",
+  "updated": "2026-12-06",
+  "hospitals": 5,
+  "procedures": 58,
+  "states": [
+   "AK"
+  ],
+  "zip3": [
+   "995",
+   "996"
+  ]
  }
 }

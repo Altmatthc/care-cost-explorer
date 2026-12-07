@@ -11026,5 +11026,35 @@
   "last_modified": "Tue, 28 Jul 2026 18:21:29 GMT",
   "length": "1970980",
   "seen": null
+ },
+ "https://pricetransparency.providence.org/alaska/live/830412123_providence-valdez-medical-center_standardcharges.json": {
+  "etag": "W/\"a0cd74ddaac3dc1:0\"",
+  "last_modified": "Fri, 03 Apr 2026 20:45:54 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://pricetransparency.providence.org/alaska/live/611442487_providence-seward-hospital_standardcharges.json": {
+  "etag": "W/\"7e8b8b207d6add1:0\"",
+  "last_modified": "Mon, 02 Nov 2026 03:49:14 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://pricetransparency.providence.org/alaska/live/911784793_providence-kodiak-island-medical-center_standardcharges.json": {
+  "etag": "W/\"afd8892abc3dc1:0\"",
+  "last_modified": "Fri, 03 Apr 2026 20:46:56 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://www.matsuregional.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/721563402_mat-su-regional-medical-center_standardcharges.csv": {
+  "etag": "\"d834ca07577dd1:0\"",
+  "last_modified": "Wed, 18 Nov 2026 15:58:17 GMT",
+  "length": "269452892",
+  "seen": null
+ },
+ "https://mdsave-system.s3.amazonaws.com/master/temp/TransparencyMandate/maniilaq_2025_chargemaster.csv": {
+  "etag": "\"3724b44228498fa09483d6c8e2e067dc\"",
+  "last_modified": "Wed, 21 May 2025 17:15:33 GMT",
+  "length": "388509",
+  "seen": null
  }
 }
