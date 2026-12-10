@@ -1160,7 +1160,8 @@
   "zip3": [
    "598",
    "599"
-  ]
+  ],
+  "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-mt"
  },
  "ri": {
   "file": "ri.json",
