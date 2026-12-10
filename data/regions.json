@@ -1100,7 +1100,8 @@
    "265",
    "266",
    "267"
-  ]
+  ],
+  "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-wv"
  },
  "hi": {
   "file": "hi.json",
