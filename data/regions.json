@@ -1200,7 +1200,8 @@
   "zip3": [
    "570",
    "571"
-  ]
+  ],
+  "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-sd"
  },
  "nd": {
   "file": "nd.json",
