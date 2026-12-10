@@ -1145,7 +1145,8 @@
    "044",
    "047",
    "049"
-  ]
+  ],
+  "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-me"
  },
  "mt": {
   "file": "mt.json",
