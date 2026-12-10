@@ -1128,7 +1128,8 @@
   "zip3": [
    "030",
    "037"
-  ]
+  ],
+  "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-nh"
  },
  "me": {
   "file": "me.json",
