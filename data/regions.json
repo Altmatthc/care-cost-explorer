@@ -1081,7 +1081,8 @@
    "835",
    "836",
    "837"
-  ]
+  ],
+  "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-id"
  },
  "wv": {
   "file": "wv.json",
