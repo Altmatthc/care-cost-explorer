@@ -1186,7 +1186,8 @@
    "197",
    "198",
    "199"
-  ]
+  ],
+  "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-de"
  },
  "sd": {
   "file": "sd.json",
