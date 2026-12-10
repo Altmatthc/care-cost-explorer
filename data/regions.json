@@ -1240,7 +1240,8 @@
   ],
   "zip3": [
    "200"
-  ]
+  ],
+  "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-dc"
  },
  "vt": {
   "file": "vt.json",
