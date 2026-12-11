@@ -172,6 +172,22 @@
      colour: this is "lowest published price", not a recommendation. */
   .map-hosp .mh-table tbody tr:first-child td{background:var(--teal-soft);font-weight:600;}
   .map-hosp .mh-caveat{border-top:1px solid var(--line);padding-top:10px;}
+  /* ---- Cash-or-insurance verdict ---- */
+  .rt-verdict{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px 18px;margin:14px 0;}
+  .rt-verdict:empty{display:none;}
+  .rt-verdict .rv-head{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);}
+  .rt-verdict .rv-answer{font-size:19px;font-weight:600;margin-top:6px;line-height:1.35;}
+  .rt-verdict .rv-answer .rv-hi{color:var(--teal-dark);}
+  .rt-verdict .rv-sub{font-size:13px;color:var(--muted);margin-top:8px;}
+  .rt-verdict .rv-split{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px;}
+  .rt-verdict .rv-stat{min-width:120px;}
+  .rt-verdict .rv-k{font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);}
+  .rt-verdict .rv-v{font-family:'IBM Plex Mono',monospace;font-size:16px;margin-top:2px;}
+  .rt-verdict .rv-warn{font-size:12.5px;margin-top:12px;padding:10px 12px;border-radius:6px;
+    background:#fff8e1;border:1px solid #e6cf8b;color:var(--ink);}
+  .rt-verdict .rv-warn b{font-weight:600;}
+  .cmp-chart .bar.cash{fill:#8d6e63;opacity:.9;}
+  .cmp-chart .refline{stroke:#8d6e63;stroke-width:1.4;stroke-dasharray:4 3;}
   @media(max-width:640px){
     .map-wrap{padding:6px;}
     .map-panel .mp-grid{grid-template-columns:repeat(auto-fit,minmax(100px,1fr));}
@@ -397,6 +413,7 @@
       <li><a href="#insurers" data-nav="insurers">Compare insurers</a></li>
       <li><a href="#compare"  data-nav="compare">Compare states</a></li>
       <li><a href="#map"      data-nav="map">US map</a></li>
+      <li><a href="#route"    data-nav="route">Cash or insurance</a></li>
       <li><a href="#movers"   data-nav="movers">Price moves</a></li>
     </ul></nav>
   </header>
@@ -562,6 +579,7 @@
       <button class="general-btn" id="insurersBtn" style="margin-top:8px;">COMPARE INSURERS &rarr;</button>
       <button class="general-btn" id="compareBtn" style="margin-top:8px;">COMPARE STATES &rarr;</button>
       <button class="general-btn" id="mapBtn" style="margin-top:8px;">SEE THE US MAP &rarr;</button>
+      <button class="general-btn" id="routeBtn" style="margin-top:8px;">CASH OR INSURANCE &mdash; WHICH IS CHEAPER? &rarr;</button>
       <button class="general-btn" id="moversBtn" style="margin-top:8px;">PRICE MOVERS &amp; TRENDS &rarr;</button>
     </div>
 
@@ -721,6 +739,31 @@
       <div class="map-panel" id="mapPanel"></div>
       <div class="map-hosp" id="mapHospitals"></div>
       <div class="cmp-foot" id="mapFoot"></div>
+    </div>
+
+    <!-- SCREEN 2g: cheapest route — cash or which carrier -->
+    <div class="screen" id="screen-route">
+      <div class="step-title">Cash or insurance — which is cheaper?</div>
+      <div class="step-sub">Hospitals publish a cash price and their negotiated
+        rate for each plan, but never side by side. For one procedure this
+        compares them at the same hospital, so a carrier can't look cheap just
+        by appearing at cheap hospitals. The answer is often not the one people
+        expect.</div>
+      <div class="field-row">
+        <div class="field" style="max-width:320px;">
+          <label for="rtProc">Procedure</label>
+          <select id="rtProc"></select>
+        </div>
+        <div class="field" style="max-width:260px;">
+          <label for="rtScope">Where</label>
+          <select id="rtScope"></select>
+        </div>
+      </div>
+      <div class="rt-verdict" id="rtVerdict"></div>
+      <div class="cmp-chart" id="rtChart"></div>
+      <div class="cmp-scroll-hint">← scroll chart sideways →</div>
+      <div class="cmp-table-wrap"><table class="cmp-table" id="rtTable"></table></div>
+      <div class="cmp-foot" id="rtFoot"></div>
     </div>
 
     <!-- SCREEN 2e: price movers / trends -->
@@ -1221,13 +1264,14 @@ let state = { region:null, procedureId:null, payerId:'cash', zip:null, zipLat:nu
 const SCREEN_NAV = {
   'screen-body':'find', 'screen-procedure':'find', 'screen-results':'find', 'screen-code':'find',
   'screen-drugs':'drugs', 'screen-insurers':'insurers', 'screen-compare':'compare',
-  'screen-map':'map', 'screen-movers':'movers',
+  'screen-map':'map', 'screen-route':'route', 'screen-movers':'movers',
 };
 // Every screen has a hash; the whole find flow shares #find and we remember
 // which step was open so "Find a price" returns you to it.
 const SCREEN_HASH = { 'screen-body':'find', 'screen-procedure':'find', 'screen-results':'find', 'screen-code':'find',
                       'screen-drugs':'drugs', 'screen-insurers':'insurers',
-                      'screen-compare':'compare', 'screen-map':'map', 'screen-movers':'movers' };
+                      'screen-compare':'compare', 'screen-map':'map',
+                      'screen-route':'route', 'screen-movers':'movers' };
 let FIND_SCREEN = 'screen-body';
 let ROUTING = false;   // true while applying a hash, so showScreen doesn't write it back
 
@@ -1257,7 +1301,7 @@ function showScreen(id){
 // button does its own loading, so routing just presses the button.
 function routeHash(){
   const h = (location.hash || '#find').slice(1);
-  const btn = { drugs:'drugsBtn', insurers:'insurersBtn', compare:'compareBtn', map:'mapBtn', movers:'moversBtn' }[h];
+  const btn = { drugs:'drugsBtn', insurers:'insurersBtn', compare:'compareBtn', map:'mapBtn', route:'routeBtn', movers:'moversBtn' }[h];
   ROUTING = true;
   try{
     if(btn){ const b = document.getElementById(btn); if(b) b.click(); }
@@ -2022,6 +2066,259 @@ async function renderMapHospitals(){
   host.appendChild(act);
 }
 
+// ---- Cash-or-insurance ("cheapest route") view ----
+// Answers one question: for this procedure, is it cheaper to pay cash or to
+// use a plan — and which plan. Computed LIKE-FOR-LIKE at the same hospital:
+// comparing a carrier's national median against the cash median would let a
+// carrier look cheap merely by being present at cheaper hospitals. Needs
+// hospital-level data, so it reuses loadMapDetail()'s per-region cache.
+const RT_MIN_PAIRS = 20;     // below this a carrier's ratio is not reportable
+// Medicare/Medicaid/TRICARE rates are SET by statute, not negotiated, and you
+// cannot choose them — "cheapest is usually Medicaid" is true and useless. They
+// are kept in the table as a reference row but excluded from the headline
+// verdict, which must name something a reader could actually act on.
+const RT_NOT_CHOOSABLE = new Set(['medicare', 'medical', 'medicaid', 'tricare']);
+// "Every state" cannot mean all 52: that is a ~44 MB download. These are a
+// handful of the largest states by published-hospital count, kept small on
+// purpose — five is already ~14 MB. The footnote says exactly what was
+// sampled rather than implying national coverage.
+const RT_SAMPLE = ['ca','tx','fl','ny','oh'];
+let RT_TOKEN = null;         // guards against a slow load overwriting a newer one
+
+function routeStats(details, procId){
+  // details: array of per-region detail objects.
+  const ratios = {};         // carrier -> [rate/cash at same hospital]
+  const rates = {};          // carrier -> [absolute rates]
+  const cash = [];
+  let hospBoth = 0, cashBest = 0;
+  details.forEach(d => {
+    const byHosp = (d.prices || {})[procId] || {};
+    Object.values(byHosp).forEach(rec => {
+      const c = rec.cash;
+      const payers = Object.fromEntries(
+        Object.entries(rec.payers || {}).filter(([, v]) => v != null));
+      if(c != null) cash.push(c);
+      Object.entries(payers).forEach(([fam, v]) => {
+        (rates[fam] = rates[fam] || []).push(v);
+      });
+      if(c == null || !Object.keys(payers).length) return;
+      hospBoth++;
+      const bestCarrier = Math.min(...Object.values(payers));
+      if(c <= bestCarrier) cashBest++;
+      Object.entries(payers).forEach(([fam, v]) => {
+        (ratios[fam] = ratios[fam] || []).push(v / c);
+      });
+    });
+  });
+  const rows = Object.keys(ratios).map(fam => ({
+    fam,
+    pairs: ratios[fam].length,
+    ratio: median(ratios[fam]),
+    rate: median(rates[fam] || []),
+    n: (rates[fam] || []).length,
+  })).filter(r => r.pairs >= RT_MIN_PAIRS).sort((a, b) => a.ratio - b.ratio);
+  return { rows, cashMedian: median(cash), cashN: cash.length, hospBoth, cashBest };
+}
+
+function median(arr){
+  if(!arr || !arr.length) return null;
+  const s = [...arr].sort((a, b) => a - b);
+  const m = s.length >> 1;
+  return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
+}
+
+async function renderRoute(){
+  const procId = document.getElementById('rtProc').value;
+  const scope = document.getElementById('rtScope').value;
+  const verdict = document.getElementById('rtVerdict');
+  const chart = document.getElementById('rtChart');
+  const table = document.getElementById('rtTable');
+  const foot = document.getElementById('rtFoot');
+  verdict.textContent = '';
+  chart.textContent = '';
+  table.innerHTML = '';
+  foot.textContent = '';
+
+  const busy = document.createElement('div');
+  busy.className = 'rv-sub';
+  busy.textContent = 'Comparing published prices…';
+  verdict.appendChild(busy);
+
+  // One state, or a national sample. Loading all 52 regions would be ~44 MB,
+  // so "every state" uses the largest states as a representative sample and
+  // says so rather than quietly implying full coverage.
+  const codes = scope === 'all' ? RT_SAMPLE : [scope];
+  const want = procId + '|' + scope;
+  RT_TOKEN = want;
+  const details = (await Promise.all(codes.map(c => loadMapDetail(c)))).filter(Boolean);
+  if(RT_TOKEN !== want) return;    // the user changed selection mid-load
+
+  const st = routeStats(details, procId);
+  verdict.textContent = '';
+  const procName = procById[procId] ? procById[procId].name : procId;
+  const where = scope === 'all' ? `${details.length} large states` : regionLabel(scope);
+
+  if(!st.rows.length || st.cashMedian == null){
+    const d = document.createElement('div');
+    d.className = 'rv-sub';
+    d.textContent = `Not enough published prices for ${procName} in ${where} to compare ` +
+      `cash against plan rates.`;
+    verdict.appendChild(d);
+    return;
+  }
+
+  const best = st.rows.find(r => !RT_NOT_CHOOSABLE.has(r.fam)) || st.rows[0];
+  const cheaperThanCash = st.rows.filter(r => r.ratio < 1);
+  const dearerThanCash = st.rows.filter(r => r.ratio >= 1);
+  const cashWinsPct = st.hospBoth ? Math.round(100 * st.cashBest / st.hospBoth) : 0;
+  const govRows = st.rows.filter(r => RT_NOT_CHOOSABLE.has(r.fam) && r.ratio < 1);
+
+  const head = document.createElement('div');
+  head.className = 'rv-head';
+  head.textContent = `${procName} · ${where}`;
+  verdict.appendChild(head);
+
+  const ans = document.createElement('div');
+  ans.className = 'rv-answer';
+  if(best.ratio < 1){
+    ans.appendChild(document.createTextNode('Of the plans you can choose, '));
+    const hi = document.createElement('span');
+    hi.className = 'rv-hi';
+    hi.textContent = carrierLabel(best.fam);
+    ans.appendChild(hi);
+    ans.appendChild(document.createTextNode(
+      ` is usually cheapest — typically ${Math.round((1 - best.ratio) * 100)}% below ` +
+      `the cash price at the same hospital.`));
+  } else {
+    ans.appendChild(document.createTextNode('Paying '));
+    const hi = document.createElement('span');
+    hi.className = 'rv-hi';
+    hi.textContent = 'cash';
+    ans.appendChild(hi);
+    ans.appendChild(document.createTextNode(
+      ' is usually cheapest — every plan we can measure negotiated a higher rate.'));
+  }
+  verdict.appendChild(ans);
+
+  const sub = document.createElement('div');
+  sub.className = 'rv-sub';
+  let subText =
+    `Typical rates: ${cheaperThanCash.length} of ${st.rows.length} plans sit below the cash ` +
+    `price, ${dearerThanCash.length} above it. Hospital by hospital it is not unanimous — ` +
+    `at ${cashWinsPct}% of the ${st.hospBoth.toLocaleString()} hospitals publishing both, ` +
+    `cash still beats every plan listed there, which is why it is worth asking.`;
+  if(govRows.length){
+    subText += ` ${govRows.map(r => carrierLabel(r.fam)).join(' and ')} pay less still, but ` +
+      `those rates are set by law and you cannot opt into them.`;
+  }
+  sub.textContent = subText;
+  verdict.appendChild(sub);
+
+  const split = document.createElement('div');
+  split.className = 'rv-split';
+  [['Cash median', fmtUsd(st.cashMedian)],
+   [`${carrierLabel(best.fam)} median`, fmtUsd(best.rate)],
+   ['Hospitals compared', st.hospBoth.toLocaleString()],
+  ].forEach(([k, v]) => {
+    const cell = document.createElement('div');
+    cell.className = 'rv-stat';
+    const kk = document.createElement('div');
+    kk.className = 'rv-k';
+    kk.textContent = k;
+    const vv = document.createElement('div');
+    vv.className = 'rv-v';
+    vv.textContent = v;
+    cell.appendChild(kk);
+    cell.appendChild(vv);
+    split.appendChild(cell);
+  });
+  verdict.appendChild(split);
+
+  const warn = document.createElement('div');
+  warn.className = 'rv-warn';
+  const wb = document.createElement('b');
+  wb.textContent = 'A negotiated rate is not what you pay. ';
+  warn.appendChild(wb);
+  warn.appendChild(document.createTextNode(
+    'It is what the hospital bills your plan. Your share depends on your deductible, ' +
+    'copay and coinsurance, so a low negotiated rate can still cost you more out of ' +
+    'pocket than the cash price — and paying cash usually does NOT count toward your ' +
+    'deductible. Use this to see which plans negotiate well, and when the cash price ' +
+    'is worth asking about.'));
+  verdict.appendChild(warn);
+
+  renderRouteChart(chart, st, procId);
+
+  renderTable(table, [
+    { key:'label', label:'How you pay' },
+    { key:'rate',  label:'Median price', num:true, fmt: r => fmtUsd(r.rate) },
+    // Sort on this, not on the median: the two can disagree (a carrier present
+    // at pricier hospitals can show a higher median yet a bigger discount at
+    // each one), and a table whose order contradicts its own numbers reads
+    // like a bug.
+    { key:'pct',   label:'vs cash at same hospital', num:true,
+      fmt: r => r.ratio == null ? 'reference'
+        : (r.ratio < 1 ? `${Math.round((1 - r.ratio) * 100)}% less`
+                       : `${Math.round((r.ratio - 1) * 100)}% more`) },
+    { key:'kind',  label:'Can you choose it?' },
+    { key:'n',     label:'Price points', num:true },
+  ], [
+    { label:'Cash / self-pay', rate: st.cashMedian, ratio: null, pct: 0,
+      kind:'yes — ask the hospital', n: st.cashN },
+    ...st.rows.map(r => ({ label: carrierLabel(r.fam), rate: r.rate, ratio: r.ratio,
+                           pct: r.ratio, n: r.pairs,
+                           kind: RT_NOT_CHOOSABLE.has(r.fam) ? 'no — set by law' : 'yes — a plan' })),
+  ], 'pct', false, r => r.ratio == null ? 'you' : '');
+
+  const whyMixed = `A plan can show a higher median price yet a bigger discount: ` +
+    `that happens when it is offered mainly at hospitals whose prices are above ` +
+    `average. The "vs cash" column is the like-for-like figure — it compares each ` +
+    `plan's rate with the cash price at the very same hospital — so the table is ` +
+    `sorted on that, not on the median.`;
+  foot.textContent = (scope === 'all'
+    ? `Sampled across ${details.length} of the largest states (loading all 52 would be a ` +
+      `44 MB download). Pick a single state for an exact answer there. `
+    : `Every hospital in ${where} that published both a cash price and a plan rate for ` +
+      `this procedure. `) + whyMixed;
+}
+
+function renderRouteChart(el, st, procId){
+  el.textContent = '';
+  const rows = [{ fam:'cash', label:'Cash / self-pay', rate: st.cashMedian, isCash:true },
+                ...st.rows.map(r => ({ fam:r.fam, label:carrierLabel(r.fam), rate:r.rate }))]
+               .filter(r => r.rate != null)
+               .sort((a, b) => a.rate - b.rate);
+  if(rows.length < 2) return;
+  // Carrier labels here are long ("Blue Cross (Anthem, FL Blue…)" is 29 chars),
+  // so the left gutter must fit the widest or it clips off the viewBox.
+  // MEASURED in the browser at 11px IBM Plex Mono: 6.59px per char. Using a
+  // 6.1 estimate clipped that exact label, so this carries real headroom.
+  const longest = Math.max(...rows.map(r => r.label.length));
+  const labelW = Math.min(300, Math.max(170, Math.ceil(longest * 6.8) + 16));
+  const W = 720, pad = 10, rightW = 120;
+  const rowH = rows.length > 15 ? 18 : 24;
+  const H = pad * 2 + rows.length * rowH + 20;
+  const maxV = Math.max(...rows.map(r => r.rate));
+  const x = v => labelW + (v / maxV) * (W - labelW - rightW);
+  const svg = svgEl('svg', { viewBox:`0 0 ${W} ${H}`, width:W, height:H, role:'img',
+    'aria-label':'Median price by how you pay, cash compared with each plan' });
+  rows.forEach((r, i) => {
+    const y = pad + i * rowH;
+    svg.appendChild(svgEl('text', { x: labelW - 8, y: y + 15, 'text-anchor':'end', class:'lbl' }, r.label));
+    svg.appendChild(svgEl('rect', { x:x(0), y:y + 4, width:Math.max(1, x(r.rate) - x(0)),
+                                    height:rowH - 9, rx:2, class:'bar' + (r.isCash ? ' cash' : '') }));
+    svg.appendChild(svgEl('text', { x:x(r.rate) + 6, y:y + 15, class:'lbl' }, fmtUsd(r.rate)));
+  });
+  // Cash as the yardstick, per the site's convention everywhere else. Labelled
+  // inline: an unlabelled reference line is guesswork for the reader.
+  if(st.cashMedian != null){
+    svg.appendChild(svgEl('line', { x1:x(st.cashMedian), x2:x(st.cashMedian), y1:pad,
+                                    y2:H - 18, class:'refline' }));
+  }
+  svg.appendChild(svgEl('text', { x:labelW, y:H - 4, class:'lbl muted' },
+    `bar = median published price · brown bar and dashed line = cash price (${fmtUsd(st.cashMedian)})`));
+  el.appendChild(svg);
+}
 function renderMapPanel(){
   const el = document.getElementById('mapPanel');
   el.textContent = '';
@@ -2219,6 +2516,50 @@ document.getElementById('mapBtn').addEventListener('click', async () => {
   if(MAP_SEL) renderMapHospitals(); else document.getElementById('mapHospitals').textContent = '';
   showScreen('screen-map');
 });
+document.getElementById('routeBtn').addEventListener('click', async () => {
+  if(!MANIFEST) await loadManifest();
+  const c = await loadCompare();
+  const verdict = document.getElementById('rtVerdict');
+  if(!c || !Object.keys(c.regions || {}).length){
+    verdict.textContent = '';
+    const d = document.createElement('div');
+    d.className = 'rv-sub';
+    d.textContent = 'No published data yet.';
+    verdict.appendChild(d);
+    showScreen('screen-route');
+    return;
+  }
+  const procSel = document.getElementById('rtProc');
+  if(!procSel.length){
+    const procIds = [...new Set(Object.values(c.regions).flatMap(r => Object.keys(r.procedures)))];
+    fillProcSelect(procSel, procIds);
+  }
+  const scopeSel = document.getElementById('rtScope');
+  if(!scopeSel.length){
+    // Default to ONE state, not the multi-state sample: the sample is several
+    // MB and should be an explicit choice, not what a first visit downloads.
+    const codes = Object.keys(c.regions).filter(x => x !== 'san-diego')
+      .sort((a, b) => regionLabel(a).localeCompare(regionLabel(b)));
+    codes.forEach(code => {
+      const o = document.createElement('option');
+      o.value = code;
+      o.textContent = regionLabel(code);
+      scopeSel.appendChild(o);
+    });
+    const all = document.createElement('option');
+    all.value = 'all';
+    all.textContent = `Several large states (bigger download)`;
+    scopeSel.appendChild(all);
+    // Prefer the user's own state when a ZIP has been entered.
+    const mine = state.zipState ? String(state.zipState).toLowerCase() : null;
+    scopeSel.value = (mine && c.regions[mine]) ? mine : 'fl';
+    if(!scopeSel.value) scopeSel.value = codes[0];
+  }
+  showScreen('screen-route');
+  renderRoute();
+});
+document.getElementById('rtProc').addEventListener('change', renderRoute);
+document.getElementById('rtScope').addEventListener('change', renderRoute);
 document.getElementById('mapProc').addEventListener('change', () => { renderUsMap(); renderMapPanel(); renderMapHospitals(); });
 document.getElementById('mapMetric').addEventListener('change', () => { renderUsMap(); renderMapPanel(); });
 document.getElementById('backFromCompare').addEventListener('click',
@@ -2339,10 +2680,15 @@ document.getElementById('backFromMovers').addEventListener('click',
 // A "carrier" is a payer family as normalised by merge_shards; the figure is
 // each hospital's lowest published rate for that family.
 // ---------------------------------------------------------------------------
+// Payer-family labels for cross-state views. These must NOT name a
+// state-specific brand: the same family key appears in every state, so
+// "Medi-Cal" (California) rendered on a Florida page is simply wrong, and
+// "FL Blue" is wrong everywhere outside Florida. Name the family, not the
+// local trading name.
 const CARRIER_LABELS = {
-  aetna:"Aetna", anthem:"Blue Cross (Anthem, FL Blue…)", blueshield:"Blue Shield",
+  aetna:"Aetna", anthem:"Blue Cross / Blue Shield", blueshield:"Blue Shield",
   cigna:"Cigna", healthnet:"Health Net", uhc:"UnitedHealthcare", kaiser:"Kaiser Permanente",
-  medicare:"Medicare", medical:"Medicaid (Medi-Cal…)", molina:"Molina Healthcare",
+  medicare:"Medicare", medical:"Medicaid", molina:"Molina Healthcare",
   scan:"SCAN Health Plan", tricare:"TRICARE", centivo:"Centivo", alignment:"Alignment Health",
   oscar:"Oscar Health", brandnew:"Brand New Day",
 };
