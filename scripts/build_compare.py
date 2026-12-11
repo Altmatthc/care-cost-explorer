@@ -72,14 +72,22 @@ def insurer_summary(prices: dict, hid_region: dict | None = None) -> dict:
 
     procs:  proc -> {cash: {n, median}, payers: {family: {n, median, p25, p75}}}
             (a family is listed only where >= MIN_N hospitals publish a rate)
-    payers: family -> {hospitals, procs, cheapest_in, pairs, ratio[, states]}
+    payers: family -> {hospitals, procs, cheapest_in, pairs, ratio[, states],
+                       beaten, comparable, beaten_pct}
             ratio = median over (hospital, procedure) pairs of
                     negotiated rate / that same hospital's cash price,
             so it compares like with like rather than two different hospital sets.
+            beaten/comparable/beaten_pct = how often the hospital's own CASH
+            price undercuts this carrier's negotiated rate, over the pairs where
+            both numbers exist. Uses the same >1.02 noise threshold as
+            merge_shards' cash_wins flag, so the aggregate agrees with the
+            per-hospital badge the site already shows.
     """
     procs: dict[str, dict] = {}
     ratios: dict[str, list] = defaultdict(list)
     hosps: dict[str, set] = defaultdict(set)
+    beaten: dict[str, int] = defaultdict(int)
+    comparable: dict[str, int] = defaultdict(int)
     for proc, byh in prices.items():
         cash = sorted(r["cash"] for r in byh.values() if r.get("cash"))
         per: dict[str, list] = defaultdict(list)
@@ -91,6 +99,9 @@ def insurer_summary(prices: dict, hid_region: dict | None = None) -> dict:
                 hosps[fam].add(hid)
                 if r.get("cash"):
                     ratios[fam].append(rate / r["cash"])
+                    comparable[fam] += 1
+                    if rate > r["cash"] * 1.02:
+                        beaten[fam] += 1
         entry = {"payers": {f: payer_stats(v) for f, v in per.items() if len(v) >= MIN_N}}
         if len(cash) >= MIN_N:
             entry["cash"] = {"n": len(cash), "median": round(statistics.median(cash))}
@@ -103,9 +114,14 @@ def insurer_summary(prices: dict, hid_region: dict | None = None) -> dict:
                        if procs[p]["payers"][fam]["median"]
                        <= min(x["median"] for x in procs[p]["payers"].values()))
         rr = ratios[fam]
+        nb, nc = beaten[fam], comparable[fam]
         d = {"hospitals": len(hs), "procs": len(covered), "cheapest_in": cheapest,
              "pairs": len(rr),
-             "ratio": round(statistics.median(rr), 2) if len(rr) >= MIN_N else None}
+             "ratio": round(statistics.median(rr), 2) if len(rr) >= MIN_N else None,
+             "beaten": nb, "comparable": nc,
+             # Reported only on a real sample: a 100%-beaten rate off 3 pairs is
+             # noise, and this figure is used as a headline.
+             "beaten_pct": round(100 * nb / nc) if nc >= 100 else None}
         if hid_region:
             d["states"] = len({hid_region[h] for h in hs if h in hid_region})
         payers[fam] = d
