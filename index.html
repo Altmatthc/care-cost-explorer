@@ -194,6 +194,8 @@
   }
   .cmp-table th.num{text-align:right;}
   .cmp-table tr.you td{background:var(--teal-soft);}
+  /* Rows kept for completeness but too thin to chart or cite. */
+  .cmp-table tr.muted-row td{color:var(--muted);}
   .cmp-table td.up{color:var(--hightag);font-weight:600;}
   .cmp-table td.down{color:var(--lowtag);font-weight:600;}
   .cmp-table a{color:var(--teal-dark);}
@@ -657,6 +659,7 @@
             <option value="overall">Overall ranking — every procedure</option>
             <option value="proc">One procedure</option>
             <option value="carrier">One carrier, state by state</option>
+            <option value="beaten">When cash beats the plan</option>
           </select>
         </div>
         <div class="field" id="insScopeField" style="max-width:240px;">
@@ -2686,7 +2689,7 @@ document.getElementById('backFromMovers').addEventListener('click',
 // "FL Blue" is wrong everywhere outside Florida. Name the family, not the
 // local trading name.
 const CARRIER_LABELS = {
-  aetna:"Aetna", anthem:"Blue Cross / Blue Shield", blueshield:"Blue Shield",
+  aetna:"Aetna", anthem:"Blue Cross (incl. Anthem)", blueshield:"Blue Shield",
   cigna:"Cigna", healthnet:"Health Net", uhc:"UnitedHealthcare", kaiser:"Kaiser Permanente",
   medicare:"Medicare", medical:"Medicaid", molina:"Molina Healthcare",
   scan:"SCAN Health Plan", tricare:"TRICARE", centivo:"Centivo", alignment:"Alignment Health",
@@ -2783,6 +2786,58 @@ async function renderInsurers(){
   if(!data || !data.payers || !Object.keys(data.payers).length){
     chart.innerHTML = `<div class="cmp-empty">No insurer data published for ${esc(insScopeLabel(scope))} yet.</div>`;
     count.textContent = ''; table.innerHTML = ''; return;
+  }
+
+  if(view === 'beaten'){
+    // How often the hospital's OWN cash price undercuts the carrier's
+    // negotiated rate. Not a carrier-quality score: it says the published
+    // cash price is worth asking about, which is the actionable part.
+    // Raising the floor above build_compare's 100: sorting by percentage puts
+    // the SMALLEST samples at the extremes, so a 445-pair regional plan
+    // outranked a 41,661-pair national one — the least reliable number sitting
+    // on top. Carriers below the floor are still listed in the table (flagged
+    // "thin") but never charted or cited.
+    const BEATEN_MIN = 1000;
+    const all = Object.entries(data.payers)
+      .filter(([f, s]) => s.beaten_pct != null)
+      .map(([f, s]) => ({ id: f, carrier: carrierLabel(f), pct: s.beaten_pct,
+                          beaten: s.beaten, comparable: s.comparable,
+                          ratio: s.ratio, states: s.states ?? null,
+                          gov: RT_NOT_CHOOSABLE.has(f) }))
+      .sort((a, b) => b.pct - a.pct);
+    const maxPairs = all.length ? Math.max(...all.map(r => r.comparable)) : 0;
+    const floor = Math.min(BEATEN_MIN, Math.max(150, maxPairs * 0.1));
+    const rows = all.filter(r => r.comparable >= floor);
+    if(!all.length){
+      chart.innerHTML = `<div class="cmp-empty">Not enough hospitals in ` +
+        `${esc(insScopeLabel(scope))} publish both a cash price and a plan rate ` +
+        `for the same procedure yet.</div>`;
+      count.textContent = ''; table.innerHTML = ''; return;
+    }
+    hBars(chart, rows.map(r => ({ label: r.carrier + (r.gov ? ' (set by law)' : ''), value: r.pct,
+                                  text: `${r.pct}% · ${r.beaten.toLocaleString()} of ${r.comparable.toLocaleString()}` })),
+      { aria: 'Share of prices where the cash price beats the plan rate',
+        foot: 'bar = share of published prices where paying cash costs less than the plan\'s rate' });
+    const worst = rows[0] || all[0];
+    count.textContent = `Across ${esc(insScopeLabel(scope))}, the hospital's own cash price ` +
+      `undercuts ${worst.carrier}'s rate ${worst.pct}% of the time ` +
+      `(${worst.beaten.toLocaleString()} of ${worst.comparable.toLocaleString()} published prices). ` +
+      `It is not the usual case for any plan — but hospitals publish both numbers and never ` +
+      `put them side by side, so when the gap favours cash it is worth asking. Paying cash ` +
+      `usually does not count toward your deductible.`;
+    renderTable(table, [
+      { key:'carrier', label:'Carrier' },
+      { key:'pct',     label:'Cash is cheaper', num:true, fmt: r => r.pct + '%' },
+      { key:'beaten',  label:'Prices where cash wins', num:true,
+        fmt: r => `${r.beaten.toLocaleString()} of ${r.comparable.toLocaleString()}` },
+      { key:'ratio',   label:'Typical rate vs cash', num:true,
+        fmt: r => r.ratio == null ? '—' : r.ratio + '×' },
+      { key:'kind',    label:'Rate type' },
+    ], all.map(r => ({ ...r,
+        kind: (r.gov ? 'set by law' : 'negotiated') +
+              (r.comparable < floor ? ' · thin sample' : '') })),
+      'pct', true, r => r.comparable < floor ? 'muted-row' : '');
+    return;
   }
 
   if(view === 'overall'){
