@@ -50,3 +50,10 @@ restricts your right to obtain them directly:
   CCN → hospital-domain/file-URL seed list used only to point discovery at the
   right website. Every file found through it is still verified against the
   hospital's identity before use.
+- `data/us-states-paths.json` — state outline geometry for the map view,
+  extracted from "Blank US Map (states only).svg" by Heitordp on Wikimedia
+  Commons (https://commons.wikimedia.org/wiki/File:Blank_US_Map_(states_only).svg),
+  released under **CC0 1.0 Universal** (public domain dedication). Albers
+  projection, itself derived from US Census Bureau cartographic boundaries.
+  No attribution is required under CC0; it is credited here because knowing
+  the provenance of a map matters.

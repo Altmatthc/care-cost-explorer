@@ -132,6 +132,37 @@
   .cmp-table th{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);cursor:pointer;user-select:none;border-top:none;}
   .cmp-table th.sorted{color:var(--teal-dark);}
   .cmp-table td.num{font-family:'IBM Plex Mono',monospace;text-align:right;}
+  /* ---- Map view ---- */
+  .map-wrap{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:14px 0;}
+  .map-wrap svg{display:block;width:100%;height:auto;}
+  .map-wrap svg .st{stroke:#fff;stroke-width:1;cursor:pointer;transition:opacity .12s;}
+  .map-wrap svg .st:hover{opacity:.72;}
+  .map-wrap svg .st:focus{outline:none;stroke:var(--ink);stroke-width:2.2;}
+  .map-wrap svg .st.sel{stroke:var(--ink);stroke-width:2.2;}
+  /* Thin sample / no data: hatched so a weak number is never a solid colour. */
+  .map-wrap svg .st.thin{fill:url(#mapHatch);}
+  /* No data must never be mistakable for "cheapest". Hue alone is not enough
+     (under deuteranopia or in greyscale a pale teal and a grey match), so this
+     is also clearly LIGHTER than the ramp's palest bucket and carries its own
+     darker outline. */
+  .map-wrap svg .st.nodata{fill:#e8edf0;stroke:#90a4ae;stroke-width:1;}
+  .map-legend{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--muted);margin-top:8px;}
+  .map-legend .sw{display:inline-block;width:22px;height:11px;border:1px solid var(--line);vertical-align:-1px;}
+  .map-panel{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:14px 0;}
+  .map-panel .mp-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;}
+  .map-panel .mp-state{font-weight:600;font-size:16px;}
+  .map-panel .mp-metric{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--muted);}
+  .map-panel .mp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px;margin-top:12px;}
+  .map-panel .mp-cell{border:1px solid var(--line);border-radius:6px;padding:8px 10px;}
+  .map-panel .mp-k{font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);}
+  .map-panel .mp-v{font-family:'IBM Plex Mono',monospace;font-size:15px;margin-top:2px;}
+  .map-panel .mp-note{font-size:12px;color:var(--muted);margin-top:10px;}
+  .map-panel .mp-actions{margin-top:12px;display:flex;gap:10px;flex-wrap:wrap;}
+  .map-hint{font-size:12px;color:var(--muted);margin:2px 0 0;}
+  @media(max-width:640px){
+    .map-wrap{padding:6px;}
+    .map-panel .mp-grid{grid-template-columns:repeat(auto-fit,minmax(100px,1fr));}
+  }
   .cmp-table th.num{text-align:right;}
   .cmp-table tr.you td{background:var(--teal-soft);}
   .cmp-table td.up{color:var(--hightag);font-weight:600;}
@@ -352,6 +383,7 @@
       <li><a href="#drugs"    data-nav="drugs">Drug prices</a></li>
       <li><a href="#insurers" data-nav="insurers">Compare insurers</a></li>
       <li><a href="#compare"  data-nav="compare">Compare states</a></li>
+      <li><a href="#map"      data-nav="map">US map</a></li>
       <li><a href="#movers"   data-nav="movers">Price moves</a></li>
     </ul></nav>
   </header>
@@ -516,6 +548,7 @@
       <button class="general-btn" id="drugsBtn" style="margin-top:8px;">COMPARE DRUG &amp; INFUSION PRICES &rarr;</button>
       <button class="general-btn" id="insurersBtn" style="margin-top:8px;">COMPARE INSURERS &rarr;</button>
       <button class="general-btn" id="compareBtn" style="margin-top:8px;">COMPARE STATES &rarr;</button>
+      <button class="general-btn" id="mapBtn" style="margin-top:8px;">SEE THE US MAP &rarr;</button>
       <button class="general-btn" id="moversBtn" style="margin-top:8px;">PRICE MOVERS &amp; TRENDS &rarr;</button>
     </div>
 
@@ -645,6 +678,35 @@
         marks on the files that exist.</div>
       <div class="cmp-table-wrap"><table class="cmp-table" id="scoreTable"></table></div>
       <div class="cmp-foot" id="cmpFoot"></div>
+    </div>
+
+    <!-- SCREEN 2f: clickable US map -->
+    <div class="screen" id="screen-map">
+      <div class="step-title">The United States, state by state</div>
+      <div class="step-sub">Every state and DC, coloured by what hospitals charge
+        for one procedure. Click a state to see its numbers. Medians come only
+        from hospitals that published a readable price file, and only where at
+        least five did — a thin sample is not a comparable number, so those
+        states are shown as having no published price rather than given a
+        colour that invites comparison.</div>
+      <div class="field-row">
+        <div class="field" style="max-width:320px;">
+          <label for="mapProc">Procedure</label>
+          <select id="mapProc"></select>
+        </div>
+        <div class="field" style="max-width:260px;">
+          <label for="mapMetric">Colour by</label>
+          <select id="mapMetric">
+            <option value="median">Median cash price</option>
+            <option value="readable">% hospitals publishing</option>
+          </select>
+        </div>
+      </div>
+      <div class="map-wrap" id="mapWrap"></div>
+      <div class="map-legend" id="mapLegend"></div>
+      <p class="map-hint">Tip: use Tab and Enter to step through states with a keyboard.</p>
+      <div class="map-panel" id="mapPanel"></div>
+      <div class="cmp-foot" id="mapFoot"></div>
     </div>
 
     <!-- SCREEN 2e: price movers / trends -->
@@ -1144,13 +1206,14 @@ let state = { region:null, procedureId:null, payerId:'cash', zip:null, zipLat:nu
 // Which nav entry each screen belongs to; results/procedure are steps of "find".
 const SCREEN_NAV = {
   'screen-body':'find', 'screen-procedure':'find', 'screen-results':'find', 'screen-code':'find',
-  'screen-drugs':'drugs', 'screen-insurers':'insurers', 'screen-compare':'compare', 'screen-movers':'movers',
+  'screen-drugs':'drugs', 'screen-insurers':'insurers', 'screen-compare':'compare',
+  'screen-map':'map', 'screen-movers':'movers',
 };
 // Every screen has a hash; the whole find flow shares #find and we remember
 // which step was open so "Find a price" returns you to it.
 const SCREEN_HASH = { 'screen-body':'find', 'screen-procedure':'find', 'screen-results':'find', 'screen-code':'find',
                       'screen-drugs':'drugs', 'screen-insurers':'insurers',
-                      'screen-compare':'compare', 'screen-movers':'movers' };
+                      'screen-compare':'compare', 'screen-map':'map', 'screen-movers':'movers' };
 let FIND_SCREEN = 'screen-body';
 let ROUTING = false;   // true while applying a hash, so showScreen doesn't write it back
 
@@ -1180,7 +1243,7 @@ function showScreen(id){
 // button does its own loading, so routing just presses the button.
 function routeHash(){
   const h = (location.hash || '#find').slice(1);
-  const btn = { drugs:'drugsBtn', insurers:'insurersBtn', compare:'compareBtn', movers:'moversBtn' }[h];
+  const btn = { drugs:'drugsBtn', insurers:'insurersBtn', compare:'compareBtn', map:'mapBtn', movers:'moversBtn' }[h];
   ROUTING = true;
   try{
     if(btn){ const b = document.getElementById(btn); if(b) b.click(); }
@@ -1551,6 +1614,270 @@ function renderCompareChart(el, procId, yourState){
   el.appendChild(svg);
 }
 
+// ---- US map view ----
+// Geometry is a CC0 Albers-projection outline set (data/us-states-paths.json,
+// see DATA-LICENSE.md). One path per state keyed by lowercase 2-letter code,
+// which is exactly how regions are keyed, so no crosswalk is needed.
+let USGEO = null;
+let MAP_SEL = null;        // currently selected region code
+const MAP_MIN_N = 5;       // below this a median is not a comparable number
+
+async function loadUsGeo(){
+  if(USGEO) return USGEO;
+  try{
+    const r = await fetch('data/us-states-paths.json');
+    if(!r.ok) return null;
+    USGEO = await r.json();
+    return USGEO;
+  }catch(e){ return null; }
+}
+
+// Sequential teal ramp, light -> dark. Colour-blind safe (single hue) and
+// prints legibly in greyscale. The pale end starts at a visible tint, not
+// near-white: a near-white first bucket is indistinguishable from the
+// no-data grey, which makes the cheapest state look like missing data.
+const MAP_RAMP = ['#b2dfdb','#80cbc4','#4db6ac','#26a69a','#00897b','#00796b','#004d40'];
+
+function mapMetricValue(code, procId, metric){
+  const r = COMPARE && COMPARE.regions ? COMPARE.regions[code] : null;
+  if(!r) return { v:null, n:null, thin:false, nodata:true };
+  if(metric === 'readable'){
+    const c = r.coverage || {};
+    // Coverage is solid for every state, so it is never "thin" — only absent.
+    return { v: (c.readable_pct == null ? null : c.readable_pct), n: c.subject_to_rule ?? null,
+             thin:false, nodata: c.readable_pct == null };
+  }
+  const s = (r.procedures || {})[procId];
+  if(!s) return { v:null, n:null, thin:false, nodata:true };
+  return { v: s.median, n: s.n, thin: (s.n != null && s.n < MAP_MIN_N), nodata:false };
+}
+
+function mapBuckets(values){
+  // Quantile bucketing: with a long right tail (a few very expensive states)
+  // equal-width buckets would put almost everything in bucket 1.
+  const sorted = values.filter(v => v != null).sort((a,b) => a - b);
+  if(!sorted.length) return [];
+  const k = MAP_RAMP.length;
+  const cuts = [];
+  for(let i = 1; i < k; i++) cuts.push(sorted[Math.floor(i * sorted.length / k)]);
+  return cuts;
+}
+
+function mapBucketIndex(v, cuts){
+  if(v == null) return -1;
+  let i = 0;
+  while(i < cuts.length && v >= cuts[i]) i++;
+  return i;
+}
+
+function renderUsMap(){
+  const wrap = document.getElementById('mapWrap');
+  const legend = document.getElementById('mapLegend');
+  if(!USGEO || !COMPARE){ wrap.textContent = ''; return; }
+  const procId = document.getElementById('mapProc').value;
+  const metric = document.getElementById('mapMetric').value;
+  wrap.textContent = '';
+  legend.textContent = '';
+
+  const codes = Object.keys(USGEO.paths);
+  const stats = {};
+  codes.forEach(c => { stats[c] = mapMetricValue(c, procId, metric); });
+  // Only states with a usable (non-thin) number set the colour scale.
+  const cuts = mapBuckets(codes.filter(c => !stats[c].thin && !stats[c].nodata).map(c => stats[c].v));
+
+  const svg = svgEl('svg', { viewBox: USGEO.viewBox, role:'img',
+    'aria-label': metric === 'readable'
+      ? 'Share of hospitals publishing a readable price file, by state'
+      : `Median cash price by state for ${procById[procId] ? procById[procId].name : procId}` });
+
+  // Hatch pattern for thin-sample states.
+  const defs = svgEl('defs');
+  const pat = svgEl('pattern', { id:'mapHatch', width:6, height:6,
+                                 patternUnits:'userSpaceOnUse', patternTransform:'rotate(45)' });
+  pat.appendChild(svgEl('rect', { width:6, height:6, fill:'#f5f5f5' }));
+  pat.appendChild(svgEl('line', { x1:0, y1:0, x2:0, y2:6, stroke:'#bdbdbd', 'stroke-width':2 }));
+  defs.appendChild(pat);
+  svg.appendChild(defs);
+
+  const fmt = v => metric === 'readable' ? fmtPct(v) : fmtUsd(v);
+  const addShape = (code, el) => {
+    const st = stats[code];
+    const bi = (st.thin || st.nodata) ? -1 : mapBucketIndex(st.v, cuts);
+    el.setAttribute('class', 'st' + (st.nodata ? ' nodata' : st.thin ? ' thin' : '') +
+                             (code === MAP_SEL ? ' sel' : ''));
+    if(bi >= 0) el.setAttribute('fill', MAP_RAMP[Math.min(bi, MAP_RAMP.length - 1)]);
+    el.setAttribute('tabindex', '0');
+    el.setAttribute('role', 'button');
+    const label = regionLabel(code);
+    const detail = st.nodata ? 'no published prices for this procedure'
+                 : st.thin ? `under ${MAP_MIN_N} hospitals — not comparable`
+                 : `${fmt(st.v)}${st.n != null ? ` · ${st.n} hospitals` : ''}`;
+    el.setAttribute('aria-label', `${label}: ${detail}`);
+    el.appendChild(svgEl('title', null, `${label} — ${detail}`));
+    el.addEventListener('click', () => selectMapState(code));
+    el.addEventListener('keydown', e => {
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); selectMapState(code); }
+    });
+    svg.appendChild(el);
+  };
+
+  codes.forEach(code => {
+    USGEO.paths[code].forEach(d => addShape(code, svgEl('path', { d })));
+  });
+  // DC's real outline is a few pixels wide; the source ships a circle so it
+  // can actually be seen and clicked.
+  if(USGEO.dc_circle && USGEO.paths.dc){
+    const c = USGEO.dc_circle;
+    addShape('dc', svgEl('circle', { cx:c.cx, cy:c.cy, r:c.r }));
+  }
+  wrap.appendChild(svg);
+
+  // Legend: the price ramp as one group, then the non-values as separate
+  // keys. Only advertise an encoding that is actually on the map — a hatch
+  // key with no hatched state sends the reader looking for something absent.
+  if(cuts.length){
+    const vals = codes.filter(c => !stats[c].thin && !stats[c].nodata).map(c => stats[c].v);
+    const ramp = document.createElement('span');
+    ramp.style.display = 'inline-flex';
+    ramp.style.alignItems = 'center';
+    ramp.style.gap = '4px';
+    const lo = document.createElement('span');
+    lo.textContent = fmt(Math.min(...vals));
+    ramp.appendChild(lo);
+    MAP_RAMP.forEach(col => {
+      const sw = document.createElement('span');
+      sw.className = 'sw';
+      sw.style.background = col;
+      ramp.appendChild(sw);
+    });
+    const hi = document.createElement('span');
+    hi.textContent = fmt(Math.max(...vals));
+    ramp.appendChild(hi);
+    legend.appendChild(ramp);
+  }
+  const anyThin = codes.some(c => stats[c].thin);
+  const anyNo = codes.some(c => stats[c].nodata);
+  const keys = [];
+  if(anyThin) keys.push(['thin', `under ${MAP_MIN_N} hospitals`]);
+  if(anyNo) keys.push(['nodata', 'no published price']);
+  keys.forEach(([cls, text]) => {
+    const g = document.createElement('span');
+    g.style.marginLeft = '6px';
+    const sw = document.createElement('span');
+    sw.className = 'sw';
+    if(cls === 'thin'){
+      sw.style.background = 'repeating-linear-gradient(45deg,#f5f5f5 0 3px,#bdbdbd 3px 5px)';
+    } else {
+      sw.style.background = '#e8edf0';
+      sw.style.borderColor = '#90a4ae';
+    }
+    g.appendChild(sw);
+    g.appendChild(document.createTextNode(' ' + text));
+    legend.appendChild(g);
+  });
+
+  const foot = document.getElementById('mapFoot');
+  foot.textContent = metric === 'readable'
+    ? 'Share of hospitals subject to the federal rule whose price file we could find and read.'
+    : 'Median of the cash/self-pay price at each hospital that published a readable file.';
+}
+
+function selectMapState(code){
+  MAP_SEL = code;
+  renderUsMap();
+  renderMapPanel();
+  const p = document.getElementById('mapPanel');
+  if(p) p.scrollIntoView({ block:'nearest', behavior:'smooth' });
+}
+
+function renderMapPanel(){
+  const el = document.getElementById('mapPanel');
+  el.textContent = '';
+  if(!MAP_SEL){
+    el.className = 'map-panel';
+    const d = document.createElement('div');
+    d.className = 'mp-note';
+    d.textContent = 'Click any state to see its published prices and how many hospitals they came from.';
+    el.appendChild(d);
+    return;
+  }
+  const procId = document.getElementById('mapProc').value;
+  const r = (COMPARE.regions || {})[MAP_SEL] || {};
+  const s = (r.procedures || {})[procId] || {};
+  const c = r.coverage || {};
+  const procName = procById[procId] ? procById[procId].name : procId;
+
+  const head = document.createElement('div');
+  head.className = 'mp-head';
+  const name = document.createElement('div');
+  name.className = 'mp-state';
+  name.textContent = regionLabel(MAP_SEL);
+  const met = document.createElement('div');
+  met.className = 'mp-metric';
+  met.textContent = procName + (r.updated ? ` · data ${r.updated}` : '');
+  head.appendChild(name);
+  head.appendChild(met);
+  el.appendChild(head);
+
+  const grid = document.createElement('div');
+  grid.className = 'mp-grid';
+  const cells = [
+    ['Median cash', s.median == null ? '—' : fmtUsd(s.median)],
+    ['Middle half', (s.p25 == null || s.p75 == null) ? '—' : `${fmtUsd(s.p25)}–${fmtUsd(s.p75)}`],
+    ['Lowest', s.min == null ? '—' : fmtUsd(s.min)],
+    ['Highest', s.max == null ? '—' : fmtUsd(s.max)],
+    ['Hospitals priced', s.n == null ? '—' : String(s.n)],
+    ['Publishing', c.readable_pct == null ? '—' : fmtPct(c.readable_pct)],
+  ];
+  cells.forEach(([k, v]) => {
+    const cell = document.createElement('div');
+    cell.className = 'mp-cell';
+    const kk = document.createElement('div');
+    kk.className = 'mp-k';
+    kk.textContent = k;
+    const vv = document.createElement('div');
+    vv.className = 'mp-v';
+    vv.textContent = v;
+    cell.appendChild(kk);
+    cell.appendChild(vv);
+    grid.appendChild(cell);
+  });
+  el.appendChild(grid);
+
+  const note = document.createElement('div');
+  note.className = 'mp-note';
+  if(s.n == null){
+    note.textContent = `No hospital in ${regionLabel(MAP_SEL)} published a readable price for ${procName}. ` +
+      `${c.ok ?? 0} of ${c.subject_to_rule ?? 0} hospitals there published a file we could read at all.`;
+  } else if(s.n < MAP_MIN_N){
+    note.textContent = `Only ${s.n} hospital${s.n === 1 ? '' : 's'} published this price, so the median ` +
+      `is shown but is not comparable with larger states.`;
+  } else {
+    note.textContent = `From ${s.n} hospitals. ${c.ok ?? 0} of ${c.subject_to_rule ?? 0} hospitals in ` +
+      `${regionLabel(MAP_SEL)} published a readable price file.`;
+  }
+  el.appendChild(note);
+
+  const actions = document.createElement('div');
+  actions.className = 'mp-actions';
+  const cmp = document.createElement('button');
+  cmp.className = 'general-btn';
+  cmp.style.margin = '0';
+  cmp.textContent = 'COMPARE EVERY STATE →';
+  cmp.addEventListener('click', () => {
+    const sel = document.getElementById('cmpProc');
+    location.hash = '#compare';
+    // The compare screen fills its own select on open; set it afterwards.
+    setTimeout(() => {
+      if(sel && [...sel.options].some(o => o.value === procId)){
+        sel.value = procId;
+        renderCompare();
+      }
+    }, 0);
+  });
+  actions.appendChild(cmp);
+  el.appendChild(actions);
+}
 function renderCompare(){
   if(!COMPARE){ return; }
   const procSel = document.getElementById('cmpProc');
@@ -1633,6 +1960,31 @@ document.getElementById('compareBtn').addEventListener('click', async () => {
   showScreen('screen-compare');
 });
 document.getElementById('cmpProc').addEventListener('change', renderCompare);
+document.getElementById('mapBtn').addEventListener('click', async () => {
+  if(!MANIFEST) await loadManifest();
+  const [c, geo] = await Promise.all([loadCompare(), loadUsGeo()]);
+  const wrap = document.getElementById('mapWrap');
+  if(!c || !Object.keys(c.regions || {}).length || !geo){
+    wrap.textContent = '';
+    const d = document.createElement('div');
+    d.className = 'cmp-empty';
+    d.textContent = !geo
+      ? 'The map outline could not be loaded.'
+      : 'No cross-state summary published yet. It appears after the next data refresh.';
+    wrap.appendChild(d);
+    document.getElementById('mapLegend').textContent = '';
+    document.getElementById('mapPanel').textContent = '';
+    showScreen('screen-map');
+    return;
+  }
+  const procIds = [...new Set(Object.values(c.regions).flatMap(r => Object.keys(r.procedures)))];
+  fillProcSelect(document.getElementById('mapProc'), procIds);
+  renderUsMap();
+  renderMapPanel();
+  showScreen('screen-map');
+});
+document.getElementById('mapProc').addEventListener('change', () => { renderUsMap(); renderMapPanel(); });
+document.getElementById('mapMetric').addEventListener('change', () => { renderUsMap(); renderMapPanel(); });
 document.getElementById('backFromCompare').addEventListener('click',
   () => showScreen('screen-body'));
 
