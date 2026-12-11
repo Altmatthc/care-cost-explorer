@@ -1224,7 +1224,8 @@
    "585",
    "586",
    "588"
-  ]
+  ],
+  "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-nd"
  },
  "ak": {
   "file": "ak.json",
