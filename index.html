@@ -159,6 +159,19 @@
   .map-panel .mp-note{font-size:12px;color:var(--muted);margin-top:10px;}
   .map-panel .mp-actions{margin-top:12px;display:flex;gap:10px;flex-wrap:wrap;}
   .map-hint{font-size:12px;color:var(--muted);margin:2px 0 0;}
+  .map-hosp{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:14px 0;}
+  .map-hosp:empty{display:none;}
+  .map-hosp .mh-head{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:10px;}
+  .map-hosp .mh-title{font-weight:600;font-size:15px;}
+  .map-hosp .mh-payer{display:flex;flex-direction:column;gap:3px;min-width:190px;}
+  .map-hosp .mh-payer label{font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);}
+  .map-hosp .mh-payer select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:#fff;}
+  .map-hosp .mh-table{margin-top:4px;}
+  /* Marks the cheapest row so it is findable at a glance. Deliberately the
+     same soft teal used for "your state" elsewhere, NOT a success/badge
+     colour: this is "lowest published price", not a recommendation. */
+  .map-hosp .mh-table tbody tr:first-child td{background:var(--teal-soft);font-weight:600;}
+  .map-hosp .mh-caveat{border-top:1px solid var(--line);padding-top:10px;}
   @media(max-width:640px){
     .map-wrap{padding:6px;}
     .map-panel .mp-grid{grid-template-columns:repeat(auto-fit,minmax(100px,1fr));}
@@ -684,11 +697,11 @@
     <div class="screen" id="screen-map">
       <div class="step-title">The United States, state by state</div>
       <div class="step-sub">Every state and DC, coloured by what hospitals charge
-        for one procedure. Click a state to see its numbers. Medians come only
-        from hospitals that published a readable price file, and only where at
-        least five did — a thin sample is not a comparable number, so those
-        states are shown as having no published price rather than given a
-        colour that invites comparison.</div>
+        for one procedure. Click a state for its numbers and the cheapest
+        hospitals in it. A state median is only shown where at least five
+        hospitals published a readable price — below that the colour is withheld
+        because a thin sample is not comparable, but the individual hospital
+        prices are still listed.</div>
       <div class="field-row">
         <div class="field" style="max-width:320px;">
           <label for="mapProc">Procedure</label>
@@ -706,6 +719,7 @@
       <div class="map-legend" id="mapLegend"></div>
       <p class="map-hint">Tip: use Tab and Enter to step through states with a keyboard.</p>
       <div class="map-panel" id="mapPanel"></div>
+      <div class="map-hosp" id="mapHospitals"></div>
       <div class="cmp-foot" id="mapFoot"></div>
     </div>
 
@@ -1709,7 +1723,7 @@ function renderUsMap(){
     el.setAttribute('tabindex', '0');
     el.setAttribute('role', 'button');
     const label = regionLabel(code);
-    const detail = st.nodata ? 'no published prices for this procedure'
+    const detail = st.nodata ? `no state median — under ${MAP_MIN_N} hospitals published this`
                  : st.thin ? `under ${MAP_MIN_N} hospitals — not comparable`
                  : `${fmt(st.v)}${st.n != null ? ` · ${st.n} hospitals` : ''}`;
     el.setAttribute('aria-label', `${label}: ${detail}`);
@@ -1759,7 +1773,7 @@ function renderUsMap(){
   const anyNo = codes.some(c => stats[c].nodata);
   const keys = [];
   if(anyThin) keys.push(['thin', `under ${MAP_MIN_N} hospitals`]);
-  if(anyNo) keys.push(['nodata', 'no published price']);
+  if(anyNo) keys.push(['nodata', `under ${MAP_MIN_N} hospitals — no state median`]);
   keys.forEach(([cls, text]) => {
     const g = document.createElement('span');
     g.style.marginLeft = '6px';
@@ -1782,12 +1796,230 @@ function renderUsMap(){
     : 'Median of the cash/self-pay price at each hospital that published a readable file.';
 }
 
-function selectMapState(code){
+// Per-region hospital-level detail for the map panel. The map screen itself
+// runs off the small compare.json; this fetches the bigger <region>.json ONLY
+// when a state is actually clicked, and caches it. Deliberately does NOT reuse
+// loadLiveData(): that one mutates the global hospitals/hospitalById/LIVE used
+// by the find flow, rebuilds the payer dropdown and rewrites the banner, so
+// calling it here would hijack a search the user has in progress.
+const MAPDETAIL = {};          // region -> { prices, hosp: {id->{name,city,...}}, updated }
+let MAP_PAYER = 'cash';
+const MAP_TOP_N = 8;
+
+async function loadMapDetail(region){
+  const safe = safeRegion(region);
+  if(!safe) return null;
+  if(MAPDETAIL[safe]) return MAPDETAIL[safe];
+  try{
+    const [pRes, hRes] = await Promise.all([
+      fetch(`data/${safe}.json`),
+      fetch(`data/${safe}-hospitals.json`),
+    ]);
+    if(!pRes.ok || !hRes.ok) return null;
+    const pRaw = await pRes.json();
+    const hRaw = await hRes.json();
+    const hosp = {};
+    (Array.isArray(hRaw) ? hRaw : []).forEach(h => {
+      hosp[h.id] = { name: fixName(h.name), city: h.city || '', address: h.address || '',
+                     phone: h.phone || '', system: h.system || '', hasER: h.hasER,
+                     stars: h.stars };
+    });
+    MAPDETAIL[safe] = { prices: pRaw.prices || {}, hosp, updated: pRaw.updated || '' };
+    return MAPDETAIL[safe];
+  }catch(e){ return null; }
+}
+
+// Payer families actually published for this procedure in this state, so the
+// dropdown never offers a carrier with nothing behind it.
+function mapPayersFor(detail, procId){
+  const byHosp = detail.prices[procId] || {};
+  const fams = new Set();
+  Object.values(byHosp).forEach(rec => {
+    Object.keys(rec.payers || {}).forEach(p => fams.add(p));
+  });
+  return [...fams].sort((a, b) => carrierLabel(a).localeCompare(carrierLabel(b)));
+}
+
+// Cheapest hospitals for one procedure, for the chosen payer. Mirrors
+// livePriceFor's rules: an absent negotiated rate falls back to the cash
+// price (out of network pays cash), and emergency procedures only count
+// hospitals that actually have an emergency department.
+function mapCheapest(detail, procId, payerId){
+  const byHosp = detail.prices[procId] || {};
+  const proc = procById[procId];
+  const emergency = proc && typeof settingOf === 'function' && settingOf(proc) === 'emergency';
+  const rows = [];
+  Object.entries(byHosp).forEach(([hid, rec]) => {
+    const h = detail.hosp[hid];
+    if(!h) return;
+    if(emergency && h.hasER === false) return;
+    const cash = rec.cash != null ? Math.round(rec.cash) : null;
+    let price = cash, basis = 'cash';
+    if(payerId !== 'cash'){
+      const neg = (rec.payers || {})[payerId];
+      if(neg != null){ price = Math.round(neg); basis = 'negotiated'; }
+      else { basis = 'cash-fallback'; }
+    }
+    if(price == null) return;
+    rows.push({ hid, name: h.name, city: h.city, phone: h.phone, price, basis, cash });
+  });
+  rows.sort((a, b) => a.price - b.price);
+  return rows;
+}
+async function selectMapState(code){
   MAP_SEL = code;
+  MAP_PAYER = 'cash';          // a new state resets the carrier choice
   renderUsMap();
   renderMapPanel();
   const p = document.getElementById('mapPanel');
   if(p) p.scrollIntoView({ block:'nearest', behavior:'smooth' });
+  // Hospital-level prices are a separate, bigger fetch — do it after the
+  // summary panel is already on screen so the click feels immediate.
+  await renderMapHospitals();
+}
+
+// The "where to actually go" list: cheapest published prices in the selected
+// state for the selected procedure and carrier.
+async function renderMapHospitals(){
+  const host = document.getElementById('mapHospitals');
+  if(!host) return;
+  host.textContent = '';
+  if(!MAP_SEL) return;
+  const procId = document.getElementById('mapProc').value;
+  const procName = procById[procId] ? procById[procId].name : procId;
+
+  const loading = document.createElement('div');
+  loading.className = 'mp-note';
+  loading.textContent = 'Loading hospital prices…';
+  host.appendChild(loading);
+
+  const want = MAP_SEL;
+  const detail = await loadMapDetail(want);
+  // The user may have clicked another state while this fetch was in flight;
+  // a late response must not overwrite the newer selection's list.
+  if(MAP_SEL !== want) return;
+  host.textContent = '';
+  if(!detail){
+    const d = document.createElement('div');
+    d.className = 'mp-note';
+    d.textContent = 'Hospital-level prices for this state could not be loaded.';
+    host.appendChild(d);
+    return;
+  }
+
+  const fams = mapPayersFor(detail, procId);
+  if(!fams.includes(MAP_PAYER) && MAP_PAYER !== 'cash') MAP_PAYER = 'cash';
+  const rows = mapCheapest(detail, procId, MAP_PAYER);
+
+  const head = document.createElement('div');
+  head.className = 'mh-head';
+  const title = document.createElement('div');
+  title.className = 'mh-title';
+  title.textContent = rows.length
+    ? `Lowest published prices — ${procName} in ${regionLabel(MAP_SEL)}`
+    : `No published prices for ${procName} in ${regionLabel(MAP_SEL)}`;
+  head.appendChild(title);
+
+  if(rows.length){
+    const wrap = document.createElement('div');
+    wrap.className = 'mh-payer';
+    const lab = document.createElement('label');
+    lab.setAttribute('for', 'mapPayer');
+    lab.textContent = 'Insurance';
+    const sel = document.createElement('select');
+    sel.id = 'mapPayer';
+    const optCash = document.createElement('option');
+    optCash.value = 'cash';
+    optCash.textContent = 'Cash / self-pay';
+    sel.appendChild(optCash);
+    fams.forEach(f => {
+      const o = document.createElement('option');
+      o.value = f;
+      o.textContent = carrierLabel(f);
+      sel.appendChild(o);
+    });
+    sel.value = MAP_PAYER;
+    sel.addEventListener('change', () => { MAP_PAYER = sel.value; renderMapHospitals(); });
+    wrap.appendChild(lab);
+    wrap.appendChild(sel);
+    head.appendChild(wrap);
+  }
+  host.appendChild(head);
+
+  if(!rows.length){
+    const d = document.createElement('div');
+    d.className = 'mp-note';
+    d.textContent = `No hospital in ${regionLabel(MAP_SEL)} published a readable price for ` +
+      `${procName}. Try another procedure, or the Find a price screen for hospitals near a ZIP.`;
+    host.appendChild(d);
+    return;
+  }
+
+  const top = rows.slice(0, MAP_TOP_N);
+  // Wrap the table: hospital names are long and five columns overflow a phone
+  // viewport, which pushes the whole PAGE wide rather than scrolling the table.
+  const tWrap = document.createElement('div');
+  tWrap.className = 'cmp-table-wrap';
+  const tbl = document.createElement('table');
+  tbl.className = 'cmp-table mh-table';
+  // The Basis column only earns its width when a carrier is selected: on the
+  // cash view every row would read "cash".
+  const cols = [
+    { key:'rank',  label:'#' },
+    { key:'name',  label:'Hospital' },
+    { key:'city',  label:'City' },
+    { key:'price', label: MAP_PAYER === 'cash' ? 'Cash price' : 'Your price',
+      num:true, fmt: r => fmtUsd(r.price) },
+  ];
+  if(MAP_PAYER !== 'cash'){
+    cols.push({ key:'basis', label:'Basis', fmt: r =>
+      r.basis === 'negotiated' ? 'negotiated' : 'cash (not in network)' });
+  }
+  renderTable(tbl, cols, top.map((r, i) => ({ ...r, rank: i + 1 })), 'price', false);
+  tWrap.appendChild(tbl);
+  host.appendChild(tWrap);
+
+  const note = document.createElement('div');
+  note.className = 'mp-note';
+  const cheapest = top[0], dearest = rows[rows.length - 1];
+  const parts = [`${rows.length} hospital${rows.length === 1 ? '' : 's'} in ` +
+                 `${regionLabel(MAP_SEL)} published this price.`];
+  if(rows.length > 1 && cheapest.price > 0){
+    parts.push(`The most expensive is ${fmtUsd(dearest.price)} — ` +
+               `${Math.round(dearest.price / Math.max(1, cheapest.price))}× the cheapest.`);
+  }
+  if(MAP_PAYER !== 'cash'){
+    const fb = top.filter(r => r.basis === 'cash-fallback').length;
+    parts.push(fb
+      ? `${fb} of these publish no ${carrierLabel(MAP_PAYER)} rate, so the cash price is shown — ` +
+        `that is what an out-of-network visit is billed against.`
+      : `Rates are what ${carrierLabel(MAP_PAYER)} negotiated, not what you personally owe — ` +
+        `your deductible and copay still apply.`);
+  } else {
+    parts.push('Cash prices are what the hospital charges a self-paying patient.');
+  }
+  note.textContent = parts.join(' ');
+  host.appendChild(note);
+
+  // Cheapest is not the same as "where you should go", and this list has no
+  // distance, quality or network data in it. Saying so is part of the feature:
+  // the rest of the site is careful not to present a price as a recommendation.
+  const caveat = document.createElement('div');
+  caveat.className = 'mp-note mh-caveat';
+  caveat.textContent = 'This ranks published price only — not travel distance, quality, ' +
+    'or whether a hospital takes your plan. Use it to find out what a fair price looks ' +
+    'like and which hospitals to ask, then confirm with the hospital before you book.';
+  host.appendChild(caveat);
+
+  const act = document.createElement('div');
+  act.className = 'mp-actions';
+  const find = document.createElement('button');
+  find.className = 'general-btn';
+  find.style.margin = '0';
+  find.textContent = 'FIND THESE NEAR A ZIP CODE →';
+  find.addEventListener('click', () => { location.hash = '#find'; });
+  act.appendChild(find);
+  host.appendChild(act);
 }
 
 function renderMapPanel(){
@@ -1847,8 +2079,10 @@ function renderMapPanel(){
   const note = document.createElement('div');
   note.className = 'mp-note';
   if(s.n == null){
-    note.textContent = `No hospital in ${regionLabel(MAP_SEL)} published a readable price for ${procName}. ` +
-      `${c.ok ?? 0} of ${c.subject_to_rule ?? 0} hospitals there published a file we could read at all.`;
+    note.textContent = `Fewer than ${MAP_MIN_N} hospitals in ${regionLabel(MAP_SEL)} published a ` +
+      `readable price for ${procName}, so there is no state median to compare — any prices that ` +
+      `do exist are listed below. ${c.ok ?? 0} of ${c.subject_to_rule ?? 0} hospitals there ` +
+      `published a file we could read at all.`;
   } else if(s.n < MAP_MIN_N){
     note.textContent = `Only ${s.n} hospital${s.n === 1 ? '' : 's'} published this price, so the median ` +
       `is shown but is not comparable with larger states.`;
@@ -1974,6 +2208,7 @@ document.getElementById('mapBtn').addEventListener('click', async () => {
     wrap.appendChild(d);
     document.getElementById('mapLegend').textContent = '';
     document.getElementById('mapPanel').textContent = '';
+    document.getElementById('mapHospitals').textContent = '';
     showScreen('screen-map');
     return;
   }
@@ -1981,9 +2216,10 @@ document.getElementById('mapBtn').addEventListener('click', async () => {
   fillProcSelect(document.getElementById('mapProc'), procIds);
   renderUsMap();
   renderMapPanel();
+  if(MAP_SEL) renderMapHospitals(); else document.getElementById('mapHospitals').textContent = '';
   showScreen('screen-map');
 });
-document.getElementById('mapProc').addEventListener('change', () => { renderUsMap(); renderMapPanel(); });
+document.getElementById('mapProc').addEventListener('change', () => { renderUsMap(); renderMapPanel(); renderMapHospitals(); });
 document.getElementById('mapMetric').addEventListener('change', () => { renderUsMap(); renderMapPanel(); });
 document.getElementById('backFromCompare').addEventListener('click',
   () => showScreen('screen-body'));
