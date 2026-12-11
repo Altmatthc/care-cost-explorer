@@ -1065,7 +1065,8 @@
    "689",
    "692",
    "693"
-  ]
+  ],
+  "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-ne"
  },
  "id": {
   "file": "id.json",
