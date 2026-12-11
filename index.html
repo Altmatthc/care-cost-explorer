@@ -19,7 +19,18 @@
   frame-ancestors 'none';
   base-uri 'none';">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>San Diego Care Cost Explorer</title>
+<title>Care Cost Explorer — what hospitals actually charge</title>
+<meta name="description" content="Compare what hospitals near you charge for a procedure, from the price files hospitals are federally required to publish. Cash prices and negotiated insurance rates side by side, for every US state and DC.">
+<!-- Title and description stay state-agnostic on purpose: static head markup
+     cannot read regions.json, and per-state hospital counts change with every
+     refresh. "every US state and DC" is the complete set (51 regions, Puerto
+     Rico not covered), so it does not go stale the way a bare number would.
+     Live counts belong in the banner, which derives them from the manifest
+     via coverageInfo(). -->
+<meta property="og:title" content="Care Cost Explorer — what hospitals actually charge">
+<meta property="og:description" content="Cash prices and negotiated insurance rates for real hospitals, from federally required price files.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
