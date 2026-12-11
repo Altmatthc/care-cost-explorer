@@ -1028,7 +1028,8 @@
    "676",
    "677",
    "678"
-  ]
+  ],
+  "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-ks"
  },
  "nm": {
   "file": "nm.json",
