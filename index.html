@@ -196,6 +196,25 @@
   .cmp-table tr.you td{background:var(--teal-soft);}
   /* Rows kept for completeness but too thin to chart or cite. */
   .cmp-table tr.muted-row td{color:var(--muted);}
+  /* Identical-price-list clusters */
+  .sm-card{border:1px solid var(--line); border-radius:8px; padding:14px 16px;
+           margin:0 0 12px; background:var(--panel);}
+  .sm-card .sm-head{display:flex; flex-wrap:wrap; gap:8px; align-items:baseline;
+           justify-content:space-between; margin-bottom:4px;}
+  .sm-card .sm-where{font-weight:600;}
+  .sm-tag{font-size:11px; letter-spacing:.04em; text-transform:uppercase;
+          padding:2px 7px; border-radius:10px; white-space:nowrap;}
+  /* Amber, not red: an identical list is a question to ask, not a proven wrong. */
+  .sm-tag.unrelated{background:#fff8e1; border:1px solid #e6cf8b; color:#7a5c00;}
+  .sm-tag.mixed{background:#eef4f7; border:1px solid #cbd9e0; color:#395060;}
+  .sm-tag.system{background:#eef2ee; border:1px solid #cddacd; color:#3c5240;}
+  .sm-card .sm-meta{font-size:12px; color:var(--muted); margin-bottom:8px;}
+  .sm-card ul{margin:0; padding-left:18px;}
+  .sm-card li{margin:2px 0; font-size:13px;}
+  .sm-card li .sm-city{color:var(--muted);}
+  .sm-method{margin-top:18px; padding:12px 14px; border-left:3px solid var(--line);
+             font-size:12px; color:var(--muted); background:var(--panel);}
+  .sm-method b{color:var(--ink);}
   .cmp-table td.up{color:var(--hightag);font-weight:600;}
   .cmp-table td.down{color:var(--lowtag);font-weight:600;}
   .cmp-table a{color:var(--teal-dark);}
@@ -417,6 +436,7 @@
       <li><a href="#map"      data-nav="map">US map</a></li>
       <li><a href="#route"    data-nav="route">Cash or insurance</a></li>
       <li><a href="#movers"   data-nav="movers">Price moves</a></li>
+      <li><a href="#same"     data-nav="same">Identical lists</a></li>
     </ul></nav>
   </header>
 
@@ -583,6 +603,7 @@
       <button class="general-btn" id="mapBtn" style="margin-top:8px;">SEE THE US MAP &rarr;</button>
       <button class="general-btn" id="routeBtn" style="margin-top:8px;">CASH OR INSURANCE &mdash; WHICH IS CHEAPER? &rarr;</button>
       <button class="general-btn" id="moversBtn" style="margin-top:8px;">PRICE MOVERS &amp; TRENDS &rarr;</button>
+      <button class="general-btn" id="sameBtn" style="margin-top:8px;">IDENTICAL PRICE LISTS &rarr;</button>
     </div>
 
     <!-- SCREEN 2: procedure + zip -->
@@ -790,6 +811,30 @@
       <div class="cmp-scroll-hint">← scroll chart sideways →</div>
       <div class="result-count" id="mvCount"></div>
       <div class="cmp-table-wrap"><table class="cmp-table" id="mvTable"></table></div>
+    </div>
+
+    <!-- SCREEN: identical price lists -->
+    <div class="screen" id="screen-same">
+      <div class="back-link" id="backFromSame">&larr; BACK</div>
+      <div class="step-title">Hospitals publishing identical price lists</div>
+      <div class="step-sub">A hospital's published prices are supposed to describe
+        that hospital. These hospitals publish price lists that match another
+        hospital's <em>exactly</em> — every procedure, to the dollar. Some of this
+        is expected. Some of it is harder to explain.</div>
+      <div class="field-row">
+        <div class="field" style="max-width:300px;">
+          <label for="smKind">Show</label>
+          <select id="smKind">
+            <option value="unrelated">Different operators — hardest to explain</option>
+            <option value="mixed">Partly shared operators</option>
+            <option value="system">Same operator — one chargemaster</option>
+            <option value="all">Everything</option>
+          </select>
+        </div>
+      </div>
+      <div class="result-count" id="smCount"></div>
+      <div id="smList"></div>
+      <div class="sm-method" id="smMethod"></div>
     </div>
 
     <!-- SCREEN 3: results -->
@@ -1268,13 +1313,15 @@ const SCREEN_NAV = {
   'screen-body':'find', 'screen-procedure':'find', 'screen-results':'find', 'screen-code':'find',
   'screen-drugs':'drugs', 'screen-insurers':'insurers', 'screen-compare':'compare',
   'screen-map':'map', 'screen-route':'route', 'screen-movers':'movers',
+  'screen-same':'same',
 };
 // Every screen has a hash; the whole find flow shares #find and we remember
 // which step was open so "Find a price" returns you to it.
 const SCREEN_HASH = { 'screen-body':'find', 'screen-procedure':'find', 'screen-results':'find', 'screen-code':'find',
                       'screen-drugs':'drugs', 'screen-insurers':'insurers',
                       'screen-compare':'compare', 'screen-map':'map',
-                      'screen-route':'route', 'screen-movers':'movers' };
+                      'screen-route':'route', 'screen-movers':'movers',
+                      'screen-same':'same' };
 let FIND_SCREEN = 'screen-body';
 let ROUTING = false;   // true while applying a hash, so showScreen doesn't write it back
 
@@ -1300,11 +1347,11 @@ function showScreen(id){
   }
 }
 
-// Hash routing: #find #drugs #insurers #compare #movers. Each data screen's
+// Hash routing: #find #drugs #insurers #compare #movers #same. Each data screen's
 // button does its own loading, so routing just presses the button.
 function routeHash(){
   const h = (location.hash || '#find').slice(1);
-  const btn = { drugs:'drugsBtn', insurers:'insurersBtn', compare:'compareBtn', map:'mapBtn', route:'routeBtn', movers:'moversBtn' }[h];
+  const btn = { drugs:'drugsBtn', insurers:'insurersBtn', compare:'compareBtn', map:'mapBtn', route:'routeBtn', movers:'moversBtn', same:'sameBtn' }[h];
   ROUTING = true;
   try{
     if(btn){ const b = document.getElementById(btn); if(b) b.click(); }
@@ -2674,6 +2721,100 @@ document.getElementById('mvProc').addEventListener('change', async () => {
   renderTrendChart(document.getElementById('mvChart'), t, document.getElementById('mvProc').value);
 });
 document.getElementById('backFromMovers').addEventListener('click',
+  () => showScreen('screen-body'));
+
+// ---------------------------------------------------------------------------
+// IDENTICAL PRICE LISTS
+// merge_shards hashes each hospital's WHOLE price list and flags matches as
+// identical_to; build_identical.py groups those into clusters and classifies
+// each by operator. Reports CLUSTERS, never the ~10.5k flagged records, which
+// is the same clusters times ~58 procedures.
+let SAME = null;
+
+const SM_TAG = { unrelated:'Different operators', mixed:'Partly shared', system:'Same operator' };
+
+async function loadSame(){
+  if(SAME) return SAME;
+  const r = await fetch('data/identical-lists.json', {cache:'no-store'});
+  if(!r.ok) throw new Error('identical-lists.json ' + r.status);
+  SAME = await r.json();
+  return SAME;
+}
+
+function renderSame(){
+  const kind = document.getElementById('smKind').value;
+  const list = document.getElementById('smList');
+  const count = document.getElementById('smCount');
+  const method = document.getElementById('smMethod');
+  const all = (SAME && SAME.clusters) || [];
+  const rows = kind === 'all' ? all : all.filter(c => c.kind === kind);
+  const n = SAME ? (SAME.counts || {}) : {};
+  const hosp = all.reduce((a, c) => a + c.n, 0);
+
+  const SHOWING = { unrelated:'the groups whose operators we can find no connection between',
+                    mixed:'the partly connected groups', system:'the same-operator groups',
+                    all:`all ${all.length} groups` };
+  count.innerHTML = `We found <b>${all.length}</b> groups of hospitals ` +
+    `(<b>${hosp}</b> hospitals in total) publishing price lists that match another ` +
+    `hospital's to the dollar, across every procedure the group has in common. ` +
+    `<b>${n.unrelated || 0}</b> involve operators we can find no connection between, ` +
+    `<b>${n.mixed || 0}</b> are partly connected, and <b>${n.system || 0}</b> are one ` +
+    `operator publishing the same list for several of its own hospitals. ` +
+    `Showing ${SHOWING[kind] || kind} — <b>${rows.length}</b> below.`;
+
+  if(!rows.length){
+    list.innerHTML = `<div class="cmp-empty">No groups in this category.</div>`;
+  } else {
+    list.innerHTML = rows.map(c => {
+      // Ownership is already on the meta line; repeating it per hospital is noise.
+      // Keep it per-hospital ONLY when the group mixes ownership types, where it
+      // is the point (a government hospital and a for-profit sharing a list).
+      const mixedOwn = (c.owner_types || []).length > 1;
+      const members = c.members.map(m =>
+        `<li>${esc(m.name || '?')}<span class="sm-city"> — ` +
+        `${esc(m.city || '?')}${mixedOwn && m.ownership ? ' · ' + esc(m.ownership) : ''}</span></li>`).join('');
+      const owners = (c.owner_types || []).join(' + ');
+      return `<div class="sm-card">
+        <div class="sm-head">
+          <span class="sm-where">${esc(regionLabel(c.region))} · ${c.n} hospitals</span>
+          <span class="sm-tag ${c.kind}">${SM_TAG[c.kind] || c.kind}</span>
+        </div>
+        <div class="sm-meta">Identical across ${c.procedures} procedure${c.procedures === 1 ? '' : 's'}` +
+        (owners ? ` · ${esc(owners)}` : '') +
+        (c.unknown_operator ? ` · operator unknown for ${c.unknown_operator}` : '') +
+        `</div><ul>${members}</ul></div>`;
+    }).join('');
+  }
+
+  method.innerHTML = `<b>How to read this.</b> Hospitals in one system often run a ` +
+    `single chargemaster, so identical lists across that system's own hospitals are ` +
+    `expected — they are listed here because it still means the published price ` +
+    `describes the system, not the hospital you would walk into. Groups tagged ` +
+    `“different operators” are the ones worth a question: we could find no shared ` +
+    `owner or website between them, yet their price lists match to the dollar. ` +
+    `We compare operators by website domain and hospital name; where a hospital ` +
+    `has no website recorded we do <b>not</b> treat that as evidence of ` +
+    `independence, so such a group is tagged “partly shared” rather than ` +
+    `“different operators”. This is a data-quality observation, not an accusation ` +
+    `— identical prices can be a shared billing vendor, a copied template, or a ` +
+    `genuine common fee schedule.`;
+}
+
+document.getElementById('sameBtn').addEventListener('click', async () => {
+  const list = document.getElementById('smList');
+  list.innerHTML = '<div class="cmp-empty">Loading…</div>';
+  showScreen('screen-same');
+  try{
+    if(!MANIFEST) await loadManifest();
+    await loadSame();
+    renderSame();
+  }catch(err){
+    list.innerHTML = `<div class="cmp-empty">Could not load the identical-list ` +
+      `data (${esc(String(err.message || err))}).</div>`;
+  }
+});
+document.getElementById('smKind').addEventListener('change', renderSame);
+document.getElementById('backFromSame').addEventListener('click',
   () => showScreen('screen-body'));
 
 // ---------------------------------------------------------------------------

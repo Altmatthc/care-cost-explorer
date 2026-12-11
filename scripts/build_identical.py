@@ -132,7 +132,8 @@ for code, key, nprocs in clusters:
                     for m in members],
     })
 
-out.sort(key=lambda r: ({"unrelated": 0, "mixed": 1, "system": 2}[r["kind"]], -r["n"]))
+out.sort(key=lambda r: ({"unrelated": 0, "mixed": 1, "system": 2}[r["kind"]],
+                        -r["procedures"], -r["n"]))
 print("cluster classes:", dict(kinds))
 print(f"total clusters: {len(out)}, hospitals: {sum(r['n'] for r in out)}")
 print()
