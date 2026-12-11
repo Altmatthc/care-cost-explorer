@@ -1043,7 +1043,8 @@
    "875",
    "880",
    "882"
-  ]
+  ],
+  "catalogue_base": "https://github.com/Altmatthc/care-cost-explorer/releases/download/data-nm"
  },
  "ne": {
   "file": "ne.json",
