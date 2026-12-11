@@ -63,7 +63,17 @@ def main():
     ap.add_argument("--dry-run", action="store_true",
                     help="show what would be uploaded, change nothing")
     ap.add_argument("--force", action="store_true",
-                    help="re-upload everything, ignoring the manifest")
+                    help="re-upload everything, ignoring the manifest AND the "
+                         "bucket map (reassigns codes to releases — only safe "
+                         "for a region whose catalogue has never been published)")
+    ap.add_argument("--republish", action="store_true",
+                    help="re-upload every asset but KEEP the existing bucket "
+                         "map. Use after a re-merge changed bucket contents: "
+                         "the manifest records the new digests as current and "
+                         "reconcile skips assets whose name is already live, so "
+                         "a plain run uploads nothing and the stale content "
+                         "stays up. Unlike --force this never moves a code to a "
+                         "different release.")
     ap.add_argument("--no-reconcile", action="store_true",
                     help="skip the live-asset check and trust the local manifest "
                          "(costs ~1 API read per release; use only if the "
@@ -100,7 +110,10 @@ def main():
     # Manifest of what we last uploaded, so only changes go up.
     man_path = DATA / f".release-manifest-{args.region}.json"
     previous = {}
-    if man_path.exists() and not args.force:
+    # --republish ignores the manifest for the same reason --force does: after a
+    # re-merge it records the NEW digests as already uploaded, so trusting it
+    # uploads nothing. It differs by still honouring the bucket map below.
+    if man_path.exists() and not (args.force or args.republish):
         try:
             previous = json.loads(man_path.read_text())
         except Exception:
@@ -124,6 +137,9 @@ def main():
     # the code already lives even if that release is full.
     map_path = DATA / f".release-map-{args.region}.json"
     bucket_map = {}
+    # Deliberately NOT disabled by --republish: bucket codes are immutable, and
+    # dropping the map reassigns codes to other releases, which permanently
+    # breaks the site's one-release-per-code lookup.
     if map_path.exists() and not args.force:
         try:
             bucket_map = json.loads(map_path.read_text())
@@ -176,7 +192,12 @@ def main():
     # This runs BEFORE the summary and the --dry-run return so both report the
     # real number — a dry run is the documented way to check whether a
     # republish is needed, and a pre-reconcile count makes it lie.
-    if changed and not args.no_reconcile and not args.force and have_gh():
+    # Reconcile asks "is an asset with this NAME already live?" — which is the
+    # right question when resuming an interrupted publish (manifest absent,
+    # assets live) but the wrong one after a re-merge, where the name is live and
+    # the CONTENT changed. --republish is the caller asserting the latter.
+    if (changed and not args.no_reconcile and not args.force
+            and not args.republish and have_gh()):
         live_by_tag = {}
         for t in needed_tags:
             r = gh("release", "view", t, "--json", "assets",
