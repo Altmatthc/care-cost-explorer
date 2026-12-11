@@ -919,9 +919,9 @@ let LIVE = null;   // { prices: { procedureId: { hospitalId: {cash,gross,payers}
 // fall through to the cash price despite a real in-network rate existing.
 // Keys match the normalized family keys produced by merge_shards.normalize_payer.
 const PAYER_LABELS = {
-  aetna:"Aetna", anthem:"Anthem Blue Cross", blueshield:"Blue Shield of California",
+  aetna:"Aetna", anthem:"Anthem Blue Cross", blueshield:"Blue Shield",
   cigna:"Cigna", healthnet:"Health Net", uhc:"UnitedHealthcare",
-  kaiser:"Kaiser Permanente", medicare:"Medicare", medical:"Medi-Cal",
+  kaiser:"Kaiser Permanente", medicare:"Medicare", medical:"Medicaid",
   molina:"Molina Healthcare", scan:"SCAN Health Plan", tricare:"TRICARE",
   centivo:"Centivo", alignment:"Alignment Health", oscar:"Oscar Health",
   brandnew:"Brand New Day",
