@@ -584,8 +584,18 @@ def main() -> int:
     save_state(st)
     if lines:
         done, left = len(st["done"]), len(st["queue"])
+        # "by this program" is load-bearing: CA and FL were published by hand
+        # before the program existed, so done/ holds 49 of the 51 live regions.
+        # State the live total too, or the smaller number reads as two missing
+        # states. san-diego is a metro sub-region, not a state in the rotation.
+        try:
+            regions = json.loads((DATA / "regions.json").read_text(encoding="utf-8"))
+            live = len([c for c in regions if c != "san-diego"])
+        except Exception:
+            live = None
         print("\n".join(lines))
-        print(f"[program] {done} published this program, {left} queued, "
+        scope = f"{done} of {live} live regions" if live else str(done)
+        print(f"[program] {scope} published by this program, {left} queued, "
               f"{len(st.get('refreshed', {}))} refreshed, {len(st['failed'])} flagged")
     return 0
 
