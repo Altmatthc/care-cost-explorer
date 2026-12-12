@@ -1,7 +1,7 @@
 {
  "san-diego": {
   "file": "san-diego.json",
-  "updated": "2026-11-23",
+  "updated": "2026-12-11",
   "hospitals": 14,
   "procedures": 58,
   "states": [
@@ -16,7 +16,7 @@
  },
  "ca": {
   "file": "ca.json",
-  "updated": "2026-11-23",
+  "updated": "2026-12-11",
   "hospitals": 118,
   "procedures": 58,
   "states": [
@@ -67,7 +67,7 @@
  },
  "fl": {
   "file": "fl.json",
-  "updated": "2026-11-28",
+  "updated": "2026-12-11",
   "hospitals": 156,
   "procedures": 58,
   "states": [
@@ -104,7 +104,7 @@
  },
  "tx": {
   "file": "tx.json",
-  "updated": "2026-11-23",
+  "updated": "2026-12-11",
   "hospitals": 185,
   "procedures": 58,
   "states": [
@@ -155,7 +155,7 @@
  },
  "ny": {
   "file": "ny.json",
-  "updated": "2026-11-23",
+  "updated": "2026-12-11",
   "hospitals": 57,
   "procedures": 58,
   "states": [
@@ -194,7 +194,7 @@
  },
  "oh": {
   "file": "oh.json",
-  "updated": "2026-11-23",
+  "updated": "2026-12-11",
   "hospitals": 83,
   "procedures": 58,
   "states": [
@@ -286,7 +286,7 @@
  },
  "il": {
   "file": "il.json",
-  "updated": "2026-10-28",
+  "updated": "2026-12-11",
   "hospitals": 86,
   "procedures": 58,
   "states": [
@@ -352,7 +352,7 @@
  },
  "nc": {
   "file": "nc.json",
-  "updated": "2026-10-29",
+  "updated": "2026-12-11",
   "hospitals": 53,
   "procedures": 58,
   "states": [
@@ -410,7 +410,7 @@
  },
  "nj": {
   "file": "nj.json",
-  "updated": "2026-10-30",
+  "updated": "2026-12-11",
   "hospitals": 37,
   "procedures": 58,
   "states": [
@@ -437,7 +437,7 @@
  },
  "va": {
   "file": "va.json",
-  "updated": "2026-10-30",
+  "updated": "2026-12-11",
   "hospitals": 53,
   "procedures": 58,
   "states": [
@@ -471,7 +471,7 @@
  },
  "in": {
   "file": "in.json",
-  "updated": "2026-11-03",
+  "updated": "2026-12-11",
   "hospitals": 36,
   "procedures": 58,
   "states": [
@@ -498,7 +498,7 @@
  },
  "mo": {
   "file": "mo.json",
-  "updated": "2026-11-23",
+  "updated": "2026-12-11",
   "hospitals": 53,
   "procedures": 58,
   "states": [
@@ -530,7 +530,7 @@
  },
  "md": {
   "file": "md.json",
-  "updated": "2026-11-04",
+  "updated": "2026-12-11",
   "hospitals": 20,
   "procedures": 58,
   "states": [
@@ -550,7 +550,7 @@
  },
  "wi": {
   "file": "wi.json",
-  "updated": "2026-11-22",
+  "updated": "2026-12-11",
   "hospitals": 77,
   "procedures": 58,
   "states": [
@@ -580,7 +580,7 @@
  },
  "az": {
   "file": "az.json",
-  "updated": "2026-11-23",
+  "updated": "2026-12-11",
   "hospitals": 38,
   "procedures": 58,
   "states": [
@@ -601,7 +601,7 @@
  },
  "ma": {
   "file": "ma.json",
-  "updated": "2026-11-26",
+  "updated": "2026-12-11",
   "hospitals": 18,
   "procedures": 58,
   "states": [
@@ -624,7 +624,7 @@
  },
  "tn": {
   "file": "tn.json",
-  "updated": "2026-11-29",
+  "updated": "2026-12-11",
   "hospitals": 39,
   "procedures": 58,
   "states": [
@@ -650,7 +650,7 @@
  },
  "wa": {
   "file": "wa.json",
-  "updated": "2026-11-29",
+  "updated": "2026-12-11",
   "hospitals": 38,
   "procedures": 58,
   "states": [
@@ -672,7 +672,7 @@
  },
  "co": {
   "file": "co.json",
-  "updated": "2026-11-30",
+  "updated": "2026-12-11",
   "hospitals": 38,
   "procedures": 58,
   "states": [
@@ -699,7 +699,7 @@
  },
  "mn": {
   "file": "mn.json",
-  "updated": "2026-11-30",
+  "updated": "2026-12-11",
   "hospitals": 63,
   "procedures": 58,
   "states": [
@@ -727,7 +727,7 @@
  },
  "sc": {
   "file": "sc.json",
-  "updated": "2026-11-30",
+  "updated": "2026-12-11",
   "hospitals": 30,
   "procedures": 58,
   "states": [
@@ -747,7 +747,7 @@
  },
  "al": {
   "file": "al.json",
-  "updated": "2026-12-01",
+  "updated": "2026-12-11",
   "hospitals": 43,
   "procedures": 57,
   "states": [
@@ -775,7 +775,7 @@
  },
  "la": {
   "file": "la.json",
-  "updated": "2026-12-01",
+  "updated": "2026-12-11",
   "hospitals": 46,
   "procedures": 58,
   "states": [
@@ -800,7 +800,7 @@
  },
  "ky": {
   "file": "ky.json",
-  "updated": "2026-12-02",
+  "updated": "2026-12-11",
   "hospitals": 31,
   "procedures": 58,
   "states": [
@@ -831,7 +831,7 @@
  },
  "or": {
   "file": "or.json",
-  "updated": "2026-12-02",
+  "updated": "2026-12-11",
   "hospitals": 25,
   "procedures": 58,
   "states": [
@@ -852,7 +852,7 @@
  },
  "ok": {
   "file": "ok.json",
-  "updated": "2026-12-03",
+  "updated": "2026-12-11",
   "hospitals": 35,
   "procedures": 57,
   "states": [
@@ -877,7 +877,7 @@
  },
  "ct": {
   "file": "ct.json",
-  "updated": "2026-12-03",
+  "updated": "2026-12-11",
   "hospitals": 5,
   "procedures": 56,
   "states": [
@@ -893,7 +893,7 @@
  },
  "ut": {
   "file": "ut.json",
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "hospitals": 35,
   "procedures": 58,
   "states": [
@@ -912,7 +912,7 @@
  },
  "ia": {
   "file": "ia.json",
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "hospitals": 34,
   "procedures": 57,
   "states": [
@@ -945,7 +945,7 @@
  },
  "nv": {
   "file": "nv.json",
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "hospitals": 14,
   "procedures": 58,
   "states": [
@@ -962,7 +962,7 @@
  },
  "ar": {
   "file": "ar.json",
-  "updated": "2026-12-05",
+  "updated": "2026-12-11",
   "hospitals": 25,
   "procedures": 58,
   "states": [
@@ -987,7 +987,7 @@
  },
  "ms": {
   "file": "ms.json",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "hospitals": 34,
   "procedures": 58,
   "states": [
@@ -1010,7 +1010,7 @@
  },
  "ks": {
   "file": "ks.json",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "hospitals": 30,
   "procedures": 58,
   "states": [
@@ -1037,7 +1037,7 @@
  },
  "nm": {
   "file": "nm.json",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "hospitals": 14,
   "procedures": 58,
   "states": [
@@ -1053,7 +1053,7 @@
  },
  "ne": {
   "file": "ne.json",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "hospitals": 22,
   "procedures": 57,
   "states": [
@@ -1076,7 +1076,7 @@
  },
  "id": {
   "file": "id.json",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "hospitals": 9,
   "procedures": 57,
   "states": [
@@ -1093,7 +1093,7 @@
  },
  "wv": {
   "file": "wv.json",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "hospitals": 10,
   "procedures": 57,
   "states": [
@@ -1113,7 +1113,7 @@
  },
  "hi": {
   "file": "hi.json",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "hospitals": 5,
   "procedures": 57,
   "states": [
@@ -1127,7 +1127,7 @@
  },
  "nh": {
   "file": "nh.json",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "hospitals": 2,
   "procedures": 57,
   "states": [
@@ -1141,7 +1141,7 @@
  },
  "me": {
   "file": "me.json",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "hospitals": 11,
   "procedures": 57,
   "states": [
@@ -1160,7 +1160,7 @@
  },
  "mt": {
   "file": "mt.json",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "hospitals": 3,
   "procedures": 58,
   "states": [
@@ -1174,7 +1174,7 @@
  },
  "ri": {
   "file": "ri.json",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "hospitals": 3,
   "procedures": 58,
   "states": [
@@ -1188,7 +1188,7 @@
  },
  "de": {
   "file": "de.json",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "hospitals": 5,
   "procedures": 57,
   "states": [
@@ -1203,7 +1203,7 @@
  },
  "sd": {
   "file": "sd.json",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "hospitals": 2,
   "procedures": 56,
   "states": [
@@ -1217,7 +1217,7 @@
  },
  "nd": {
   "file": "nd.json",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "hospitals": 12,
   "procedures": 57,
   "states": [
@@ -1236,7 +1236,7 @@
  },
  "ak": {
   "file": "ak.json",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "hospitals": 5,
   "procedures": 58,
   "states": [
@@ -1250,7 +1250,7 @@
  },
  "dc": {
   "file": "dc.json",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "hospitals": 1,
   "procedures": 38,
   "states": [
@@ -1263,7 +1263,7 @@
  },
  "vt": {
   "file": "vt.json",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "hospitals": 7,
   "procedures": 56,
   "states": [
@@ -1280,7 +1280,7 @@
  },
  "wy": {
   "file": "wy.json",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "hospitals": 5,
   "procedures": 58,
   "states": [
