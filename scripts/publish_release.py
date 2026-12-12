@@ -195,7 +195,7 @@ def main():
     # Reconcile asks "is an asset with this NAME already live?" — which is the
     # right question when resuming an interrupted publish (manifest absent,
     # assets live) but the wrong one after a re-merge, where the name is live and
-    # the CONTENT changed. --republish is the caller asserting the latter.
+    # the CONTENT changed.
     if (changed and not args.no_reconcile and not args.force
             and not args.republish and have_gh()):
         live_by_tag = {}
@@ -221,6 +221,60 @@ def main():
         if skipped:
             print(f"\n  {skipped} asset(s) already live on their target release "
                   f"— skipping (digest drift, not missing data)")
+
+    # --republish: reconcile by CONTENT, not by name. Ignoring the manifest is
+    # necessary (it records post-re-merge digests as already uploaded) but
+    # uploading all ~1500 buckets wastes most of an hourly quota window when a
+    # previous attempt already got most of them up — measured: a walled run had
+    # landed 1320 of 1508, and a plain --republish re-sent all of them.
+    # One GET per asset is far cheaper than one upload per asset.
+    if changed and args.republish and not args.no_reconcile and have_gh():
+        import urllib.request
+
+        # repo_slug() rather than the module-level `slug`, which is only bound
+        # later at the upload stage — this block runs before it exists.
+        rp_slug = repo_slug()
+
+        def live_bytes(asset: str):
+            ck = (asset.split("codes-")[1].removesuffix(".json")
+                  if "codes-" in asset else None)
+            tag = tag_for(1) if ck is None else bucket_map.get(ck, tag_for(1))
+            url = f"https://github.com/{rp_slug}/releases/download/{tag}/{asset}"
+            try:
+                req = urllib.request.Request(
+                    url, headers={"User-Agent": "cce-publish/1.0"})
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    return r.read()
+            except Exception:
+                return None
+
+        before = len(changed)
+        keep = []
+        if not rp_slug:
+            print("\n  (content reconcile skipped: repository unknown)")
+        else:
+            # Parallel: 1500 sequential GETs takes longer than the uploads it
+            # saves. Threads are I/O-bound here, and a failed probe falls back
+            # to "upload it", so a flaky fetch can never skip a stale asset.
+            from concurrent.futures import ThreadPoolExecutor
+            index = [(a, f) for a, f in changed if a.endswith("-search.json")]
+            probe = [(a, f) for a, f in changed if not a.endswith("-search.json")]
+            print(f"\n  checking {len(probe)} live asset(s) for identical "
+                  f"content ...", flush=True)
+
+            def differs(pair):
+                a, f = pair
+                lb = live_bytes(a)
+                return (a, f) if (lb is None or lb != f.read_bytes()) else None
+
+            with ThreadPoolExecutor(max_workers=16) as ex:
+                results = list(ex.map(differs, probe))
+            keep = index + [r for r in results if r]
+            changed = keep
+        same = before - len(changed)
+        if same:
+            print(f"\n  {same} asset(s) already live with IDENTICAL content "
+                  f"— skipping (content-checked, not name-checked)")
 
     print(f"\nCatalogue for {args.region}")
     print(f"  {len(files)} file(s), {total_mb:.1f} MB total")
