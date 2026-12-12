@@ -2319,7 +2319,16 @@ def main():
                 return
 
             if not url:
-                domain = h.get("domain") or resolve_source(h.get("name", ""))[1]
+                # Prefer an explicit manifest override (a post-merger parent or
+                # per-state subdomain) over the registry domain: the registry
+                # keeps the pre-merger host, which may 403 or 404 while the
+                # parent publishes a full multi-facility manifest. Without this
+                # the override only applied to the SAS/blob refresh path above,
+                # so a hospital with no stored mrf_url never saw it — 18 MI
+                # Spectrum/Beaumont hospitals kept probing the dead 403 hosts.
+                domain = (manifest_domain_for(h)
+                          or h.get("domain")
+                          or resolve_source(h.get("name", ""))[1])
 
                 # A mapped system domain that publishes nothing is common:
                 # HCA, Adventist and Sutter hospitals largely publish on their
