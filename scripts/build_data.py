@@ -193,6 +193,12 @@ MANIFEST_DOMAIN_OVERRIDES = {
     "beaumont hospital, troy": "corewellhealth.org",
     "spectrum health": "corewellhealth.org",
     "lakeland hospital": "corewellhealth.org",   # Lakeland St Joseph/Niles
+    # Ascension publishes a 93-location manifest at the healthcare. subdomain;
+    # the bare ascension.org 404s, yet the registry carries it for IN (13) and
+    # FL (2). The manifest covers in/wi/tx/tn/fl/il/ks/ok/md and has NO mi
+    # files, so Michigan's Ascension hospitals are genuinely absent from it —
+    # they are NOT force-mapped here.
+    "ascension": "healthcare.ascension.org",
 }
 
 
