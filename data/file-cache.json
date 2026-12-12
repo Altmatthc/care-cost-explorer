@@ -11128,5 +11128,83 @@
   "last_modified": "Fri, 20 Dec 2024 22:29:48 GMT",
   "length": "111561007",
   "seen": null
+ },
+ "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/bltd4264835d0d0443d/381411184_corewell-health-zeeland-community-hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Sat, 12 Dec 2026 20:00:52 GMT",
+  "length": "24787450",
+  "seen": null
+ },
+ "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt435d317fe1e07343/382156872_lakeland-hospitals-at-niles-and-st-joseph-inc_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Sat, 12 Dec 2026 20:00:52 GMT",
+  "length": "15998480",
+  "seen": null
+ },
+ "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt3423199312f64bab/183459362_1811044878_william-beaumont-hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Sat, 12 Dec 2026 08:30:33 GMT",
+  "length": "42969699",
+  "seen": null
+ },
+ "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt80a0a45b76a70544/381405141_1295785285_oakwood-healthcare-inc_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Sat, 12 Dec 2026 20:00:53 GMT",
+  "length": "36576793",
+  "seen": null
+ },
+ "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt2a8cca15ce55a867/381368745_corewell-health-watervliet-hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Sat, 12 Dec 2026 20:00:53 GMT",
+  "length": "10437446",
+  "seen": null
+ },
+ "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt95089f2bfa0249d3/381426919_corewell-health-farmington-hills-hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Sat, 12 Dec 2026 20:00:53 GMT",
+  "length": "47656535",
+  "seen": null
+ },
+ "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt9fc9eb385efaf341/381368744_corewell-health-big-rapids-hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Sat, 12 Dec 2026 20:00:53 GMT",
+  "length": "24432879",
+  "seen": null
+ },
+ "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/bltdf9fb21bc99b1b56/381405141_1740230648_oakwood-healthcare-inc_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Sat, 12 Dec 2026 08:31:57 GMT",
+  "length": "36745456",
+  "seen": null
+ },
+ "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt434e2668ddd4517c/381359266_corewell-health-ludington-hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Sat, 12 Dec 2026 20:00:53 GMT",
+  "length": "20862547",
+  "seen": null
+ },
+ "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/bltf1f18b8d26a786ec/381459362_1811044878_william-beaumont-hospital-troy_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Sat, 12 Dec 2026 20:00:54 GMT",
+  "length": "40839777",
+  "seen": null
+ },
+ "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt7b8f83368d2a07e4/382770076_corewell-health-reed-city-hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Sat, 12 Dec 2026 20:00:54 GMT",
+  "length": "11916363",
+  "seen": null
+ },
+ "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/bltaeb6e857b9f909bb/381359517_corewell-health-gerber-hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Sat, 12 Dec 2026 20:00:54 GMT",
+  "length": "17620096",
+  "seen": null
+ },
+ "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt91237f6dd520443c/381360562_corewell-health-pennock-hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Sat, 12 Dec 2026 20:00:54 GMT",
+  "length": "17250924",
+  "seen": null
  }
 }

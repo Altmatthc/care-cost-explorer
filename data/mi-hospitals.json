@@ -37,11 +37,13 @@
   "stars": 5,
   "hasER": true,
   "domain": "spectrumhealth.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 42.81956,
   "lng": -85.98812,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/bltd4264835d0d0443d/381411184_corewell-health-zeeland-community-hospital_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://corewellhealth.org/billing/price-estimates",
+  "source_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/bltd4264835d0d0443d/381411184_corewell-health-zeeland-community-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-230005",
@@ -153,8 +155,9 @@
   "verified_source": false,
   "lat": 42.29191,
   "lng": -83.21205,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "",
+  "geo_approx": false,
+  "price_page": "https://corewellhealth.org/billing/price-estimates"
  },
  {
   "id": "ccn-230021",
@@ -172,11 +175,13 @@
   "stars": 4,
   "hasER": true,
   "domain": "spectrumhealth.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 42.09042,
   "lng": -86.47847,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt435d317fe1e07343/382156872_lakeland-hospitals-at-niles-and-st-joseph-inc_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://corewellhealth.org/billing/price-estimates",
+  "source_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt435d317fe1e07343/382156872_lakeland-hospitals-at-niles-and-st-joseph-inc_standardcharges.csv"
  },
  {
   "id": "ccn-230022",
@@ -309,8 +314,9 @@
   "verified_source": false,
   "lat": 43.17512,
   "lng": -85.2688,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "",
+  "geo_approx": false,
+  "price_page": "https://corewellhealth.org/billing/price-estimates"
  },
  {
   "id": "ccn-230036",
@@ -377,8 +383,9 @@
   "verified_source": false,
   "lat": 42.97045,
   "lng": -85.66646,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "",
+  "geo_approx": false,
+  "price_page": "https://corewellhealth.org/billing/price-estimates"
  },
  {
   "id": "ccn-230041",
@@ -761,11 +768,13 @@
   "stars": null,
   "hasER": true,
   "domain": "spectrumhealth.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 42.18598,
   "lng": -86.24762,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt2a8cca15ce55a867/381368745_corewell-health-watervliet-hospital_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://corewellhealth.org/billing/price-estimates",
+  "source_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt2a8cca15ce55a867/381368745_corewell-health-watervliet-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-230080",
@@ -851,11 +860,13 @@
   "stars": 4,
   "hasER": true,
   "domain": "beaumont.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 42.38426,
   "lng": -82.91535,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt3423199312f64bab/183459362_1811044878_william-beaumont-hospital_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://corewellhealth.org/billing/price-estimates",
+  "source_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt3423199312f64bab/183459362_1811044878_william-beaumont-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-230092",
@@ -897,11 +908,13 @@
   "stars": 3,
   "hasER": true,
   "domain": "spectrumhealth.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 43.69318,
   "lng": -85.47569,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt9fc9eb385efaf341/381368744_corewell-health-big-rapids-hospital_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://corewellhealth.org/billing/price-estimates",
+  "source_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt9fc9eb385efaf341/381368744_corewell-health-big-rapids-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-230095",
@@ -1081,11 +1094,13 @@
   "stars": 4,
   "hasER": true,
   "domain": "spectrumhealth.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 43.9688,
   "lng": -86.4403,
-  "mrf_url": null,
-  "geo_approx": true
+  "mrf_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt434e2668ddd4517c/381359266_corewell-health-ludington-hospital_standardcharges.csv",
+  "geo_approx": true,
+  "price_page": "https://corewellhealth.org/billing/price-estimates",
+  "source_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt434e2668ddd4517c/381359266_corewell-health-ludington-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-230117",
@@ -1197,8 +1212,9 @@
   "verified_source": false,
   "lat": 42.5177,
   "lng": -83.19111,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "",
+  "geo_approx": false,
+  "price_page": "https://corewellhealth.org/billing/price-estimates"
  },
  {
   "id": "ccn-230132",
@@ -1284,11 +1300,13 @@
   "stars": 2,
   "hasER": true,
   "domain": "beaumont.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 42.27422,
   "lng": -83.36547,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt80a0a45b76a70544/381405141_1295785285_oakwood-healthcare-inc_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://corewellhealth.org/billing/price-estimates",
+  "source_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt80a0a45b76a70544/381405141_1295785285_oakwood-healthcare-inc_standardcharges.csv"
  },
  {
   "id": "ccn-230144",
@@ -1352,11 +1370,13 @@
   "stars": 3,
   "hasER": true,
   "domain": "beaumont.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 42.44375,
   "lng": -83.32485,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt95089f2bfa0249d3/381426919_corewell-health-farmington-hills-hospital_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://corewellhealth.org/billing/price-estimates",
+  "source_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt95089f2bfa0249d3/381426919_corewell-health-farmington-hills-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-230156",
@@ -1466,11 +1486,13 @@
   "stars": 3,
   "hasER": true,
   "domain": "beaumont.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 42.11624,
   "lng": -83.21151,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/bltdf9fb21bc99b1b56/381405141_1740230648_oakwood-healthcare-inc_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://corewellhealth.org/billing/price-estimates",
+  "source_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/bltdf9fb21bc99b1b56/381405141_1740230648_oakwood-healthcare-inc_standardcharges.csv"
  },
  {
   "id": "ccn-230180",
@@ -1903,11 +1925,13 @@
   "stars": 4,
   "hasER": true,
   "domain": "beaumont.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 42.62103,
   "lng": -83.09139,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/bltf1f18b8d26a786ec/381459362_1811044878_william-beaumont-hospital-troy_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://corewellhealth.org/billing/price-estimates",
+  "source_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/bltf1f18b8d26a786ec/381459362_1811044878_william-beaumont-hospital-troy_standardcharges.csv"
  },
  {
   "id": "ccn-230270",
@@ -1928,8 +1952,9 @@
   "verified_source": false,
   "lat": 42.23328,
   "lng": -83.26973,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "",
+  "geo_approx": false,
+  "price_page": "https://corewellhealth.org/billing/price-estimates"
  },
  {
   "id": "ccn-230273",
@@ -2609,11 +2634,13 @@
   "stars": null,
   "hasER": true,
   "domain": "spectrumhealth.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 43.87854,
   "lng": -85.52287,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt7b8f83368d2a07e4/382770076_corewell-health-reed-city-hospital_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://corewellhealth.org/billing/price-estimates",
+  "source_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt7b8f83368d2a07e4/382770076_corewell-health-reed-city-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-231324",
@@ -2882,11 +2909,13 @@
   "stars": 5,
   "hasER": true,
   "domain": "spectrumhealth.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 43.46516,
   "lng": -85.95065,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/bltaeb6e857b9f909bb/381359517_corewell-health-gerber-hospital_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://corewellhealth.org/billing/price-estimates",
+  "source_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/bltaeb6e857b9f909bb/381359517_corewell-health-gerber-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-231339",
@@ -2904,11 +2933,13 @@
   "stars": 3,
   "hasER": true,
   "domain": "spectrumhealth.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 42.64432,
   "lng": -85.30197,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt91237f6dd520443c/381360562_corewell-health-pennock-hospital_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://corewellhealth.org/billing/price-estimates",
+  "source_url": "https://assets.contentstack.io/v3/assets/blt3055f692fe7bf193/blt91237f6dd520443c/381360562_corewell-health-pennock-hospital_standardcharges.csv"
  },
  {
   "id": "ccn-231340",
