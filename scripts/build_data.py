@@ -175,6 +175,24 @@ def _manifest_urls(domain: str, timeout: int = 20) -> list[str]:
 # loop falls back to the corporate domain if the override yields nothing.
 MANIFEST_DOMAIN_OVERRIDES = {
     "hca florida": "hcafloridahealthcare.com",   # 27 FL hospitals, Azure blob
+    # Corewell = post-merger parent of Spectrum Health + Beaumont (MI only).
+    # The registry still carries spectrumhealth.org / beaumont.org, which both
+    # return HTTP 403; corewellhealth.org serves a plain-text 21-location
+    # manifest. Keys are matched against the hospital NAME by manifest_domain_for.
+    #
+    # A bare "beaumont" is NOT safe: Beaumont is also a Texas CITY, so it
+    # claimed "Baptist Beaumont Hospital" (Beaumont, TX) and "William Beaumont
+    # Amg (Ft Bliss)" (El Paso). "beaumont hospital" still matches the Texas
+    # one by substring, so the Beaumont campuses are enumerated explicitly.
+    "corewell health": "corewellhealth.org",
+    "beaumont hospital - dearborn": "corewellhealth.org",
+    "beaumont hospital - farmington hills": "corewellhealth.org",
+    "beaumont hospital - grosse pointe": "corewellhealth.org",
+    "beaumont hospital - taylor": "corewellhealth.org",
+    "beaumont hospital royal oak": "corewellhealth.org",
+    "beaumont hospital, troy": "corewellhealth.org",
+    "spectrum health": "corewellhealth.org",
+    "lakeland hospital": "corewellhealth.org",   # Lakeland St Joseph/Niles
 }
 
 
