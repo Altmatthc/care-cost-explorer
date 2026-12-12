@@ -997,6 +997,16 @@ const PAYER_LABELS = {
   healthfirst:"Healthfirst", metroplus:"MetroPlus Health",
   alliant:"Alliant Health Plans", bsw:"Baylor Scott & White Health Plan",
   triwest:"TriWest / VA Community Care",
+  upmc:"UPMC Health Plan", geisinger:"Geisinger Health Plan",
+  highmark:"Highmark Blue Cross Blue Shield", amerihealth:"AmeriHealth",
+  medica:"Medica", avmed:"AvMed", sanford:"Sanford Health Plan",
+  healthpartners:"HealthPartners", selecthealth:"SelectHealth",
+  geha:"GEHA", medcost:"MedCost", ucare:"UCare",
+  priorityhealth:"Priority Health", quartz:"Quartz",
+  samaritan:"Samaritan Health Plans", providence:"Providence Health Plan",
+  presbyterian:"Presbyterian Health Plan",
+  tuftsp:"Point32Health (Tufts / Harvard Pilgrim)",
+  independence:"Independence Blue Cross", capital:"Capital Blue Cross",
   net_multiplan:"MultiPlan / PHCS", net_firsthealth:"First Health Network",
   net_novanet:"NovaNet", net_beechstreet:"Beech Street",
   net_healthsmart:"HealthSmart", net_employers:"Employers Health Network",
@@ -1005,7 +1015,17 @@ const PAYER_LABELS = {
 // State-specific trading names for the Blues, which are the one family where a
 // generic label is misleading: BCBS of Texas is HCSC, not Anthem, and only
 // some states are Anthem territory. Keyed by region code.
+//
+// Verified 2026-12-11 against the BCBSA licensee list and Elevance's 10-K.
+// Anthem (Elevance) is the licensee in exactly 14 states: CA (Blue Cross only
+// — Blue Shield of California is a separate company), CO, CT, GA, IN, KY, ME,
+// MO (excl. 30 Kansas City counties), NV, NH, NY (NYC metro + upstate), OH,
+// VA (excl. Northern Virginia), WI. Every other state is a different licensee.
+// PA/WV/DE Highmark, PA also Independence + Capital, and NY also Highmark —
+// those have their OWN family keys now, so this table only names the Blue a
+// bare "Blue Cross"/"BCBS" string most likely means in that state.
 const BLUES_BY_REGION = {
+  // --- Anthem / Elevance territory (14) ---
   ca:"Anthem Blue Cross", co:"Anthem Blue Cross Blue Shield",
   ct:"Anthem Blue Cross Blue Shield", ga:"Anthem Blue Cross Blue Shield",
   in:"Anthem Blue Cross Blue Shield", ky:"Anthem Blue Cross Blue Shield",
@@ -1013,25 +1033,41 @@ const BLUES_BY_REGION = {
   nh:"Anthem Blue Cross Blue Shield", nv:"Anthem Blue Cross Blue Shield",
   ny:"Anthem Blue Cross Blue Shield", oh:"Anthem Blue Cross Blue Shield",
   va:"Anthem Blue Cross Blue Shield", wi:"Anthem Blue Cross Blue Shield",
+  // --- HCSC (5) ---
   tx:"Blue Cross Blue Shield of Texas", il:"Blue Cross Blue Shield of Illinois",
   mt:"Blue Cross Blue Shield of Montana", nm:"Blue Cross Blue Shield of New Mexico",
-  ok:"Blue Cross Blue Shield of Oklahoma", pa:"Highmark Blue Cross Blue Shield",
-  mi:"Blue Cross Blue Shield of Michigan", fl:"Florida Blue",
-  al:"Blue Cross Blue Shield of Alabama", nc:"Blue Cross Blue Shield of North Carolina",
-  sc:"Blue Cross Blue Shield of South Carolina", tn:"BlueCross BlueShield of Tennessee",
-  la:"Blue Cross Blue Shield of Louisiana", ms:"Blue Cross Blue Shield of Mississippi",
-  ar:"Arkansas Blue Cross Blue Shield", az:"Blue Cross Blue Shield of Arizona",
-  ks:"Blue Cross Blue Shield of Kansas", ne:"Blue Cross Blue Shield of Nebraska",
-  nd:"Blue Cross Blue Shield of North Dakota", sd:"Wellmark Blue Cross Blue Shield",
-  ia:"Wellmark Blue Cross Blue Shield", mn:"Blue Cross Blue Shield of Minnesota",
-  wy:"Blue Cross Blue Shield of Wyoming", ut:"Regence BlueCross BlueShield",
-  id:"Blue Cross of Idaho", or:"Regence BlueCross BlueShield",
-  wa:"Premera Blue Cross", ak:"Premera Blue Cross",
-  hi:"Hawaii Medical Service Association", ma:"Blue Cross Blue Shield of Massachusetts",
-  ri:"Blue Cross Blue Shield of Rhode Island", vt:"Blue Cross Blue Shield of Vermont",
-  nj:"Horizon Blue Cross Blue Shield", de:"Highmark Blue Cross Blue Shield",
-  md:"CareFirst Blue Cross Blue Shield", dc:"CareFirst Blue Cross Blue Shield",
-  wv:"Highmark Blue Cross Blue Shield", "san-diego":"Anthem Blue Cross",
+  ok:"Blue Cross Blue Shield of Oklahoma",
+  // --- Highmark (PA/WV/DE) ---
+  pa:"Highmark Blue Cross Blue Shield", wv:"Highmark Blue Cross Blue Shield",
+  de:"Highmark Blue Cross Blue Shield Delaware",
+  // --- Premera / Regence / Wellmark / CareFirst ---
+  wa:"Premera Blue Cross", ak:"Premera Blue Cross Blue Shield of Alaska",
+  or:"Regence BlueCross BlueShield of Oregon",
+  ut:"Regence BlueCross BlueShield of Utah",
+  id:"Blue Cross of Idaho",
+  ia:"Wellmark Blue Cross Blue Shield", sd:"Wellmark Blue Cross Blue Shield",
+  md:"CareFirst BlueCross BlueShield", dc:"CareFirst BlueCross BlueShield",
+  // --- Independent single-state licensees ---
+  fl:"Florida Blue", mi:"Blue Cross Blue Shield of Michigan",
+  al:"Blue Cross and Blue Shield of Alabama",
+  nc:"Blue Cross Blue Shield of North Carolina",
+  sc:"BlueCross BlueShield of South Carolina",
+  tn:"BlueCross BlueShield of Tennessee",
+  la:"Blue Cross and Blue Shield of Louisiana",
+  ms:"Blue Cross & Blue Shield of Mississippi",
+  ar:"Arkansas Blue Cross and Blue Shield",
+  az:"Blue Cross Blue Shield of Arizona",
+  ks:"Blue Cross and Blue Shield of Kansas",
+  ne:"Blue Cross and Blue Shield of Nebraska",
+  nd:"Blue Cross Blue Shield of North Dakota",
+  mn:"Blue Cross and Blue Shield of Minnesota",
+  wy:"Blue Cross Blue Shield of Wyoming",
+  hi:"Hawaii Medical Service Association (HMSA)",
+  ma:"Blue Cross Blue Shield of Massachusetts",
+  ri:"Blue Cross & Blue Shield of Rhode Island",
+  vt:"Blue Cross and Blue Shield of Vermont",
+  nj:"Horizon Blue Cross Blue Shield of New Jersey",
+  "san-diego":"Anthem Blue Cross",
 };
 
 // Program suffix -> how it reads after the carrier name.

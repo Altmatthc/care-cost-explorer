@@ -193,11 +193,43 @@ _PROGRAM_CARRIERS = [
     ("cigna",      r"cigna|^\s*cig\b"),
     ("uhc",        r"united\s*health|unitedhealthcare|\buhc\b|\boxford\b|"
                    r"^\s*uh\b|^\s*uhc\b"),
+    # PA/NY/regional Blues licensees MUST precede the generic anthem pattern
+    # below, whose `blue\s*cross` alternative would otherwise claim them.
+    # Anthem is not the Blues licensee in PA (Highmark/Independence/Capital),
+    # WV or DE (Highmark), so sending these to `anthem` mislabels them.
+    ("highmark",   r"highmark"),
+    ("independence", r"independence blue|\bibc\b"),
+    ("capital",    r"capital blue"),
     ("anthem",     r"anthem|blue\s*cross|^\s*bc\b|\bbcbs\b"),
     ("blueshield", r"blue\s*shield|^\s*bs\b|\bbsc\b"),
     ("alliant",    r"alliant health|\balliant\b"),
     ("bsw",        r"baylor scott\s*&?\s*white health plan"),
-    ("healthnet",  r"health\s*net\b|healthnet\b|^\s*hn\b"),
+    # Regional / provider-sponsored plans that real patients hold. Each was
+    # >1,000 occurrences in the national unmapped pile, so leaving them out
+    # dropped the rate and showed the patient a cash price instead.
+    ("upmc",       r"\bupmc\b"),
+    ("geisinger",  r"geisinger"),
+    ("amerihealth", r"amerihealth"),
+    ("medica",     r"\bmedica\b(?!id|re|l)"),
+    ("avmed",      r"\bavmed\b|av\s?med\b"),
+    ("sanford",    r"sanford health"),
+    ("healthpartners", r"health\s?partners\b"),
+    ("selecthealth", r"select\s?health"),
+    ("geha",       r"\bgeha\b"),
+    ("medcost",    r"\bmedcost\b"),
+    ("ucare",      r"\bucare\b"),
+    ("priorityhealth", r"priority health"),
+    ("quartz",     r"\bquartz\b"),
+    ("samaritan",  r"samaritan health plan"),
+    ("providence", r"providence health plan"),
+    ("presbyterian", r"presbyterian health plan"),
+    ("tuftsp",     r"tufts health|point32|harvard pilgrim"),
+    # Health Net operates only in CA/AZ/OR/WA. Three DIFFERENT companies share
+    # the name and must not land here: "BMC HealthNet" is Boston Medical
+    # Center's Massachusetts plan, "MO HealthNet" is Missouri's MEDICAID
+    # program (routed to `medical` by _MCD_RE), and "Verity HealthNet" is
+    # unrelated. `^hn\b` is the Tri-City abbreviation and is kept.
+    ("healthnet",  r"(?<!bmc )(?<!mo )(?<!verity )health\s?net\b|^\s*hn\b"),
 ]
 
 # Medicare Advantage / managed Medicaid markers, matched against the SAME
@@ -209,7 +241,8 @@ _PROGRAM_CARRIERS = [
 # real cases without that collision.
 _MA_RE = (r"medicare|\bmcr\b|\bmapd\b|advantage|\bsnp\b|\bdsnp\b|"
           r"\bcsnp\b|medigap|supplement")
-_MCD_RE = r"medicaid|medi-?cal|\bmcd\b|\bchip\b|\bharp\b|managed care organization"
+_MCD_RE = (r"medicaid|medi-?cal|\bmcd\b|\bchip\b|\bharp\b|"
+           r"managed care organization|mo healthnet")
 
 
 def _program_patterns() -> list[tuple[str, str]]:
@@ -247,8 +280,11 @@ PAYER_PATTERNS = [
     # Carrier + program expansion (MA / managed Medicaid / commercial).
     *_program_patterns(),
     # Generic fallbacks LAST: a string naming a program but no carrier.
+    # `mo healthnet` is Missouri's Medicaid brand name (it carries no
+    # "medicaid" token), so it needs an explicit alternative here as well as
+    # in _MCD_RE, which only applies to carrier-paired strings.
     ("medicare",       r"\bmedicare\b|\bmcr\b"),
-    ("medical",        r"medi-?cal|medicaid|\bmcd\b"),
+    ("medical",        r"medi-?cal|medicaid|\bmcd\b|mo healthnet"),
 ]
 
 # Medical groups and IPAs are not insurance plans a patient can choose. They
