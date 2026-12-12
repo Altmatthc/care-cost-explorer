@@ -152,30 +152,103 @@ def flat_value_fields(byproc: dict[str, dict], hid: str) -> dict[str, str]:
 # Hospitals abbreviate heavily in their files. Tri-City alone publishes "BC",
 # "HN" and "UH" — nearly 200 records each — which were being dropped entirely
 # because they didn't match a full plan name.
-PAYER_PATTERNS = [
-    ("kaiser",     r"kaiser"),
-    # Abbreviations, anchored so they can't match inside a longer word.
-    ("anthem",     r"^\s*bc\b|\bbcbs\b"),
-    ("healthnet",  r"^\s*hn\b"),
-    ("uhc",        r"^\s*uh\b|^\s*uhc\b"),
-    ("aetna",      r"^\s*aet\b"),
-    ("cigna",      r"^\s*cig\b"),
-    ("blueshield", r"^\s*bs\b|\bbsc\b"),
-    ("medicare",   r"\bmedicare\b|\bmcr\b"),
-    ("medical",    r"medi-?cal|medicaid|\bmcd\b"),
-    ("anthem",     r"anthem|blue\s*cross"),
-    ("blueshield", r"blue\s*shield"),
-    ("aetna",      r"aetna"),
-    ("cigna",      r"cigna"),
-    ("uhc",        r"united\s*health|\buhc\b|unitedhealthcare"),
-    ("healthnet",  r"health\s*net"),
-    ("tricare",    r"tricare"),
-    ("alignment",  r"alignment"),
-    ("centivo",    r"centivo"),
-    ("scan",       r"\bscan\b"),
+#
+# TAXONOMY (national, not California-shaped). Three things a patient must be
+# able to tell apart, because the negotiated rate differs sharply between them:
+#   <carrier>          commercial/employer coverage from that carrier
+#   <carrier>_ma       that carrier's MEDICARE ADVANTAGE plan
+#   <carrier>_mcd      that carrier's MANAGED MEDICAID plan
+#   medicare / medical traditional Medicare / state Medicaid (no carrier)
+# A carrier-program pattern MUST precede the bare carrier pattern, and all of
+# them must precede the generic medicare/medical catch-alls — otherwise
+# "Humana Medicare Advantage" lands in `medicare` and blends a dozen carriers'
+# rates into one bucket whose minimum understates what anybody actually pays.
+#
+# Rental PPO networks (PHCS/MultiPlan/First Health/NovaNet/Beech Street) are
+# NOT insurance a patient buys — an employer's plan rents the network. They get
+# a `net_` prefix so the UI can group them separately and never offer one as
+# "your insurance".
+
+# Carriers that commonly sell commercial + MA + managed-Medicaid under one
+# brand. Each entry generates three ordered patterns (ma, mcd, bare).
+_PROGRAM_CARRIERS = [
+    # key          brand regex
+    ("humana",     r"humana|healthspring"),
+    ("centene",    r"ambetter|wellcare|superior health plan|superior wellcare|"
+                   r"peach\s*state|\bfidelis\b|sunshine health|health net federal"),
+    ("caresource", r"care\s*source"),
+    ("amerigroup", r"amerigroup|wellpoint|\bcarelon\b"),
     ("molina",     r"molina"),
     ("oscar",      r"oscar"),
+    ("clover",     r"clover"),
+    ("devoted",    r"devoted health"),
+    ("emblem",     r"emblem\s*health|\bemblem\b"),
+    ("healthfirst", r"healthfirst|health first health plan|\bhealth first\b"),
+    ("metroplus",  r"metro\s*plus"),
+    ("alignment",  r"alignment"),
+    ("scan",       r"\bscan\b"),
     ("brandnew",   r"brand new day"),
+    ("kaiser",     r"kaiser"),
+    ("aetna",      r"aetna|^\s*aet\b"),
+    ("cigna",      r"cigna|^\s*cig\b"),
+    ("uhc",        r"united\s*health|unitedhealthcare|\buhc\b|\boxford\b|"
+                   r"^\s*uh\b|^\s*uhc\b"),
+    ("anthem",     r"anthem|blue\s*cross|^\s*bc\b|\bbcbs\b"),
+    ("blueshield", r"blue\s*shield|^\s*bs\b|\bbsc\b"),
+    ("alliant",    r"alliant health|\balliant\b"),
+    ("bsw",        r"baylor scott\s*&?\s*white health plan"),
+    ("healthnet",  r"health\s*net\b|healthnet\b|^\s*hn\b"),
+]
+
+# Medicare Advantage / managed Medicaid markers, matched against the SAME
+# string as the carrier brand.
+#
+# `\bma\b` is deliberately ABSENT: it matches the state abbreviation in
+# "BLUE CROSS - MA" and "[upmc]|[ma]", which are Massachusetts plans, not
+# Medicare Advantage. The explicit "advantage"/"mcr"/"mapd" markers cover the
+# real cases without that collision.
+_MA_RE = (r"medicare|\bmcr\b|\bmapd\b|advantage|\bsnp\b|\bdsnp\b|"
+          r"\bcsnp\b|medigap|supplement")
+_MCD_RE = r"medicaid|medi-?cal|\bmcd\b|\bchip\b|\bharp\b|managed care organization"
+
+
+def _program_patterns() -> list[tuple[str, str]]:
+    """Expand _PROGRAM_CARRIERS into ordered (family, regex) pairs.
+
+    For each carrier: managed Medicaid, then Medicare Advantage, then the bare
+    brand. Ordering within a carrier matters as much as ordering between
+    carriers, since first match wins — Medicaid goes FIRST because
+    "Medicaid Advantage" (a real D-SNP product name) contains "advantage" and
+    would otherwise be filed as Medicare Advantage.
+    """
+    out: list[tuple[str, str]] = []
+    for key, brand in _PROGRAM_CARRIERS:
+        out.append((f"{key}_mcd", rf"(?=.*(?:{brand}))(?=.*(?:{_MCD_RE}))"))
+        out.append((f"{key}_ma", rf"(?=.*(?:{brand}))(?=.*(?:{_MA_RE}))"))
+        out.append((key, brand))
+    return out
+
+
+PAYER_PATTERNS = [
+    # Rental networks first: these are never a buyable plan. Scoped tightly —
+    # "First Health Network" must not swallow "Health First Health Plans",
+    # a real Florida insurer, so the bare-brand alternative requires the word
+    # order "first health" NOT preceded by "health".
+    ("net_multiplan",  r"multi\s*plan|\bphcs\b"),
+    ("net_firsthealth", r"first health network|(?<!health )\bfirst health\b"),
+    ("net_novanet",    r"\bnovanet\b|nova\s*net"),
+    ("net_beechstreet", r"beech\s*street"),
+    ("net_healthsmart", r"health\s*smart"),
+    ("net_employers",  r"employers health network"),
+    # Government programs tied to a specific administrator.
+    ("tricare",        r"tricare"),
+    ("triwest",        r"triwest|\bvaccn\b|va community care|veterans choice"),
+    ("centivo",        r"centivo"),
+    # Carrier + program expansion (MA / managed Medicaid / commercial).
+    *_program_patterns(),
+    # Generic fallbacks LAST: a string naming a program but no carrier.
+    ("medicare",       r"\bmedicare\b|\bmcr\b"),
+    ("medical",        r"medi-?cal|medicaid|\bmcd\b"),
 ]
 
 # Medical groups and IPAs are not insurance plans a patient can choose. They
@@ -197,7 +270,11 @@ def is_provider_group(name: str) -> bool:
 
 
 def normalize_payer(name: str) -> str | None:
-    n = (name or "").lower()
+    # The program lookaheads are O(n) per pattern, so a pathologically long
+    # string costs real time (~0.5 s at 2 KB). Real payer labels are capped at
+    # 80 chars by build_data.payer_label(); anything far beyond that is junk
+    # from a malformed file, not a plan name worth matching.
+    n = (name or "").lower()[:200]
     for key, pattern in PAYER_PATTERNS:
         if re.search(pattern, n):
             return key

@@ -951,17 +951,23 @@ const hospitalInfo = {
   "paradise-valley":   { stars:2, erWait:272,  trauma:null,   beds:301, aid:false, networks:["anthem","healthnet","medicare","medical"] },
 };
 
+// Placeholder-only payer list (prototype mode, before any live region loads).
+// Names here must stay STATE-NEUTRAL: this same list is shown for every
+// region, so a California trading name ("Medi-Cal", "Blue Shield of
+// California") is actively wrong in the other 50. Live data replaces this
+// entirely via rebuildPayerSelect(); region-specific wording comes from
+// payerLabel() below, which knows the loaded region.
 const payers = [
   { id:"cash",       name:"Cash / self-pay (no insurance)", factor:1.00 },
   { id:"aetna",      name:"Aetna",                          factor:0.74 },
-  { id:"anthem",     name:"Anthem Blue Cross",              factor:0.71 },
-  { id:"blueshield", name:"Blue Shield of California",      factor:0.76 },
+  { id:"anthem",     name:"Blue Cross Blue Shield",         factor:0.71 },
+  { id:"blueshield", name:"Blue Shield",                    factor:0.76 },
   { id:"cigna",      name:"Cigna",                          factor:0.78 },
   { id:"healthnet",  name:"Health Net",                     factor:0.69 },
   { id:"uhc",        name:"UnitedHealthcare",               factor:0.75 },
   { id:"kaiser",     name:"Kaiser Permanente",              factor:0.58 },
   { id:"medicare",   name:"Medicare",                       factor:0.42 },
-  { id:"medical",    name:"Medi-Cal",                       factor:0.36 },
+  { id:"medical",    name:"Medicaid",                       factor:0.36 },
 ];
 const payerById = Object.fromEntries(payers.map(p => [p.id, p]));
 
@@ -972,37 +978,133 @@ const payerById = Object.fromEntries(payers.map(p => [p.id, p]));
 let SCAN_STATUS = {};
 let LIVE = null;   // { prices: { procedureId: { hospitalId: {cash,gross,payers} } } }
 
-// Friendly names for payer families that appear in live MRF data but aren't in
-// the placeholder list above. Hospitals publish negotiated rates for these, so
-// a patient on one of them must be able to pick it — otherwise they silently
-// fall through to the cash price despite a real in-network rate existing.
-// Keys match the normalized family keys produced by merge_shards.normalize_payer.
+// Base label per payer family key produced by merge_shards.normalize_payer.
+// Carrier programs are split (`_ma` = Medicare Advantage, `_mcd` = managed
+// Medicaid) because their negotiated rates differ sharply from the same
+// carrier's commercial plan; `net_` keys are rental PPO networks, which are
+// not insurance a patient buys. Hospitals publish rates for all of these, so a
+// patient on one must be able to pick it — otherwise they silently fall
+// through to the cash price despite a real in-network rate existing.
 const PAYER_LABELS = {
-  aetna:"Aetna", anthem:"Anthem Blue Cross", blueshield:"Blue Shield",
+  aetna:"Aetna", anthem:"Blue Cross Blue Shield", blueshield:"Blue Shield",
   cigna:"Cigna", healthnet:"Health Net", uhc:"UnitedHealthcare",
   kaiser:"Kaiser Permanente", medicare:"Medicare", medical:"Medicaid",
   molina:"Molina Healthcare", scan:"SCAN Health Plan", tricare:"TRICARE",
   centivo:"Centivo", alignment:"Alignment Health", oscar:"Oscar Health",
-  brandnew:"Brand New Day",
+  brandnew:"Brand New Day", humana:"Humana", centene:"Centene (Ambetter)",
+  caresource:"CareSource", amerigroup:"Amerigroup / Wellpoint",
+  clover:"Clover Health", devoted:"Devoted Health", emblem:"EmblemHealth",
+  healthfirst:"Healthfirst", metroplus:"MetroPlus Health",
+  alliant:"Alliant Health Plans", bsw:"Baylor Scott & White Health Plan",
+  triwest:"TriWest / VA Community Care",
+  net_multiplan:"MultiPlan / PHCS", net_firsthealth:"First Health Network",
+  net_novanet:"NovaNet", net_beechstreet:"Beech Street",
+  net_healthsmart:"HealthSmart", net_employers:"Employers Health Network",
 };
+
+// State-specific trading names for the Blues, which are the one family where a
+// generic label is misleading: BCBS of Texas is HCSC, not Anthem, and only
+// some states are Anthem territory. Keyed by region code.
+const BLUES_BY_REGION = {
+  ca:"Anthem Blue Cross", co:"Anthem Blue Cross Blue Shield",
+  ct:"Anthem Blue Cross Blue Shield", ga:"Anthem Blue Cross Blue Shield",
+  in:"Anthem Blue Cross Blue Shield", ky:"Anthem Blue Cross Blue Shield",
+  me:"Anthem Blue Cross Blue Shield", mo:"Anthem Blue Cross Blue Shield",
+  nh:"Anthem Blue Cross Blue Shield", nv:"Anthem Blue Cross Blue Shield",
+  ny:"Anthem Blue Cross Blue Shield", oh:"Anthem Blue Cross Blue Shield",
+  va:"Anthem Blue Cross Blue Shield", wi:"Anthem Blue Cross Blue Shield",
+  tx:"Blue Cross Blue Shield of Texas", il:"Blue Cross Blue Shield of Illinois",
+  mt:"Blue Cross Blue Shield of Montana", nm:"Blue Cross Blue Shield of New Mexico",
+  ok:"Blue Cross Blue Shield of Oklahoma", pa:"Highmark Blue Cross Blue Shield",
+  mi:"Blue Cross Blue Shield of Michigan", fl:"Florida Blue",
+  al:"Blue Cross Blue Shield of Alabama", nc:"Blue Cross Blue Shield of North Carolina",
+  sc:"Blue Cross Blue Shield of South Carolina", tn:"BlueCross BlueShield of Tennessee",
+  la:"Blue Cross Blue Shield of Louisiana", ms:"Blue Cross Blue Shield of Mississippi",
+  ar:"Arkansas Blue Cross Blue Shield", az:"Blue Cross Blue Shield of Arizona",
+  ks:"Blue Cross Blue Shield of Kansas", ne:"Blue Cross Blue Shield of Nebraska",
+  nd:"Blue Cross Blue Shield of North Dakota", sd:"Wellmark Blue Cross Blue Shield",
+  ia:"Wellmark Blue Cross Blue Shield", mn:"Blue Cross Blue Shield of Minnesota",
+  wy:"Blue Cross Blue Shield of Wyoming", ut:"Regence BlueCross BlueShield",
+  id:"Blue Cross of Idaho", or:"Regence BlueCross BlueShield",
+  wa:"Premera Blue Cross", ak:"Premera Blue Cross",
+  hi:"Hawaii Medical Service Association", ma:"Blue Cross Blue Shield of Massachusetts",
+  ri:"Blue Cross Blue Shield of Rhode Island", vt:"Blue Cross Blue Shield of Vermont",
+  nj:"Horizon Blue Cross Blue Shield", de:"Highmark Blue Cross Blue Shield",
+  md:"CareFirst Blue Cross Blue Shield", dc:"CareFirst Blue Cross Blue Shield",
+  wv:"Highmark Blue Cross Blue Shield", "san-diego":"Anthem Blue Cross",
+};
+
+// Program suffix -> how it reads after the carrier name.
+const PROGRAM_SUFFIX = { _ma:" Medicare Advantage", _mcd:" Medicaid plan" };
+
+function splitFamily(id){
+  const m = String(id).match(/^(.*?)(_ma|_mcd)$/);
+  return m ? { base:m[1], prog:m[2] } : { base:String(id), prog:"" };
+}
+
+// Human label for a payer family, specialised to the loaded region so a
+// Georgia patient never sees "Medi-Cal" or "Blue Shield of California".
+// Reads STATE_NAME/LIVE lazily (both are declared later in the file).
+function payerLabel(id, region){
+  if(id === 'cash') return "Cash / self-pay (no insurance)";
+  const r = region || (typeof LIVE !== 'undefined' && LIVE && LIVE._region) || null;
+  const { base, prog } = splitFamily(id);
+  let name;
+  if(base === 'anthem'){
+    name = (r && BLUES_BY_REGION[r]) || PAYER_LABELS.anthem;
+  }else if(base === 'medical'){
+    const st = r && typeof STATE_NAME !== 'undefined' ? STATE_NAME[r] : null;
+    // "the District of Columbia" / "the San Diego area" don't take a possessive.
+    name = st && !/^the /.test(st) ? `${st} Medicaid` : "Medicaid";
+  }else{
+    name = PAYER_LABELS[base] || base.charAt(0).toUpperCase() + base.slice(1);
+  }
+  return name + (PROGRAM_SUFFIX[prog] || "");
+}
+
+// Which optgroup a family belongs in, and the order groups appear.
+const PAYER_GROUPS = [
+  ["commercial", "Commercial / employer plans"],
+  ["ma",         "Medicare Advantage"],
+  ["mcd",        "Medicaid plans"],
+  ["gov",        "Government programs"],
+  ["network",    "Provider networks (not a plan you buy)"],
+];
+function payerGroup(id){
+  if(id === 'cash') return null;            // rendered ungrouped, first
+  if(id.startsWith('net_')) return 'network';
+  const { base, prog } = splitFamily(id);
+  if(prog === '_ma') return 'ma';
+  if(prog === '_mcd') return 'mcd';
+  if(base === 'medicare') return 'gov';
+  if(base === 'medical') return 'mcd';
+  if(base === 'tricare' || base === 'triwest') return 'gov';
+  return 'commercial';
+}
 
 // Register a live payer family into payerById so every downstream .name lookup
 // (results header, cost note, detail tables) resolves instead of throwing on a
 // family that only exists in live data. factor is unused on the live path
 // (livePriceFor reads the real negotiated dollar amount, not a factor).
-function ensurePayer(id){
-  if(payerById[id]) return;
-  const name = PAYER_LABELS[id]
-    || id.charAt(0).toUpperCase() + id.slice(1);   // fallback: capitalised key
-  payerById[id] = { id, name, factor:1.00 };
+// Always refreshes .name, because the placeholder list seeds state-neutral
+// names that payerLabel() may need to specialise for the loaded region.
+function ensurePayer(id, region){
+  const name = payerLabel(id, region);
+  if(payerById[id]) payerById[id].name = name;
+  else payerById[id] = { id, name, factor:1.00 };
 }
 
 // Rebuild the insurance dropdown from the payer families actually present in
 // the loaded live data, falling back to the placeholder list when no live data
 // is loaded. Keeps the current selection if still valid, else resets to cash.
+// Families are grouped into <optgroup>s (commercial / Medicare Advantage /
+// Medicaid / government / rental networks) because the split taxonomy puts
+// 40+ entries in a large state's list, and a patient must not mistake a
+// provider network for a plan they can buy.
 function rebuildPayerSelect(){
   const sel = document.getElementById('payerSelect');
   if(!sel) return;
+  const region = (LIVE && LIVE._region) || null;
   let ids;
   if(LIVE && LIVE.prices){
     const fams = new Set(['cash']);
@@ -1014,7 +1116,7 @@ function rebuildPayerSelect(){
       }
     }
     ids = [...fams];
-    ids.forEach(ensurePayer);
+    ids.forEach(id => ensurePayer(id, region));
     // Stable, friendly order: cash first, then known families in the
     // placeholder order, then any extra live families alphabetically.
     const known = payers.map(p => p.id);
@@ -1029,13 +1131,31 @@ function rebuildPayerSelect(){
     });
   }else{
     ids = payers.map(p => p.id);
+    ids.forEach(id => ensurePayer(id, region));
   }
   const prev = sel.value;
   sel.innerHTML = '';
-  ids.forEach(id => {
+  const mkOpt = id => {
     const opt = document.createElement('option');
     opt.value = id; opt.textContent = payerById[id].name;
-    sel.appendChild(opt);
+    return opt;
+  };
+  // Cash sits ungrouped at the top — it's the yardstick, not an insurer.
+  if(ids.includes('cash')) sel.appendChild(mkOpt('cash'));
+  const buckets = {};
+  ids.filter(id => id !== 'cash').forEach(id => {
+    const g = payerGroup(id) || 'commercial';
+    (buckets[g] = buckets[g] || []).push(id);
+  });
+  PAYER_GROUPS.forEach(([key, label]) => {
+    const list = buckets[key];
+    if(!list || !list.length) return;
+    // Single-group case: skip the optgroup chrome, it adds nothing.
+    const target = Object.keys(buckets).length > 1
+      ? sel.appendChild(Object.assign(document.createElement('optgroup'),
+                                      { label }))
+      : sel;
+    list.forEach(id => target.appendChild(mkOpt(id)));
   });
   sel.value = ids.includes(prev) ? prev : 'cash';
   if(sel.value !== prev) state.payerId = sel.value;
@@ -2138,7 +2258,18 @@ const RT_MIN_PAIRS = 20;     // below this a carrier's ratio is not reportable
 // cannot choose them — "cheapest is usually Medicaid" is true and useless. They
 // are kept in the table as a reference row but excluded from the headline
 // verdict, which must name something a reader could actually act on.
-const RT_NOT_CHOOSABLE = new Set(['medicare', 'medical', 'medicaid', 'tricare']);
+// Eligibility-gated carrier programs count too: a Medicare Advantage or
+// managed-Medicaid plan is only available if you already qualify for the
+// program, so `humana_ma` is no more "choosable" than plain Medicare. Rental
+// networks (`net_`) are not plans at all — an employer rents them.
+const RT_NOT_CHOOSABLE_BASE = new Set(['medicare', 'medical', 'medicaid', 'tricare', 'triwest']);
+function notChoosable(fam){
+  const f = String(fam);
+  return RT_NOT_CHOOSABLE_BASE.has(f) || f.startsWith('net_')
+    || /_(ma|mcd)$/.test(f);
+}
+// Kept as a Set-like shim so existing `.has(...)` call sites read unchanged.
+const RT_NOT_CHOOSABLE = { has: notChoosable };
 // "Every state" cannot mean all 52: that is a ~44 MB download. These are a
 // handful of the largest states by published-hospital count, kept small on
 // purpose — five is already ~14 MB. The footnote says exactly what was
@@ -2835,19 +2966,20 @@ document.getElementById('backFromSame').addEventListener('click',
 // A "carrier" is a payer family as normalised by merge_shards; the figure is
 // each hospital's lowest published rate for that family.
 // ---------------------------------------------------------------------------
-// Payer-family labels for cross-state views. These must NOT name a
-// state-specific brand: the same family key appears in every state, so
-// "Medi-Cal" (California) rendered on a Florida page is simply wrong, and
-// "FL Blue" is wrong everywhere outside Florida. Name the family, not the
-// local trading name.
-const CARRIER_LABELS = {
-  aetna:"Aetna", anthem:"Blue Cross (incl. Anthem)", blueshield:"Blue Shield",
-  cigna:"Cigna", healthnet:"Health Net", uhc:"UnitedHealthcare", kaiser:"Kaiser Permanente",
-  medicare:"Medicare", medical:"Medicaid", molina:"Molina Healthcare",
-  scan:"SCAN Health Plan", tricare:"TRICARE", centivo:"Centivo", alignment:"Alignment Health",
-  oscar:"Oscar Health", brandnew:"Brand New Day",
-};
-function carrierLabel(id){ return CARRIER_LABELS[id] || PAYER_LABELS[id] || String(id); }
+// Payer-family labels. A family key is region-agnostic but its TRADING NAME
+// is not: the Blues differ by state (Anthem in GA, HCSC in TX, Highmark in
+// PA) and Medicaid has a state name. So the label is resolved against the
+// scope being viewed — one state's screen gets that state's brand, the
+// national pool gets the generic family name. Never hard-code a single
+// state's brand here; that is how "Medi-Cal" ended up on Georgia pages.
+// Compare screens label carriers via the same region-aware resolver as the
+// finder, so a split family (`humana_ma`) and a state Blue both read
+// correctly. Scope matters: the national pool has no single region, so the
+// Blues fall back to the generic "Blue Cross Blue Shield".
+function carrierLabel(id, scope){
+  const region = scope && scope !== 'all' ? safeRegion(scope) : null;
+  return payerLabel(id, region);
+}
 const INSURERS = {};   // region -> insurers json
 
 async function loadInsurers(scope){
@@ -2919,11 +3051,11 @@ async function renderInsurers(){
       .sort((a,b) => a.ratio - b.ratio);
     hBars(chart, rows.map(r => ({ label: r.state, value: r.ratio, cls: r.code === yourState ? 'you' : '',
                                   text: `${r.ratio}× cash · cheapest in ${r.cheapest}/${r.procs}` })),
-      { ref: {value: 1}, aria: `${carrierLabel(fam)} rates by state`,
+      { ref: {value: 1}, aria: `${carrierLabel(fam, 'all')} rates by state`,
         foot: 'bar = negotiated rate as a multiple of the same hospital\'s cash price · dashed = cash',
-        empty: `${carrierLabel(fam)} has no published rates in any covered state yet.` });
+        empty: `${carrierLabel(fam, 'all')} has no published rates in any covered state yet.` });
     count.textContent = rows.length
-      ? `${carrierLabel(fam)} publishes rates in ${rows.length} covered ${rows.length === 1 ? 'region' : 'regions'}. Lower is better for the patient.`
+      ? `${carrierLabel(fam, 'all')} publishes rates in ${rows.length} covered ${rows.length === 1 ? 'region' : 'regions'}. Lower is better for the patient.`
       : '';
     renderTable(table, [
       { key:'state',     label:'State' },
@@ -2952,7 +3084,7 @@ async function renderInsurers(){
     const BEATEN_MIN = 1000;
     const all = Object.entries(data.payers)
       .filter(([f, s]) => s.beaten_pct != null)
-      .map(([f, s]) => ({ id: f, carrier: carrierLabel(f), pct: s.beaten_pct,
+      .map(([f, s]) => ({ id: f, carrier: carrierLabel(f, scope), pct: s.beaten_pct,
                           beaten: s.beaten, comparable: s.comparable,
                           ratio: s.ratio, states: s.states ?? null,
                           gov: RT_NOT_CHOOSABLE.has(f) }))
@@ -2994,7 +3126,7 @@ async function renderInsurers(){
 
   if(view === 'overall'){
     const rows = Object.entries(data.payers).filter(([f, s]) => s.ratio != null)
-      .map(([f, s]) => ({ id: f, carrier: carrierLabel(f), ratio: s.ratio, cheapest: s.cheapest_in,
+      .map(([f, s]) => ({ id: f, carrier: carrierLabel(f, scope), ratio: s.ratio, cheapest: s.cheapest_in,
                           procs: s.procs, hospitals: s.hospitals, states: s.states ?? null, pairs: s.pairs }))
       .sort((a,b) => a.ratio - b.ratio);
     hBars(chart, rows.map(r => ({ label: r.carrier, value: r.ratio,
@@ -3025,7 +3157,7 @@ async function renderInsurers(){
   const e = (data.procs || {})[proc] || { payers: {} };
   const cash = e.cash || null;
   const rows = Object.entries(e.payers)
-    .map(([f, s]) => ({ id: f, carrier: carrierLabel(f), n: s.n, median: s.median, p25: s.p25, p75: s.p75,
+    .map(([f, s]) => ({ id: f, carrier: carrierLabel(f, scope), n: s.n, median: s.median, p25: s.p25, p75: s.p75,
                         vs: cash ? s.median / cash.median : null }))
     .sort((a,b) => a.median - b.median);
   const pname = procById[proc] ? procById[proc].name : proc;
@@ -3069,8 +3201,11 @@ document.getElementById('insurersBtn').addEventListener('click', async () => {
     const yours = state.zipState && String(state.zipState).toLowerCase();
     if(yours && c.regions[yours] && c.regions[yours].insurers) scope.value = yours;
     const car = document.getElementById('insCarrier');
-    Object.keys(c.insurers.payers).sort((a,b) => carrierLabel(a).localeCompare(carrierLabel(b)))
-      .forEach(f => add(car, f, carrierLabel(f)));
+    // Cross-state carrier picker: generic family names, since the selected
+    // carrier is then charted across every state.
+    Object.keys(c.insurers.payers)
+      .sort((a,b) => carrierLabel(a, 'all').localeCompare(carrierLabel(b, 'all')))
+      .forEach(f => add(car, f, carrierLabel(f, 'all')));
     if(state.payerId && state.payerId !== 'cash' && c.insurers.payers[state.payerId]) car.value = state.payerId;
   }
   await renderInsurers();
