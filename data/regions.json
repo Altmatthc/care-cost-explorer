@@ -382,7 +382,7 @@
  },
  "mi": {
   "file": "mi.json",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "hospitals": 54,
   "procedures": 58,
   "states": [
@@ -914,7 +914,7 @@
  },
  "ia": {
   "file": "ia.json",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "hospitals": 44,
   "procedures": 57,
   "states": [
