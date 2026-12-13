@@ -1055,11 +1055,13 @@
   "stars": 3,
   "hasER": true,
   "domain": "uhhospitals.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 41.17608,
   "lng": -81.24577,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7891/461382538-1043641897_university-hospitals-health-system_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://search.hospitalpriceindex.com/hpi2/machineReadable/AhujaMedicalCenter/7890",
+  "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7891/461382538-1043641897_university-hospitals-health-system_standardcharges.csv"
  },
  {
   "id": "ccn-360079",
@@ -1752,11 +1754,13 @@
   "stars": 4,
   "hasER": false,
   "domain": "uhhospitals.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 41.3667,
   "lng": -82.09791,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7903/340714612-1841299039_university-hospitals-health-system_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://search.hospitalpriceindex.com/hpi2/machineReadable/AhujaMedicalCenter/7890",
+  "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7903/340714612-1841299039_university-hospitals-health-system_standardcharges.csv"
  },
  {
   "id": "ccn-360147",
@@ -2645,11 +2649,13 @@
   "stars": 3,
   "hasER": true,
   "domain": "uhhospitals.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 41.45132,
   "lng": -81.49762,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7890/264827222-1609189604_university-hospitals-health-system_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://search.hospitalpriceindex.com/hpi2/machineReadable/AhujaMedicalCenter/7890",
+  "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7890/264827222-1609189604_university-hospitals-health-system_standardcharges.csv"
  },
  {
   "id": "ccn-360360",
@@ -2990,11 +2996,13 @@
   "stars": 4,
   "hasER": true,
   "domain": "uhhospitals.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 41.93697,
   "lng": -80.58655,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7900/340714550-1902996119_university-hospitals-health-system_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://search.hospitalpriceindex.com/hpi2/machineReadable/AhujaMedicalCenter/7890",
+  "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7900/340714550-1902996119_university-hospitals-health-system_standardcharges.csv"
  },
  {
   "id": "ccn-361309",

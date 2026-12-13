@@ -11218,5 +11218,29 @@
   "last_modified": "Tue, 14 Jul 2026 21:03:17 GMT",
   "length": "3343436030",
   "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/7891/461382538-1043641897_university-hospitals-health-system_standardcharges.csv": {
+  "etag": "0x8DEE1E3A2F34D39",
+  "last_modified": "Tue, 14 Jul 2026 20:08:14 GMT",
+  "length": "3373409845",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/7903/340714612-1841299039_university-hospitals-health-system_standardcharges.csv": {
+  "etag": "0x8DEE1C6CA6106FD",
+  "last_modified": "Tue, 14 Jul 2026 16:41:44 GMT",
+  "length": "3518114533",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/7890/264827222-1609189604_university-hospitals-health-system_standardcharges.csv": {
+  "etag": "0x8DEE1B82DFED107",
+  "last_modified": "Tue, 14 Jul 2026 14:57:09 GMT",
+  "length": "3552146156",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/7900/340714550-1902996119_university-hospitals-health-system_standardcharges.csv": {
+  "etag": "0x8DEE1C4319B0B6F",
+  "last_modified": "Tue, 14 Jul 2026 16:23:09 GMT",
+  "length": "3372584755",
+  "seen": null
  }
 }
