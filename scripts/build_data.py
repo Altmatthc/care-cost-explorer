@@ -216,6 +216,12 @@ MANIFEST_DOMAIN_OVERRIDES = {
     # files, so Michigan's Ascension hospitals are genuinely absent from it —
     # they are NOT force-mapped here.
     "ascension": "healthcare.ascension.org",
+    # MercyOne (Trinity Health). 9 of 10 verified Iowa hospitals already carry
+    # mercyone.org in the registry; "Mercy Medical Center-New Hampton" carries
+    # NO domain, so its manifest lookup resolved to None and discovery never
+    # ran. Keyed on the full hospital name — a bare "mercy" would claim
+    # unrelated Mercy hospitals in other states.
+    "mercy medical center-new hampton": "mercyone.org",
 }
 
 
