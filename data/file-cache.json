@@ -11206,5 +11206,17 @@
   "last_modified": "Sat, 12 Dec 2026 20:00:54 GMT",
   "length": "17250924",
   "seen": null
+ },
+ "https://hpt.trinity-health.org/311568151_mercy-medical-center-new-hampton_standardcharges.zip": {
+  "etag": "\"8096abc038d4dc1:0\"",
+  "last_modified": "Fri, 24 Apr 2026 22:21:53 GMT",
+  "length": "47919940",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/7892/340714535-1902882939_university-hospitals-health-system_standardcharges.csv": {
+  "etag": "0x8DEE1EB54107CB5",
+  "last_modified": "Tue, 14 Jul 2026 21:03:17 GMT",
+  "length": "3343436030",
+  "seen": null
  }
 }

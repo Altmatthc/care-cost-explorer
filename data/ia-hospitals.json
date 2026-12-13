@@ -1448,11 +1448,13 @@
   "stars": null,
   "hasER": true,
   "domain": null,
-  "verified_source": false,
+  "verified_source": true,
   "lat": 43.06211,
   "lng": -92.32049,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://hpt.trinity-health.org/311568151_mercy-medical-center-new-hampton_standardcharges.zip",
+  "geo_approx": false,
+  "price_page": "https://www.mercyone.org/for-patients/billing-and-financial-information/price-estimator",
+  "source_url": "https://hpt.trinity-health.org/311568151_mercy-medical-center-new-hampton_standardcharges.zip"
  },
  {
   "id": "ccn-161332",

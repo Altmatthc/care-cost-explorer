@@ -915,7 +915,7 @@
  "ia": {
   "file": "ia.json",
   "updated": "2026-12-12",
-  "hospitals": 34,
+  "hospitals": 44,
   "procedures": 57,
   "states": [
    "IA"

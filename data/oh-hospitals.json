@@ -39,11 +39,13 @@
   "stars": 4,
   "hasER": false,
   "domain": "uhhospitals.org",
-  "verified_source": false,
+  "verified_source": true,
   "lat": 40.85897,
   "lng": -82.31046,
-  "mrf_url": null,
-  "geo_approx": false
+  "mrf_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7892/340714535-1902882939_university-hospitals-health-system_standardcharges.csv",
+  "geo_approx": false,
+  "price_page": "https://search.hospitalpriceindex.com/hpi2/machineReadable/AhujaMedicalCenter/7890",
+  "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7892/340714535-1902882939_university-hospitals-health-system_standardcharges.csv"
  },
  {
   "id": "ccn-360003",

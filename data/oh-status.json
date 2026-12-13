@@ -645,17 +645,17 @@
  },
  "ccn-360002": {
   "name": "University Hospitals Samaritan Medical Center",
-  "status": "no_file",
-  "detail": "no website could be determined for this hospital",
-  "rows": 0,
-  "source_url": null,
-  "last_attempt": "2026-10-22",
-  "last_success": null,
-  "last_verified": null,
-  "attempts": 1,
-  "consecutive_failures": 1,
+  "status": "ok",
+  "detail": "",
+  "rows": 4618,
+  "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7892/340714535-1902882939_university-hospitals-health-system_standardcharges.csv",
+  "last_attempt": "2026-12-12",
+  "last_success": "2026-12-12",
+  "last_verified": "2026-12-12",
+  "attempts": 2,
+  "consecutive_failures": 0,
   "rule_applies": true,
-  "catalogued": 0
+  "catalogued": 7271
  },
  "ccn-360230": {
   "name": "Hillcrest Hospital",
