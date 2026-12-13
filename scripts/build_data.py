@@ -48,10 +48,12 @@ import csv
 import io
 import json
 import re
+import struct
 import sys
 import time
 import urllib.parse
 import zipfile
+import zlib
 from pathlib import Path
 from typing import Iterator, Optional
 
@@ -1042,6 +1044,71 @@ def read_identity(url: str) -> dict:
     return ident
 
 
+def _identity_from_zip_head(head: bytes, chunk_iter, ident: dict):
+    """Parse a zip's LOCAL file header to read identity without the whole file.
+
+    A zip's central directory lives at the END, so zipfile needs every byte —
+    fatal for a 194 MB price file fetched only to read four header rows. But
+    the local file header at offset 0 already names the member and is followed
+    immediately by its raw deflate stream, so inflating the first chunk gives
+    the CSV header.
+
+    Returns the filled ident on success, or None to let the caller fall back
+    to the whole-file path (stored/encrypted members, unexpected layouts).
+    """
+    LFH = 30  # fixed-size local file header
+    try:
+        if len(head) < LFH:
+            head += next(chunk_iter, b"")
+        if len(head) < LFH:
+            return None
+        (_sig, _ver, flag, method, _t, _d,
+         _crc, _csize, _usize, nlen, elen) = struct.unpack("<IHHHHHIIIHH", head[:LFH])
+        if flag & 0x1:                      # encrypted
+            return None
+        # Pull enough bytes to cover the variable-length name/extra fields
+        # plus a useful slice of compressed data.
+        need = LFH + nlen + elen + 262144
+        while len(head) < need:
+            chunk = next(chunk_iter, b"")
+            if not chunk:
+                break
+            head += chunk
+        name = head[LFH:LFH + nlen].decode("utf-8", "replace")
+        if name and not name.lower().endswith((".csv", ".txt", ".json")):
+            return None
+        body = head[LFH + nlen + elen:]
+        if not body:
+            return None
+        if method == 0:                     # stored
+            raw = body
+        elif method == 8:                   # deflate
+            raw = zlib.decompressobj(-zlib.MAX_WBITS).decompress(body, 2_000_000)
+        else:
+            return None
+        if not raw:
+            return None
+        if name.lower().endswith(".json"):
+            text = raw.decode("utf-8", "replace")
+            ident["raw"] = text[:400]
+            m = re.search(r'"hospital_name"\s*:\s*"([^"]{2,120})"', text)
+            if m:
+                ident["hospital_name"] = m.group(1)
+            m = re.search(r'"(?:location_name|hospital_location)"\s*:\s*\[?\s*"([^"]{2,120})"', text)
+            if m:
+                ident["location_name"] = m.group(1)
+            return ident
+        lines = raw.decode("utf-8", "replace").splitlines()[:4]
+        _fill_csv_identity(ident, list(csv.reader(lines)))
+        # Only trust it if something actually parsed; otherwise let the caller
+        # retry the whole-file route rather than reporting a blank identity.
+        if ident["hospital_name"] or ident["location_name"]:
+            return ident
+        return None
+    except (struct.error, zlib.error, StopIteration, UnicodeDecodeError):
+        return None
+
+
 def _read_identity_once(url: str, ident: dict) -> dict:
     """One attempt at reading a price file's identity header."""
     with SESSION.get(url, stream=True, headers=UA, timeout=120) as r:
@@ -1050,9 +1117,24 @@ def _read_identity_once(url: str, ident: dict) -> dict:
         head = next(chunk_iter, b"")
 
         if head[:4] == b"PK\x03\x04":
-            # FL systems (e.g. Baptist Health) publish price files as
-            # zips. zipfile needs the whole byte stream to read the
-            # central directory at the end, so finish this download.
+            # Zip. FL systems (Baptist Health) publish small ones; Ascension
+            # publishes a 194 MB zip behind a .csv name and a text/csv
+            # content-type. Joining the whole stream to reach the central
+            # directory means downloading the ENTIRE file for an identity
+            # check, which dies partway on anything large — and no amount of
+            # retrying fixes a size problem.
+            #
+            # The local file header at the start carries everything needed:
+            # member name, then the raw deflate stream. Inflating the first
+            # chunk yields the CSV header rows without the central directory.
+            # Measured on Ascension Indiana: full identity from 607 KB
+            # instead of 194 MB.
+            ident_from_head = _identity_from_zip_head(head, chunk_iter, ident)
+            if ident_from_head is not None:
+                return ident_from_head
+            # Local-header read failed (stored/encrypted member, odd layout):
+            # fall back to the whole-file path, which is correct for the small
+            # zips it was written for.
             content = head + b"".join(chunk_iter)
             try:
                 zf = zipfile.ZipFile(io.BytesIO(content))
