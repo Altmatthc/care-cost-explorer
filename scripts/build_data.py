@@ -56,6 +56,23 @@ from pathlib import Path
 from typing import Iterator, Optional
 
 import requests
+import http.client
+import urllib3.exceptions as urllib3_exceptions
+
+# Transport failures worth retrying rather than treating as a bad file.
+# Ascension's CDN serves gzip + chunked with no content-length and
+# intermittently breaks the connection mid-stream; a single attempt wrongly
+# brands a readable file as unreadable (measured 11/12, vs 12/12 over 3 tries).
+# urllib3's IncompleteRead/ProtocolError can surface either bare or wrapped by
+# requests, so catch both layers.
+_TRANSIENT_READ_ERRORS = (
+    requests.exceptions.ChunkedEncodingError,
+    requests.exceptions.ConnectionError,
+    requests.exceptions.Timeout,
+    urllib3_exceptions.IncompleteRead,
+    urllib3_exceptions.ProtocolError,
+    http.client.IncompleteRead,
+)
 
 # Low-coupling leaf data extracted to the ccx package (see ccx/__init__.py).
 # Imported by name so build_data's runtime state and the smoke test's
@@ -985,66 +1002,96 @@ def _fill_csv_identity(ident: dict, rows: list) -> None:
 
 
 def read_identity(url: str) -> dict:
-    """Read a price file's metadata header without downloading the whole file."""
+    """Read a price file's metadata header without downloading the whole file.
+
+    Retries transient transport failures. Some hosts (Ascension's CDN) serve
+    gzip + chunked with no content-length and intermittently break the
+    connection mid-stream, which surfaces as ChunkedEncodingError /
+    IncompleteRead. Measured: a single attempt succeeded on 11 of 12 files,
+    while 3 attempts succeeded on 12 of 12 — the failure is intermittent, not
+    a property of the file, so one attempt wrongly brands a good file as
+    unreadable and verify_file_belongs then refuses it.
+
+    An EMPTY identity is NOT the same as a mismatched one: callers treat a
+    blank dict as "could not read", so returning one after a transient error
+    silently converts a recoverable fetch into a permanent no_file.
+    """
     ident = {"hospital_name": "", "location_name": "", "address": "",
              "last_updated": "", "version": "", "raw": ""}
-    try:
-        with SESSION.get(url, stream=True, headers=UA, timeout=120) as r:
-            r.raise_for_status()
-            chunk_iter = r.iter_content(65536)
-            head = next(chunk_iter, b"")
-
-            if head[:4] == b"PK\x03\x04":
-                # FL systems (e.g. Baptist Health) publish price files as
-                # zips. zipfile needs the whole byte stream to read the
-                # central directory at the end, so finish this download.
-                content = head + b"".join(chunk_iter)
-                try:
-                    zf = zipfile.ZipFile(io.BytesIO(content))
-                    csv_name = next((n for n in zf.namelist() if n.lower().endswith(".csv")), None)
-                except zipfile.BadZipFile:
-                    csv_name = None
-                if csv_name:
-                    lines = zf.read(csv_name).decode("utf-8", "replace").splitlines()[:4]
-                    _fill_csv_identity(ident, list(csv.reader(lines)))
+    attempts = 3
+    for attempt in range(1, attempts + 1):
+        try:
+            return _read_identity_once(url, dict(ident))
+        except _TRANSIENT_READ_ERRORS as e:
+            if attempt == attempts:
+                print(f"      identity check failed after {attempts} attempts: {e}")
                 return ident
+            print(f"      identity read truncated ({type(e).__name__}), "
+                  f"retry {attempt + 1}/{attempts}")
+            time.sleep(2 * attempt)
+        except Exception as e:
+            # Genuine parse/HTTP problem — retrying would not help.
+            print(f"      identity check failed: {e}")
+            return ident
+    return ident
 
-            is_json = url.lower().split("?")[0].endswith(".json") or head.lstrip()[:1] == b"{"
-            if is_json:
-                data = head
-                while len(data) < 60000:
-                    chunk = next(chunk_iter, b"")
-                    if not chunk:
-                        break
-                    data += chunk
-                text = data.decode("utf-8", "replace")
-                ident["raw"] = text[:400]
-                m = re.search(r'"hospital_name"\s*:\s*"([^"]{2,120})"', text)
-                if m:
-                    ident["hospital_name"] = m.group(1)
-                m = re.search(r'"(?:location_name|hospital_location)"\s*:\s*\[?\s*"([^"]{2,120})"', text)
-                if m:
-                    ident["location_name"] = m.group(1)
-                if not ident["hospital_name"] and not ident["location_name"]:
-                    # FL/CMS files nest everything under a top-level "data"
-                    # envelope ({"data": {...}}); look inside it before
-                    # giving up.
-                    dm = re.search(r'"data"\s*:\s*\{', text)
-                    if dm:
-                        tail = text[dm.end():]
-                        m = re.search(r'"hospital_name"\s*:\s*"([^"]{2,120})"', tail)
-                        if m:
-                            ident["hospital_name"] = m.group(1)
-                        m = re.search(r'"(?:location_name|hospital_location)"\s*:\s*\[?\s*"([^"]{2,120})"', tail)
-                        if m:
-                            ident["location_name"] = m.group(1)
-                return ident
 
-            # Plain CSV: only need the header row and first data row.
-            lines = head.decode("utf-8", "replace").splitlines()[:4]
-            _fill_csv_identity(ident, list(csv.reader(lines)))
-    except Exception as e:
-        print(f"      identity check failed: {e}")
+def _read_identity_once(url: str, ident: dict) -> dict:
+    """One attempt at reading a price file's identity header."""
+    with SESSION.get(url, stream=True, headers=UA, timeout=120) as r:
+        r.raise_for_status()
+        chunk_iter = r.iter_content(65536)
+        head = next(chunk_iter, b"")
+
+        if head[:4] == b"PK\x03\x04":
+            # FL systems (e.g. Baptist Health) publish price files as
+            # zips. zipfile needs the whole byte stream to read the
+            # central directory at the end, so finish this download.
+            content = head + b"".join(chunk_iter)
+            try:
+                zf = zipfile.ZipFile(io.BytesIO(content))
+                csv_name = next((n for n in zf.namelist() if n.lower().endswith(".csv")), None)
+            except zipfile.BadZipFile:
+                csv_name = None
+            if csv_name:
+                lines = zf.read(csv_name).decode("utf-8", "replace").splitlines()[:4]
+                _fill_csv_identity(ident, list(csv.reader(lines)))
+            return ident
+
+        is_json = url.lower().split("?")[0].endswith(".json") or head.lstrip()[:1] == b"{"
+        if is_json:
+            data = head
+            while len(data) < 60000:
+                chunk = next(chunk_iter, b"")
+                if not chunk:
+                    break
+                data += chunk
+            text = data.decode("utf-8", "replace")
+            ident["raw"] = text[:400]
+            m = re.search(r'"hospital_name"\s*:\s*"([^"]{2,120})"', text)
+            if m:
+                ident["hospital_name"] = m.group(1)
+            m = re.search(r'"(?:location_name|hospital_location)"\s*:\s*\[?\s*"([^"]{2,120})"', text)
+            if m:
+                ident["location_name"] = m.group(1)
+            if not ident["hospital_name"] and not ident["location_name"]:
+                # FL/CMS files nest everything under a top-level "data"
+                # envelope ({"data": {...}}); look inside it before
+                # giving up.
+                dm = re.search(r'"data"\s*:\s*\{', text)
+                if dm:
+                    tail = text[dm.end():]
+                    m = re.search(r'"hospital_name"\s*:\s*"([^"]{2,120})"', tail)
+                    if m:
+                        ident["hospital_name"] = m.group(1)
+                    m = re.search(r'"(?:location_name|hospital_location)"\s*:\s*\[?\s*"([^"]{2,120})"', tail)
+                    if m:
+                        ident["location_name"] = m.group(1)
+            return ident
+
+        # Plain CSV: only need the header row and first data row.
+        lines = head.decode("utf-8", "replace").splitlines()[:4]
+        _fill_csv_identity(ident, list(csv.reader(lines)))
     return ident
 
 
