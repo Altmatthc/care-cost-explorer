@@ -911,17 +911,17 @@
  },
  "ccn-110100": {
   "name": "Jefferson Hospital",
-  "status": "unreachable",
-  "detail": "Response ended prematurely",
-  "rows": 0,
+  "status": "ok",
+  "detail": "",
+  "rows": 12594,
   "source_url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/251260215_jefferson-regional-medical-center_standardcharges.csv",
-  "last_attempt": "2026-10-30",
-  "last_success": null,
-  "last_verified": null,
-  "attempts": 1,
-  "consecutive_failures": 1,
+  "last_attempt": "2026-12-13",
+  "last_success": "2026-12-13",
+  "last_verified": "2026-12-13",
+  "attempts": 2,
+  "consecutive_failures": 0,
   "rule_applies": true,
-  "catalogued": 0
+  "catalogued": 17703
  },
  "ccn-110104": {
   "name": "Crisp Regional Hospital",

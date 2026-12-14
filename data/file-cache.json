@@ -960,7 +960,7 @@
   "seen": null
  },
  "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/fl-csv/590634434_sacred-heart-health-system-inc_standardcharges.csv": {
-  "etag": "ee99984bf6c54ce290cb350cf3ef1f72:dtagent10349261020121938WcpZ",
+  "etag": "ee99984bf6c54ce290cb350cf3ef1f72:dtagent10351261123132658WlZ2",
   "last_modified": "Mon, 30 Mar 2026 18:43:44 GMT",
   "length": null,
   "seen": null
@@ -1008,7 +1008,7 @@
   "seen": null
  },
  "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/fl-csv/300577249_sacred-heart-health-system-inc_standardcharges.csv": {
-  "etag": "0a3a367d81ff4cad995015eaa8050f7d:dtagent10345260810170330mf0Z",
+  "etag": "0a3a367d81ff4cad995015eaa8050f7d:dtagent10351261123132658WlZ2",
   "last_modified": "Mon, 30 Mar 2026 18:47:19 GMT",
   "length": null,
   "seen": null
@@ -2786,7 +2786,7 @@
  "https://nychh.pt.panaceainc.com/MRFDownload/nychh/elmhurst": {
   "etag": null,
   "last_modified": null,
-  "length": "688479640",
+  "length": "589735866",
   "seen": null
  },
  "https://nychh.pt.panaceainc.com/MRFDownload/nychh/south-brooklyn": {
@@ -2810,7 +2810,7 @@
  "https://nychh.pt.panaceainc.com/MRFDownload/nychh/kings": {
   "etag": null,
   "last_modified": null,
-  "length": "796097057",
+  "length": "702465391",
   "seen": null
  },
  "https://nychh.pt.panaceainc.com/MRFDownload/nychh/bellevue": {
@@ -11241,6 +11241,114 @@
   "etag": "0x8DEE1C4319B0B6F",
   "last_modified": "Tue, 14 Jul 2026 16:23:09 GMT",
   "length": "3372584755",
+  "seen": null
+ },
+ "https://www.namcshoals.com/docs/ahnorthalabamashoalshospitallibraries/hcl/mrf3q262/272451336_shoals-hospital_standardcharges.csv": {
+  "etag": null,
+  "last_modified": "Wed, 12 Aug 2026 00:44:37 GMT",
+  "length": "17274874",
+  "seen": null
+ },
+ "https://cea75026-66bc-472a-a0d7-7ec217c282dd.usrfiles.com/ugd/cea750_984ca05c74204018be9e3bd848d1aa8f.csv": {
+  "etag": "\"fd51d9656ac9312372591d765ca292cd\"",
+  "last_modified": "Tue, 17 Nov 2026 20:56:33 GMT",
+  "length": "26040527",
+  "seen": null
+ },
+ "https://www.vailhealth.org/wp-content/uploads/2026/08/840563230_vail-health_standardcharges.csv": {
+  "etag": "\"b08bfaf-65855ac4dd3b0\"",
+  "last_modified": "Thu, 06 Aug 2026 00:07:26 GMT",
+  "length": "185122735",
+  "seen": null
+ },
+ "https://images.pricetransparency.healthcare/public-mrfs/banner/450233470_banner-fort-collins-medical-center_standardcharges.csv": {
+  "etag": "\"3df71c4d24c74f07248d9034c9979458\"",
+  "last_modified": "Wed, 30 Sep 2026 20:17:30 GMT",
+  "length": "60095169",
+  "seen": null
+ },
+ "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/ks-csv/481186704_ascension-via-christi-hospital-manhattan-inc_standardcharges.csv": {
+  "etag": "a7b52608d0fb47dc96f5767d9b2f5843:dtagent10351261123132658WlZ2",
+  "last_modified": "Mon, 30 Mar 2026 21:35:48 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://ukhspricetransparency.blob.core.windows.net/ukhs-price-transparency/48-1201402_TheUniversityOfKansasHealthSystemKansasCityCampus_standardcharges.csv": {
+  "etag": "0x8DF42CF076EFF67",
+  "last_modified": "Sun, 15 Nov 2026 04:15:06 GMT",
+  "length": "36813854212",
+  "seen": null
+ },
+ "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/232810852_presbyterian-medical-center-of-the-university-of-pennsylvania-health-system-d_standardcharges.csv": {
+  "etag": "\"0x8DF3F5B84DA72E1\"",
+  "last_modified": "Tue, 10 Nov 2026 18:50:41 GMT",
+  "length": "926704371",
+  "seen": null
+ },
+ "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/311538725_pennsylvania-hospital-of-the-university-of-pennsylvania-health-system_standardcharges.csv": {
+  "etag": "\"0x8DF3F5D4A96269A\"",
+  "last_modified": "Tue, 10 Nov 2026 19:03:22 GMT",
+  "length": "887685863",
+  "seen": null
+ },
+ "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/474063406_saint-thomas-highlands-hospital-llc-_standardcharges.csv": {
+  "etag": "ef23b4eed6fd4febbf0dce556505f3e5:dtagent10351261123132658WlZ2",
+  "last_modified": "Mon, 30 Mar 2026 22:09:33 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://bynder.uwhealth.org/m/35d806d784d4cdbd/original/391835630_University-of-Wisconsin-Hospital-and-Clinics-Authority_standardcharges.csv": {
+  "etag": null,
+  "last_modified": null,
+  "length": "166447016",
+  "seen": null
+ },
+ "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/in-csv/350869065_st-marys-health-inc_standardcharges.csv": {
+  "etag": "450aa506e00645f1ab40e801156d04ab",
+  "last_modified": "Tue, 07 Apr 2026 16:38:23 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/il-csv/362596381_alexian-brothers-medical-center_standardcharges.csv": {
+  "etag": "8bb9637fce4c412fa63b2542dd02df07:dtagent10351261123132658WlZ2",
+  "last_modified": "Mon, 30 Mar 2026 21:27:33 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://hennepinhealthcare.pt.panaceainc.com/MRFDownload/hennepinhealthcare/hennepinhealthcare": {
+  "etag": null,
+  "last_modified": null,
+  "length": "691092871",
+  "seen": null
+ },
+ "https://sthpiprd.blob.core.windows.net/machine-readable-files/11164/334038167-1891596607_atrium-health-hospitals-inc_standardcharges.csv": {
+  "etag": "0x8DF353FDC229DB0",
+  "last_modified": "Wed, 28 Oct 2026 22:07:30 GMT",
+  "length": "3442779351",
+  "seen": null
+ },
+ "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/251260215_jefferson-regional-medical-center_standardcharges.csv": {
+  "etag": "\"161326ac-6623482d5cf2e:dtagent10349261020121938ioNs\"",
+  "last_modified": "Wed, 09 Dec 2026 14:45:32 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/in-csv/364492612_st-vincent-heart-center-of-indiana-llc_standardcharges.csv": {
+  "etag": "dfd17b5e59f64ce2829e26bb01dd6688",
+  "last_modified": "Mon, 14 Sep 2026 16:17:37 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/md-csv/520591657_st-agnes-healthcare-inc_standardcharges.csv": {
+  "etag": "4dc813056b414e588a17b040391d13f0:dtagent10351261123132658WlZ2",
+  "last_modified": "Tue, 09 Jun 2026 19:25:51 GMT",
+  "length": null,
+  "seen": null
+ },
+ "https://englewood.pt.panaceainc.com/MRFDownload/englewood/englewood": {
+  "etag": null,
+  "last_modified": null,
+  "length": "952572174",
   "seen": null
  }
 }

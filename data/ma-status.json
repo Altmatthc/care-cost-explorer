@@ -16,14 +16,14 @@
  "ccn-220002": {
   "name": "Mount Auburn Hospital",
   "status": "unreachable",
-  "detail": "('Connection broken: IncompleteRead(10595271 bytes read, 5622192 more expected)', IncompleteRead(10595271 byte",
+  "detail": "('Connection broken: IncompleteRead(14941540 bytes read, 1275923 more expected)', IncompleteRead(14941540 byte",
   "rows": 0,
   "source_url": "https://mountauburnhospital.org/042103606_mount-auburn-hospital_standardcharges.json",
-  "last_attempt": "2026-11-26",
+  "last_attempt": "2026-12-13",
   "last_success": null,
   "last_verified": null,
-  "attempts": 2,
-  "consecutive_failures": 2,
+  "attempts": 3,
+  "consecutive_failures": 3,
   "rule_applies": true,
   "catalogued": 0
  },

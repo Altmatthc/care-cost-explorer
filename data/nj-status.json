@@ -421,17 +421,17 @@
  },
  "ccn-310045": {
   "name": "Englewood Hospital And Medical Center",
-  "status": "unreachable",
-  "detail": "(\"Connection broken: ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote hos",
-  "rows": 0,
+  "status": "ok",
+  "detail": "",
+  "rows": 3854,
   "source_url": "https://englewood.pt.panaceainc.com/MRFDownload/englewood/englewood",
-  "last_attempt": "2026-10-30",
-  "last_success": null,
-  "last_verified": null,
-  "attempts": 1,
-  "consecutive_failures": 1,
+  "last_attempt": "2026-12-13",
+  "last_success": "2026-12-13",
+  "last_verified": "2026-12-13",
+  "attempts": 2,
+  "consecutive_failures": 0,
   "rule_applies": true,
-  "catalogued": 0
+  "catalogued": 18049
  },
  "ccn-310014": {
   "name": "Cooper University Hospital",

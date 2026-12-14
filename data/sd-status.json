@@ -15,17 +15,17 @@
  },
  "ccn-430012": {
   "name": "Avera Sacred Heart Hospital",
-  "status": "unreachable",
-  "detail": "HTTPSConnectionPool(host='healthcare.ascension.org', port=443): Max retries exceeded with url: /-/media/projec",
-  "rows": 0,
+  "status": "ok",
+  "detail": "",
+  "rows": 1477,
   "source_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/fl-csv/590634434_sacred-heart-health-system-inc_standardcharges.csv",
-  "last_attempt": "2026-12-06",
-  "last_success": null,
-  "last_verified": null,
-  "attempts": 1,
-  "consecutive_failures": 1,
+  "last_attempt": "2026-12-13",
+  "last_success": "2026-12-13",
+  "last_verified": "2026-12-13",
+  "attempts": 2,
+  "consecutive_failures": 0,
   "rule_applies": true,
-  "catalogued": 0
+  "catalogued": 6523
  },
  "ccn-430027": {
   "name": "Sanford Usd Medical Center",

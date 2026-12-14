@@ -634,7 +634,8 @@
   "verified_source": true,
   "lat": 25.86665,
   "lng": -80.31234,
-  "mrf_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx"
+  "mrf_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx",
+  "source_url": "https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx"
  },
  {
   "id": "ccn-100051",
@@ -3656,7 +3657,8 @@
   "verified_source": true,
   "lat": 30.0956,
   "lng": -81.6217,
-  "mrf_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/fl-csv/593650609_st-vincents-health-system-inc_standardcharges.zip"
+  "mrf_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/fl-csv/593650609_st-vincents-health-system-inc_standardcharges.zip",
+  "source_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/fl-csv/593650609_st-vincents-health-system-inc_standardcharges.zip"
  },
  {
   "id": "ccn-100362",
